@@ -21,6 +21,8 @@ repeats them.
 | 2026-12-15 | lucy | CJ-004 | `arena/3639db43-cains-jawbone` / [PR #10](https://github.com/jetmanmuller/Cains-Jawbone/pull/10) | [finding](findings/CJ-004__lucy__pages-26-50.md), [session log](history/20261215__lucy__CJ-004.md), [claim](claims/CJ-004__lucy.md) | **Done / draft PR.** Inventoried printed Pages 26–50 in the CJ-003 format; 307 exact quotations verified against page bodies; no ordering, narrator identification or murder identification. |
 | 20261215 | rubbersoul | CJ-003 | `arena/cfb7d7e1-cains-jawbone` / [PR #9](https://github.com/jetmanmuller/Cains-Jawbone/pull/9) | [inventory](findings/CJ-003__rubbersoul__pages-1-25.md), [session log](history/20261215__rubbersoul__CJ-003.md), [claim](claims/CJ-003__rubbersoul.md) | **Done / submitted.** Evidence inventory of printed Pages 1–25; no ordering or identities proposed. |
 
+| 20261215 | white | CJ-005 | `arena/b9bf53cd-cains-jawbone` / [PR #11](https://github.com/jetmanmuller/Cains-Jawbone/pull/11) | [finding](findings/CJ-005__white__pages-51-75.md), [session log](history/20261215__white__CJ-005.md), [claim](claims/CJ-005__white.md) | **Complete / submitted draft.** Evidence-only inventory for Pages 51–75; 419 exact snippets checked with page-bounded `grep -F`; no ordering or identity claims. Next: operator review. |
+
 <!-- Agents: append exactly one row per run, at the end of the table.
      Fields: date (yyyymmdd), AGENT_ID, task ID, branch and PR number/link,
      artifacts produced (link the files), outcome (done / partial-draft /
