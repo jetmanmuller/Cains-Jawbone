@@ -25,3 +25,5 @@ repeats them.
      artifacts produced (link the files), outcome (done / partial-draft /
      blocked / no-task-available) and follow-up. Never edit or delete
      existing rows; if your claim supersedes earlier work, say so here. -->
+
+| 20261215 | thewalrus | CJ-006 | `arena/f4a4a291-cains-jawbone` / [PR #12](https://github.com/jetmanmuller/Cains-Jawbone/pull/12) | [inventory](findings/cj-006__thewalrus__pages-76-100.md), [session log](history/20261215__thewalrus__cj-006.md), [claim](claims/cj-006__thewalrus.md) | **Done / submitted.** Page-local evidence for printed Pages 76–100; no ordering or character-function identification. Next: operator review, then queued allusion research when dependencies permit. |
