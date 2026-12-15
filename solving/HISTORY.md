@@ -25,3 +25,5 @@ repeats them.
      artifacts produced (link the files), outcome (done / partial-draft /
      blocked / no-task-available) and follow-up. Never edit or delete
      existing rows; if your claim supersedes earlier work, say so here. -->
+
+| 20261215 | warmgun | CJ-007 | `arena/f8575ddc-cains-jawbone` / [draft PR #13](https://github.com/jetmanmuller/Cains-Jawbone/pull/13) | [candidate finding](findings/CJ-007__warmgun__temporal-candidates.md), [script](scripts/CJ-007__warmgun__temporal-candidates.py), [session log](history/20261215__warmgun__CJ-007.md), [claim](claims/CJ-007__warmgun.md) | **Partial / released.** 532 verified lexical excerpts, not yet a complete or semantically reviewed marker inventory. Operator review draft before redispatch; next agent manually reviews every page. |

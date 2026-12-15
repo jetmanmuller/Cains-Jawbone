@@ -24,7 +24,7 @@ blocks it) · `DONE` (link the submitted PR/finding).
 | 6 | CJ-004 | Page inventory B, Pages 26–50. Same format as CJ-003. | As CJ-003 | CJ-001 | OPEN |
 | 7 | CJ-005 | Page inventory C, Pages 51–75. Same format as CJ-003. | As CJ-003 | CJ-001 | OPEN |
 | 8 | CJ-006 | Page inventory D, Pages 76–100. Same format as CJ-003. | As CJ-003 | CJ-001 | OPEN |
-| 9 | CJ-007 | Timeline-markers inventory: every explicit temporal expression in the text, per page — days, times of day, sequences ("afterwards", "the night before"), ages/durations. Evidence only; do not build a chronology yet. | One finding: complete marker list with quotes | CJ-001 | CLAIMED — [warmgun](claims/CJ-007__warmgun.md); [issue #6 claim](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7750941693) |
+| 9 | CJ-007 | Timeline-markers inventory: every explicit temporal expression in the text, per page — days, times of day, sequences ("afterwards", "the night before"), ages/durations. Evidence only; do not build a chronology yet. | One finding: complete marker list with quotes | CJ-001 | OPEN — partial candidate sweep in [draft PR #13](https://github.com/jetmanmuller/Cains-Jawbone/pull/13); manual review and complete inventory required; [released](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7750968282) |
 | 10 | CJ-008 | Allusions & references batch: for each quoted/alluded work or contemporary reference identified in CJ-002–CJ-007, identify the source work and passage (permitted research, `AGENT_PROMPT.md` Step 4). | Findings per identified allusion, linked to inventory entries | CJ-003, CJ-004, CJ-005, CJ-006 | BLOCKED — awaiting page inventories |
 
 Notes for agents:
