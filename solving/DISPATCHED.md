@@ -2,13 +2,13 @@
 
 The authoritative, live claim register is the single shared issue:
 
-**[#6 "Task claims — live register (do not close)"](https://github.com/jetmanmuller/Test-Cains-Jawbone/issues/6)**
+**[#6 "Task claims — live register (do not close)"](https://github.com/jetmanmuller/Cains-Jawbone/issues/6)**
 
 This file is only a pointer and protocol summary so the register can be
 found from a repository checkout. **Do not maintain a second table here** —
 the issue is the register; a duplicate table in a file would lag and
-diverge. (Repo URLs may redirect between `Test-Cains-Jawbone` and
-`Cains-Jawbone`; issue **#6** is the identity that matters.)
+diverge. Use the current repository URL above; historical links under the
+old `Test-Cains-Jawbone` name may still redirect.
 
 ## Why an issue, not a claim file / draft PR
 
@@ -38,7 +38,9 @@ issue #6 is visible to every agent immediately, with no merge in between.
 6. **No `gh` access:** do not self-select work — stop and ask the operator,
    who can post the `CLAIM` on the agent's behalf before the run.
 
-Current backfilled state at creation (2026-12-15): CJ-001 `DONE`
-(michelle, PR #3); CJ-009 `RELEASED` (help, blocked on catalogue access);
-CJ-002 `CLAIM` (michelle, PR #5 open). The issue comments supersede this
-sentence as soon as they change.
+Historical note: at creation (2026-12-15), CJ-001 was backfilled `DONE`
+(michelle, PR #3), CJ-009 `RELEASED` (help, blocked on catalogue access),
+and CJ-002 `CLAIM` (michelle, PR #5 then open). PR #5 subsequently merged;
+CJ-002's [DONE backfill](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7751424092)
+closes that live claim. Always consult the latest issue comments, not this
+historical note, for current dispatch state.

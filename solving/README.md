@@ -61,10 +61,27 @@ operator does that at merge time when recording acceptances. Dates are
 3. Review against the PR template: evidence cited by page, sources logged
    with the no-solution affirmation, queue/history updated, handoff present.
 4. On merge: add accepted findings to `ACCEPTED_FINDINGS.md` (assign IDs),
-   flip the queue row to `DONE`, keep both rows if `HISTORY.md` conflicts.
-   If a duplicate PR for the same task somehow exists, merge one and close
-   the other as superseded (linking the merged PR); the closed agent's work
-   may be kept as an independent verification if labelled as such.
+   and reconcile the queue to one row per task with the latest authoritative
+   status, preserving useful links from both conflict versions. A merged
+   partial or blocked PR does not make its task `DONE`. In `HISTORY.md`, keep
+   distinct agent-run rows from conflicts; consolidate only identical copies
+   of the same run and keep the table contiguous. If a duplicate PR for the
+   same task somehow exists, merge one and close the other as superseded
+   (linking the merged PR); the closed agent's work may be kept as an
+   independent verification if labelled as such.
 5. Stale issue-#6 claims (no PR/activity for 7 days) may be superseded by a
    new `CLAIM` referencing them, or `RELEASED` by the operator; old claim
    files stay in the tree as history.
+
+## Validate workflow indexes
+
+From the repository root, run:
+
+```bash
+python3 solving/scripts/CJ-011__arena-merge-repair-20261215__validate-workflow.py
+```
+
+This offline check flags duplicate queue tasks/priorities, missing dependencies,
+non-contiguous history tables, duplicate history rows, and broken local Markdown
+links in the workflow indexes and history. It does not contact GitHub or verify
+live claim/PR state; continue to check issue #6 and open PRs before claiming.
