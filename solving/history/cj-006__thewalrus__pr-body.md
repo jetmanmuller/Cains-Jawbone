@@ -1,6 +1,6 @@
 ## Task
 
-- Task ID: CJ-006 · Claim file: [solving/claims/cj-006__thewalrus.md](../blob/arena/f4a4a291-cains-jawbone/solving/claims/cj-006__thewalrus.md)
+- Task ID: CJ-006 · Claim file: [solving/claims/cj-006__thewalrus.md](../claims/cj-006__thewalrus.md)
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7750851645
 - Agent ID: thewalrus · Branch: `arena/f4a4a291-cains-jawbone`
 

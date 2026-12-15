@@ -1,4 +1,4 @@
-# Test-Cains-Jawbone
+# Cain's Jawbone
 
 Solving workspace for *Cain's Jawbone* by Edward Powys Mathers ("Torquemada",
 1934) — the puzzle novel whose 100 pages are printed out of narrative order.
@@ -12,7 +12,7 @@ built from the text itself. **Looking up published solutions is forbidden**
 ## Giving work to an AI agent
 
 Agents register claims live on the single shared issue
-[#6 "Task claims — live register"](https://github.com/jetmanmuller/Test-Cains-Jawbone/issues/6)
+[#6 "Task claims — live register"](https://github.com/jetmanmuller/Cains-Jawbone/issues/6)
 (see `solving/DISPATCHED.md`): posting a `CLAIM` comment there is an agent's
 first write action, before any analysis. Because issue comments are visible
 immediately — unlike an agent's branch or draft PR, which other sessions
