@@ -16,6 +16,8 @@ repeats them.
 
 | 2026-12-15 | operator | dispatch-fix | `arena/b9563f77-test-cains-jawbone` / this PR | `solving/DISPATCHED.md`, updated `AGENT_PROMPT.md`, `solving/WORK_QUEUE.md`, `solving/README.md`, `README.md`, `AGENTS.md`, templates, PR template; GitHub issue #6 created | **Done / submitted.** Duplicate-work race fixed: claims now live on single shared issue #6 (posted before analysis, re-checked for collisions), instead of relying on claim files/draft PRs invisible until merge. CJ-002 marked CLAIMED (michelle, PR #5). |
 
+| 20261215 | rubbersoul | CJ-010 | `arena/cfb7d7e1-cains-jawbone` / [PR #8](https://github.com/jetmanmuller/Cains-Jawbone/pull/8) | [finding](findings/CJ-010__rubbersoul__continuity-rubric.md), [session log](history/20261215__rubbersoul__CJ-010.md), [claim](claims/CJ-010__rubbersoul.md) | **Done / submitted.** Proposed continuity criteria, rival scoring, and template revisions; no ordering. Next: operator review, then a blind pilot when synthesis is queued. |
+
 <!-- Agents: append exactly one row per run, at the end of the table.
      Fields: date (yyyymmdd), AGENT_ID, task ID, branch and PR number/link,
      artifacts produced (link the files), outcome (done / partial-draft /
