@@ -8,6 +8,7 @@ add a new one for a new run.
 - Task: <TASK-ID> — <title> (or "none available — see below")
 - Branch: <branch> · PR: <link, or "not opened — reason">
 - Started / finished: <yyyymmdd hh:mm–hh:mm, timezone>
+- Issue #6 claim: <CLAIM comment URL, posted before substantive work; DONE/BLOCKED/RELEASED comment at end: <URL or pending>>
 
 ## Orientation
 

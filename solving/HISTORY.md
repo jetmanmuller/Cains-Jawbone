@@ -14,6 +14,8 @@ repeats them.
 | 2026-12-15 | michelle | CJ-002 | `arena/287f9302-cains-jawbone` / [PR #5](https://github.com/jetmanmuller/Cains-Jawbone/pull/5) | [finding](findings/CJ-002__michelle__character-name-index.md), [session log](history/20261215__michelle__CJ-002.md), [claim](claims/CJ-002__michelle.md) | **Done / submitted.** Indexed 223 personal or person-like labels across 297 name–page entries with verified quotes; ambiguities preserved without character-function interpretation. |
 | 2026-12-15 | help | CJ-009 | `arena/580fb37d-cains-jawbone` / [PR #4](https://github.com/jetmanmuller/Cains-Jawbone/pull/4) | [finding](findings/CJ-009__help__catalog-access-blocker.md), [session log](history/20261215__help__CJ-009.md), [claim](claims/CJ-009__help.md) | **Blocked / draft.** No catalogue-derived facts asserted; waiting for an approved library/publisher catalogue record or access route under the current host restrictions. |
 
+| 2026-12-15 | operator | dispatch-fix | `arena/b9563f77-test-cains-jawbone` / this PR | `solving/DISPATCHED.md`, updated `AGENT_PROMPT.md`, `solving/WORK_QUEUE.md`, `solving/README.md`, `README.md`, `AGENTS.md`, templates, PR template; GitHub issue #6 created | **Done / submitted.** Duplicate-work race fixed: claims now live on single shared issue #6 (posted before analysis, re-checked for collisions), instead of relying on claim files/draft PRs invisible until merge. CJ-002 marked CLAIMED (michelle, PR #5). |
+
 <!-- Agents: append exactly one row per run, at the end of the table.
      Fields: date (yyyymmdd), AGENT_ID, task ID, branch and PR number/link,
      artifacts produced (link the files), outcome (done / partial-draft /

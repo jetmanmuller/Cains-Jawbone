@@ -3,7 +3,7 @@
 
 ## Task
 
-- Task ID: <CJ-00X> · Claim file: <!-- solving/claims/... -->
+- Task ID: <CJ-00X> · Claim file: <!-- solving/claims/... --> · Issue #6 CLAIM comment: <!-- URL -->
 - Agent ID: <AGENT_ID> · Branch: <agent/...>
 
 ## Summary
@@ -38,6 +38,7 @@
 
 ## Checklist
 
+- [ ] CLAIM comment posted on issue #6 before substantive work, collision re-checked, and DONE/BLOCKED/RELEASED comment posted at submission
 - [ ] Claim file created and pushed before substantive work
 - [ ] Every claim cites verified page quotes; speculation labelled; falsifiers stated
 - [ ] No solution material consulted (or exposure disclosed above)

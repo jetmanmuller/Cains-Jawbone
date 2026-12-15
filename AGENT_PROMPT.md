@@ -6,14 +6,24 @@ Copy everything between the `BEGIN PROMPT` and `END PROMPT` markers below and
 give it to the agent. That is the whole instruction set: an agent that receives
 it should need nothing from you except a repository checkout.
 
-Before pasting, you may optionally fill in two lines at the top of the pasted
-text:
+Claims are registered live on GitHub issue #6 ("Task claims — live register";
+see `solving/DISPATCHED.md`). You do **not** need to commit anything to `main`
+before launching an agent: the prompt makes posting a `CLAIM` comment on
+issue #6 the agent's first write action, before any analysis, and every other
+agent can see it immediately — parallel agents, and sequential agents whose
+predecessor's PR you have not merged yet, are both covered. You may optionally
+post a `CLAIM` on an agent's behalf before launch to reserve a task for a
+specific run (and paste its URL into the run instructions).
 
-- `AGENT_ID:` — a short unique slug for this run (e.g. `claude-a1`). If blank,
-  the agent invents one. Use a fresh ID per run; reuse the *same* ID only when
-  you deliberately want an agent to resume its own earlier work.
+Before pasting, fill in two lines at the top of the pasted text (or let the
+agent invent the AGENT_ID):
+
+- `AGENT_ID:` — a short unique slug for this run (e.g. `claude-a1`). Use a
+  distinct ID for each parallel run; reuse the *same* ID only when you
+  deliberately want an agent to continue its own earlier work.
 - `TASK_OVERRIDE:` — a specific task ID from `solving/WORK_QUEUE.md` (e.g.
-  `CJ-003`). If blank, the agent picks the next available task itself.
+  `CJ-003`), or blank to let the agent pick the next eligible task itself
+  (next per queue **and** issue #6 **and** open PRs).
 
 Everything the agent produces comes back as a branch + pull request against
 `main`. You review and merge. Nothing is accepted into
@@ -56,10 +66,16 @@ NON-NEGOTIABLES
    Do not use anything you may remember from training data that purports to
    be the known solution. See "Research rules" below — this rule is absolute
    unless the human operator explicitly overrides it in writing.
-2. ONE TASK PER RUN. Claim exactly one task from solving/WORK_QUEUE.md
-   (unless TASK_OVERRIDE names one), and work only within its scope.
-3. CLAIM BEFORE YOU WORK. Put your claim on a branch and push it before
-   doing substantive analysis, so concurrent agents can see it.
+2. ONE TASK PER RUN, CLAIMED ON ISSUE #6 FIRST. Work only on a task for
+   which you hold an active CLAIM comment on issue #6 (or which the operator
+   directed via TASK_OVERRIDE and you have just claimed). Never start work
+   on a task another agent has actively claimed — even if WORK_QUEUE.md
+   still says OPEN and no PR exists yet.
+3. CLAIM COMMENT BEFORE ANALYSIS. Posting your CLAIM on issue #6, and
+   re-reading the issue to confirm no earlier claim for the same task, is
+   your first write action. A claim file or draft PR on your own branch is
+   only a record — it is invisible to other sessions until pushed/merged
+   and reserves nothing by itself.
 4. EVIDENCE OR IT DIDN'T HAPPEN. Every claim must cite page numbers and
    short verified quotes from Cains_Jawbone_full_text.md. No fabricated
    quotes, page numbers, or sources. Mark speculation as speculation.
@@ -91,19 +107,29 @@ Read, in this order:
 
   1. README.md and solving/README.md — repository layout and conventions.
   2. solving/WORK_QUEUE.md — the task queue. This tells you what work
-     exists, what is already claimed, and what is blocked.
-  3. solving/HISTORY.md — index of everything previous agents have done
+     exists and what is blocked. Its statuses can lag behind unmerged PRs,
+     so never treat OPEN here as proof a task is free.
+  3. solving/DISPATCHED.md, then the live register itself — GitHub issue #6
+     ("Task claims — live register"). This is authoritative for who holds
+     what right now:
+         gh issue view 6 --json comments -q '.comments[] | "\(.createdAt) \(.body)"'
+         (fallback: gh api repos/{owner}/{repo}/issues/6/comments)
+     For each task the latest status comment wins; an active CLAIM with no
+     later DONE/RELEASED/WITHDRAWN means the task is taken.
+  4. solving/HISTORY.md — index of everything previous agents have done
      (findings, attempts, session logs). This is how you find prior work.
-  4. solving/ACCEPTED_FINDINGS.md — claims the operator has accepted as
+  5. solving/ACCEPTED_FINDINGS.md — claims the operator has accepted as
      established. Currently this may be empty; that is normal.
-  5. The findings and attempts relevant to your task (see search recipes
+  6. The findings and attempts relevant to your task (see search recipes
      below), and your own previous session logs if you are a returning agent
      (search solving/history/ for your AGENT_ID).
-  6. In-flight work: open pull requests and remote branches show work in
-     progress that may not be merged yet:
+  7. In-flight work — a HARD GATE, not a courtesy check. Open PRs and remote
+     branches show submitted-but-unmerged work that the queue file cannot:
          gh pr list --state open        (if gh is available)
          git branch -r                  (after git fetch origin)
          ls solving/claims/
+     A task with an open PR by another agent is taken, whatever the queue
+     says — unless your Step 2 dispatch is an explicit VERIFY task.
 
 Search recipes for relevant prior work:
 
@@ -123,55 +149,74 @@ tier you are working in:
   - REJECTED / SUPERSEDED: marked as such in HISTORY.md or the finding
     itself. Do not revive without new evidence, and say what is new.
 
+=====================================================================================================================================
+STEP 2 — CLAIM YOUR TASK ON ISSUE #6 (before any substantive work)
 =====================================================================
-STEP 2 — FIND AND CLAIM YOUR NEXT TASK
-=====================================================================
 
-Task selection algorithm:
+Why this step exists: your branch, claim file, and draft PR are invisible to
+other agent sessions until they are pushed/merged, so two agents launched
+together — or one launched while an earlier PR is still unmerged — used to
+select the same task. A comment on issue #6 is visible immediately. The
+issue is therefore the exclusivity mechanism; everything else is record
+keeping. Do not treat Step 2 as paperwork to do at the end.
 
-  a. If TASK_OVERRIDE is filled in, that is your task — unless it already
-     has a live claim by another agent (check solving/claims/, the queue
-     status, and open PRs). If it is actively claimed, do not hijack it:
-     report the conflict to the operator, pick the next task per (b), or
-     stop. Only take over a claim if it is stale (see below) or the
-     operator's override explicitly says to take over.
-  b. Otherwise, take the FIRST row in solving/WORK_QUEUE.md (top = highest
-     priority) that is OPEN, whose dependencies are DONE, and which has no
-     live claim.
-  c. If every row is CLAIMED, BLOCKED, or DONE: do not invent a parallel
-     duplicate, and do not start a synthesis attempt on your own initiative.
-     Instead, check whether the queue contains an independent-verification
-     task you can do; if not, write a session log stating that no task was
-     available, list what is blocking progress, and stop. (In that case use
-     branch agent/<AGENT_ID>-handoff and name the log/report accordingly,
-     so the log itself can still be submitted.) You may also
-     propose a new task by adding a clearly-marked "Proposed new task" row
-     in your submission — but do not work on it in the same run.
+2.1  Read the live register (commands in Step 1, item 3) and parse the
+     latest status per task. If `gh` is unavailable or the read fails, STOP:
+     do not self-select work whose exclusivity you cannot check. Tell the operator
+     in your final message. (Sole exception: the operator pasted a CLAIM
+     comment URL for you into your run instructions — e.g. they claimed
+     CJ-003 on your behalf before launch. Treat that task as yours, and note
+     the URL in your claim file.)
 
-Claiming (do this immediately after choosing, before substantive work):
+2.2  Choose exactly one task:
+     a. TASK_OVERRIDE filled in: that is your task — unless another agent
+        holds an active CLAIM on it in issue #6, or has an open PR for it.
+        If so, do not hijack it: report the conflict and stop (or take the
+        next eligible task per (b) only if you can still CLAIM it in the
+        same run). Takeover is allowed only when the active claim is yours
+        (continuation of your own earlier run) or is stale per 2.5.
+     b. Otherwise take the FIRST row in solving/WORK_QUEUE.md (top =
+        highest priority) that is OPEN, whose dependencies are DONE, with
+        no active CLAIM in issue #6 and no open PR for that task.
+     c. If every row is claimed, blocked, or done: do not duplicate anyone's
+        work and do not start a synthesis attempt on your own initiative.
+        An explicitly queued VERIFY task is the only exception. Otherwise
+        submit a handoff/session log (branch agent/<AGENT_ID>-handoff) listing
+        what blocks progress, and stop. You may propose a new task in that
+        submission — but do not work on it in the same run.
 
-  1. Create your working branch: agent/<AGENT_ID>-<TASK-ID>
-     (if the environment already gave you a branch, stay on it, but still
-     create the claim file below naming that branch).
-  2. Copy solving/templates/claim.md to
-         solving/claims/<TASK-ID>__<AGENT_ID>.md
-     and fill it in (task, agent ID, branch, date, scope, expected output).
-  3. Update your task's row in solving/WORK_QUEUE.md to CLAIMED, linking
-     your claim file.
-  4. Commit with a message like "Claim CJ-003 (agent <AGENT_ID>)" and PUSH
-     the branch. Open a DRAFT pull request against main if you can
-     (title: "[CLAIM CJ-003] ..."). This visible claim is what stops other
-     agents duplicating your work. Then start working; keep using the same
-     branch and pull request for the finished submission.
+2.3  CLAIM IMMEDIATELY — POST BEFORE YOU ANALYSE:
+         gh issue comment 6 --body "CLAIM CJ-00X agent=<AGENT_ID> branch=<branch> date=<yyyymmdd> scope=<one line>"
+     Save the returned comment URL; it goes in your claim file, session
+     log, and PR body. Then RE-READ issue #6 in full. Collision check: if
+     another agent's CLAIM for the same task predates yours (earlier
+     timestamp, or same minute appearing earlier in the thread), you have
+     lost the race — comment
+         WITHDRAWN CJ-00X agent=<AGENT_ID> reason=duplicate-claim-<other-agent>
+     do not work on that task, and return to 2.2 for the next eligible task
+     or stop. Only when your claim survives the re-read may analysis begin.
 
-Claim lifetime and staleness: a claim is considered stale if its branch has
-had no commits or pushes for 7 days (tune only if the operator tells you
-otherwise). You may reclaim a stale task, but your claim file must link to
-the stale claim it supersedes, and your session log must note that the
-earlier work was apparently abandoned. Never delete the old claim file.
+2.4  Claim records (secondary, still required): create/use your working
+     branch; copy solving/templates/claim.md to
+     solving/claims/<TASK-ID>__<AGENT_ID>.md including your issue-#6 CLAIM
+     comment URL; push the branch and open a DRAFT PR ("[CLAIM CJ-00X] ...")
+     as soon as your environment allows — a useful extra signal, never a
+     substitute for 2.3. Keep using that branch/PR for the final submission.
+     (Your WORK_QUEUE.md status change only becomes visible after merge;
+     that is expected — issue #6 is the live layer.)
+
+2.5  Claim lifetime: your CLAIM stays active until you comment DONE,
+     BLOCKED, or RELEASED (see Step 6). A CLAIM older than 7 days with no
+     linked PR or branch activity is stale and may be superseded by a new
+     CLAIM referencing it ("supersedes CLAIM <date> <agent>"); the operator
+     may RELEASED any claim at any time. Never silently ignore a non-stale
+     claim by another agent, and never post a CLAIM for a task you do not
+     intend to work on now — if you abandon it, RELEASED it the same day.
 
 Concurrency rules (several agents may be active at once):
 
+  - Issue #6 first, always: check it before choosing, claim before working,
+    re-read after claiming, update it when you finish or hand back.
   - Filenames must be unique without coordination: use your AGENT_ID and
     the task ID in every filename (see Step 5). Never assign yourself a
     sequential number — the operator assigns those at merge time.
@@ -182,7 +227,7 @@ Concurrency rules (several agents may be active at once):
   - If your push is rejected because the branch moved, fetch and reconcile
     rather than force-pushing over anyone's work.
 
-=====================================================================
+=====
 STEP 3 — DO THE WORK
 =====================================================================
 
@@ -312,8 +357,10 @@ keep their headings so later agents (and the operator) can scan your work.
      if you achieved nothing — a log that says "blocked on X, tried Y" is
      valuable history and stops the next agent repeating it.
 
-  d. QUEUE + HISTORY updates — set your WORK_QUEUE.md row to CLAIMED
-     (at claim time) and then DONE (only if the task's expected output is
+  d. QUEUE + HISTORY updates — in your branch, set your WORK_QUEUE.md row
+     to CLAIMED (linking your claim file and issue-#6 CLAIM comment; note
+     this only becomes visible on main after merge — issue #6 is the live
+     layer) and then DONE (only if the task's expected output is
      complete and submitted) or back to OPEN with a note if you are handing
      it back unfinished. BLOCKED rows: say what blocks them. Append ONE row
      to solving/HISTORY.md describing this run and linking your artifacts.
@@ -351,6 +398,16 @@ acceptances, challenges, or supersessions; queue/history updates made;
 blockers and handoff/next step; confidence summary. Keep it factual — the
 operator reviews from this text plus your files.
 
+Before opening the final PR (and again before finishing), re-read issue #6
+and `gh pr list --state open`. If another agent's PR for the same task has
+appeared or merged meanwhile, your work is not worthless — but it is not
+"the" submission either: do not mark the queue row DONE if theirs merged
+first, title yours as a verification/comparison, and disclose the collision
+in the PR body and your DONE comment. As part of submitting, also comment on
+issue #6: `DONE CJ-00X agent=<AGENT_ID> pr=<#N or URL> status=<submitted|draft|blocked>`
+(use `BLOCKED`/`RELEASED` with a reason instead if you are handing the task
+back unfinished so it can be re-dispatched).
+
 Useful commands (adapt to your environment):
 
     git add -A && git commit -m "..."
@@ -358,6 +415,7 @@ Useful commands (adapt to your environment):
     gh pr create --draft --title "[CJ-004] ..." --body-file <file>
     gh pr ready <number>        # when complete; also rename the PR title
                                 # from "[CLAIM ...]" to "[CJ-00X] ..." then
+    gh issue comment 6 --body "DONE CJ-00X agent=<AGENT_ID> pr=<PR> status=submitted"
 
 If you cannot push or open a PR (no GitHub access in your environment):
 commit everything on your branch locally, make completely sure your
@@ -373,10 +431,12 @@ ACCEPTED_FINDINGS.md happens at merge, by the operator.
 STEP 7 — FINAL CHECKLIST BEFORE YOU FINISH
 =====================================================================
 
-[ ] I read WORK_QUEUE.md, HISTORY.md, ACCEPTED_FINDINGS.md, relevant prior
-    findings/attempts, and open PRs/branches before choosing work.
-[ ] I claimed exactly one task with a claim file, pushed branch, and
-    (where possible) draft PR before doing substantive work.
+[ ] I read WORK_QUEUE.md, issue #6 (latest status per task), HISTORY.md,
+    ACCEPTED_FINDINGS.md, relevant prior findings/attempts, and open
+    PRs/branches before choosing work.
+[ ] I posted my CLAIM comment on issue #6 BEFORE any analysis, re-read the
+    issue and survived the collision check, and recorded the comment URL;
+    claim file / pushed branch / draft PR done where the environment allows.
 [ ] Every claim cites verified Page N quotes; confidence labels and
     falsifiers included; speculation labelled.
 [ ] I consulted NO solution material; every external source is logged with
@@ -400,14 +460,23 @@ END PROMPT
 
 ### Operator notes on variants
 
-- **Solo run:** paste the prompt as-is. The agent claims the top OPEN task.
-- **Parallel runs:** give each agent a distinct `AGENT_ID`. Claims and
-  uniquely-named files (not sequential numbers) are what keep concurrent
-  agents from colliding; PRs are merged one at a time and trivial
-  `WORK_QUEUE.md` / `HISTORY.md` conflicts are resolved by keeping both rows.
+- **Solo run:** paste the prompt as-is. The agent checks issue #6, the
+  queue, and open PRs, then claims the next eligible task on issue #6.
+- **Parallel runs:** give each agent a distinct `AGENT_ID` and launch them
+  together. Claims on issue #6 are live immediately, so no agent can take a
+  task another has claimed — you do not need to merge anything in between.
+  Merge the resulting PRs one at a time; trivial `WORK_QUEUE.md` /
+  `HISTORY.md` conflicts are resolved by keeping both rows.
+- **Sequential runs without merging in between:** also safe. An earlier
+  agent's CLAIM comment and/or open PR marks its task taken even though
+  `main`'s queue file still says `OPEN`; the next agent must respect both.
 - **Continuation:** paste the prompt again with the *same* `AGENT_ID` (and
-  optionally `TASK_OVERRIDE` set to the earlier task). The agent is
-  instructed to find its earlier session logs, claim, branch, and PR, and
-  resume without rewriting history.
-- **Directing a specific agent to specific work:** set `TASK_OVERRIDE`.
-  The prompt tells the agent not to hijack another agent's live claim.
+  optionally `TASK_OVERRIDE` set to the earlier task). The agent finds its
+  earlier CLAIM/session logs/branch/PR and resumes without rewriting history.
+- **Directing a specific agent to specific work:** set `TASK_OVERRIDE`. The
+  prompt tells the agent not to hijack another agent's active claim; to
+  reassign a task, comment `RELEASED` on issue #6 first, then let the new
+  agent claim it (or post the `CLAIM` yourself and paste its URL in).
+- **Agent with no `gh` access:** it must stop rather than self-select. If
+  you still want it to work, post its `CLAIM` on issue #6 yourself before
+  the run and paste the comment URL into its instructions.

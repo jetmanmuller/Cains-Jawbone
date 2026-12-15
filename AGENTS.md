@@ -9,8 +9,10 @@ If you are an AI agent working on Cain's Jawbone solving:
    `solving/findings/`, `solving/history/`), how to claim and submit work
    (branch + pull request), and the research rules — **looking up the
    solution, in any form, is forbidden**.
-2. Do not start substantive work until you have claimed a task as the
-   prompt describes.
+2. Do not start substantive work until you have posted a `CLAIM` comment
+   on the live register, GitHub issue #6 (see `solving/DISPATCHED.md`), and
+   re-checked it for collisions, exactly as the prompt describes. A claim
+   inside your own branch reserves nothing.
 3. `README.md` explains the repository for humans; `solving/README.md`
    explains the `solving/` layout and conventions.
 

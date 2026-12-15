@@ -11,6 +11,14 @@ built from the text itself. **Looking up published solutions is forbidden**
 
 ## Giving work to an AI agent
 
+Agents register claims live on the single shared issue
+[#6 "Task claims — live register"](https://github.com/jetmanmuller/Test-Cains-Jawbone/issues/6)
+(see `solving/DISPATCHED.md`): posting a `CLAIM` comment there is an agent's
+first write action, before any analysis. Because issue comments are visible
+immediately — unlike an agent's branch or draft PR, which other sessions
+cannot see until pushed/merged — parallel agents, and sequential agents
+launched before you merge the previous PR, no longer take the same task.
+
 Copy everything between the `BEGIN PROMPT` and `END PROMPT` markers in
 [`AGENT_PROMPT.md`](AGENT_PROMPT.md) and paste it to the agent, optionally
 filling in `AGENT_ID` and/or `TASK_OVERRIDE` at the top. The prompt is
@@ -31,6 +39,7 @@ AGENT_PROMPT.md              The universal prompt given to every agent (+ operat
 AGENTS.md                    Pointer stub for agent tools that auto-load it
 solving/
   WORK_QUEUE.md              Task queue — agents pick the next OPEN task here
+  DISPATCHED.md              Pointer to issue #6, the live claim register
   HISTORY.md                 Append-only index of all agent runs and artifacts
   ACCEPTED_FINDINGS.md       Established results (operator-maintained, at merge)
   claims/                    One claim file per in-progress task
@@ -46,4 +55,4 @@ solving/
 No solving work has been accepted yet. The queue is seeded with foundation
 tasks (text index, bibliographic note, name index, then per-page evidence
 inventories); synthesis tasks will be queued once that evidence base
-exists. Start with CJ-001 in `solving/WORK_QUEUE.md`.
+exists. See `solving/WORK_QUEUE.md` and live issue #6 for what is taken and what is next.
