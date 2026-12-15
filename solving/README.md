@@ -7,7 +7,8 @@ Everything agents produce lives here. The full rules are in
 
 | Path | What it is |
 |---|---|
-| `WORK_QUEUE.md` | The task queue. **To find the next piece of work, start here.** Top OPEN row with dependencies met and no live claim is next. Order = priority. |
+| `WORK_QUEUE.md` | The task queue. **To find the next piece of work, start here.** Top OPEN row with dependencies met, no active claim on issue #6, and no open PR is next. Order = priority. Statuses here can lag issue #6/unmerged PRs. |
+| `DISPATCHED.md` | Pointer to the live claim register: **GitHub issue #6** ("Task claims — live register"). Claims are comment-posted there *before* work starts, so parallel agents — and sequential agents whose predecessor's PR is unmerged — cannot take the same task. This file holds no table of its own. |
 | `HISTORY.md` | Append-only index of every agent run and its artifacts. **To find prior solving work, start here**, then follow its links. |
 | `ACCEPTED_FINDINGS.md` | Claims the operator has accepted as established (at PR merge). Agents never edit this file; they propose acceptances in their PR. |
 | `claims/` | One claim file per claimed task: `claims/<TASK-ID>__<AGENT_ID>.md`. This is how concurrent agents see what is taken. |
@@ -22,6 +23,7 @@ edited. Page citations use its printed pagination, `Page 1`–`Page 100`.
 ## Finding prior work (search recipes)
 
 ```bash
+gh issue view 6 --json comments -q '.comments[] | "\(.createdAt) \(.body)"'  # live claims: latest status per task wins
 grep -rn "Page 42" solving/        # everything mentioning a page
 grep -rni "casy ferris" solving/   # everything mentioning a name/topic
 grep -rn "CJ-003" solving/         # everything about a task
@@ -51,10 +53,18 @@ operator does that at merge time when recording acceptances. Dates are
 
 ## Reviewer workflow (operator)
 
-1. Agent opens a PR (draft if partial) from `agent/<AGENT_ID>-<TASK-ID>`.
-2. Review against the PR template: evidence cited by page, sources logged
+1. Before substantive work, the agent posts a `CLAIM` comment on issue #6
+   (the operator may post one on an agent's behalf to pre-assign work).
+   Check there — not just in this repo — for what is taken.
+2. Agent opens a PR (draft if partial) from `agent/<AGENT_ID>-<TASK-ID>`,
+   and comments `DONE`/`BLOCKED`/`RELEASED` on issue #6 at submission.
+3. Review against the PR template: evidence cited by page, sources logged
    with the no-solution affirmation, queue/history updated, handoff present.
-3. On merge: add accepted findings to `ACCEPTED_FINDINGS.md` (assign IDs),
+4. On merge: add accepted findings to `ACCEPTED_FINDINGS.md` (assign IDs),
    flip the queue row to `DONE`, keep both rows if `HISTORY.md` conflicts.
-4. Stale claims (no branch activity for 7 days) may be reclaimed by a later
-   agent; the old claim file stays in the tree as history.
+   If a duplicate PR for the same task somehow exists, merge one and close
+   the other as superseded (linking the merged PR); the closed agent's work
+   may be kept as an independent verification if labelled as such.
+5. Stale issue-#6 claims (no PR/activity for 7 days) may be superseded by a
+   new `CLAIM` referencing them, or `RELEASED` by the operator; old claim
+   files stay in the tree as history.
