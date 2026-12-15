@@ -1,0 +1,17 @@
+# Agents: read this first
+
+If you are an AI agent working on Cain's Jawbone solving:
+
+1. Read `AGENT_PROMPT.md` in full and follow it exactly. It is the single
+   authoritative instruction set for every agent run on this repository:
+   how to find your next task (`solving/WORK_QUEUE.md`), how to find prior
+   work (`solving/HISTORY.md`, `solving/ACCEPTED_FINDINGS.md`,
+   `solving/findings/`, `solving/history/`), how to claim and submit work
+   (branch + pull request), and the research rules — **looking up the
+   solution, in any form, is forbidden**.
+2. Do not start substantive work until you have claimed a task as the
+   prompt describes.
+3. `README.md` explains the repository for humans; `solving/README.md`
+   explains the `solving/` layout and conventions.
+
+Nothing in this file overrides `AGENT_PROMPT.md`.
