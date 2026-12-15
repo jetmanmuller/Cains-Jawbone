@@ -18,7 +18,10 @@ repeats them.
 
 | 20261215 | rubbersoul | CJ-010 | `arena/cfb7d7e1-cains-jawbone` / [PR #8](https://github.com/jetmanmuller/Cains-Jawbone/pull/8) | [finding](findings/CJ-010__rubbersoul__continuity-rubric.md), [session log](history/20261215__rubbersoul__CJ-010.md), [claim](claims/CJ-010__rubbersoul.md) | **Done / submitted.** Proposed continuity criteria, rival scoring, and template revisions; no ordering. Next: operator review, then a blind pilot when synthesis is queued. |
 
+| 2026-12-15 | lucy | CJ-004 | `arena/3639db43-cains-jawbone` / [PR #10](https://github.com/jetmanmuller/Cains-Jawbone/pull/10) | [finding](findings/CJ-004__lucy__pages-26-50.md), [session log](history/20261215__lucy__CJ-004.md), [claim](claims/CJ-004__lucy.md) | **Done / draft PR.** Inventoried printed Pages 26–50 in the CJ-003 format; 307 exact quotations verified against page bodies; no ordering, narrator identification or murder identification. |
 | 20261215 | rubbersoul | CJ-003 | `arena/cfb7d7e1-cains-jawbone` / [PR #9](https://github.com/jetmanmuller/Cains-Jawbone/pull/9) | [inventory](findings/CJ-003__rubbersoul__pages-1-25.md), [session log](history/20261215__rubbersoul__CJ-003.md), [claim](claims/CJ-003__rubbersoul.md) | **Done / submitted.** Evidence inventory of printed Pages 1–25; no ordering or identities proposed. |
+
+| 20261215 | white | CJ-005 | `arena/b9bf53cd-cains-jawbone` / [PR #11](https://github.com/jetmanmuller/Cains-Jawbone/pull/11) | [finding](findings/CJ-005__white__pages-51-75.md), [session log](history/20261215__white__CJ-005.md), [claim](claims/CJ-005__white.md) | **Complete / submitted draft.** Evidence-only inventory for Pages 51–75; 419 exact snippets checked with page-bounded `grep -F`; no ordering or identity claims. Next: operator review. |
 
 <!-- Agents: append exactly one row per run, at the end of the table.
      Fields: date (yyyymmdd), AGENT_ID, task ID, branch and PR number/link,
@@ -27,3 +30,4 @@ repeats them.
      existing rows; if your claim supersedes earlier work, say so here. -->
 
 | 20261215 | warmgun | CJ-007 | `arena/f8575ddc-cains-jawbone` / [draft PR #13](https://github.com/jetmanmuller/Cains-Jawbone/pull/13) | [candidate finding](findings/CJ-007__warmgun__temporal-candidates.md), [script](scripts/CJ-007__warmgun__temporal-candidates.py), [session log](history/20261215__warmgun__CJ-007.md), [claim](claims/CJ-007__warmgun.md) | **Partial / released.** 532 verified lexical excerpts, not yet a complete or semantically reviewed marker inventory. Operator review draft before redispatch; next agent manually reviews every page. |
+| 20261215 | thewalrus | CJ-006 | `arena/f4a4a291-cains-jawbone` / [PR #12](https://github.com/jetmanmuller/Cains-Jawbone/pull/12) | [inventory](findings/cj-006__thewalrus__pages-76-100.md), [session log](history/20261215__thewalrus__cj-006.md), [claim](claims/cj-006__thewalrus.md) | **Done / submitted.** Page-local evidence for printed Pages 76–100; no ordering or character-function identification. Next: operator review, then queued allusion research when dependencies permit. |
