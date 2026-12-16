@@ -2,7 +2,7 @@
 
 - Task: CJ-022
 - Agent ID: fitzwallace · Branch: `arena/1b5b571d-cains-jawbone` · Date: 20261216
-- Status: Proposed; one Possible adjacency candidate, all other seed outcomes unresolved
+- Status: Independently verified; bounded interpretation accepted at Possible for Page 12 → Page 13 only (AF-CJ-027); all other seed outcomes unresolved
 - Depends on: AF-CJ-001–AF-CJ-006 (accepted page/name/boundary evidence, not exhaustive interpretation); AF-CJ-010 (provisionally accepted continuity protocol at Possible); AF-CJ-018 (independently re-scored Pages 1–5 pilot outcome only). See [boundary dossier](../findings/CJ-022__fitzwallace__boundary-audit.txt) and [reproduction/search script](../scripts/CJ-022__fitzwallace__boundary-audit.py).
 
 ## Proposed ordering
