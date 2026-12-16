@@ -3,7 +3,7 @@
 - Task: CJ-013 — VERIFY CJ-002–CJ-006 inventories into ACCEPTED_FINDINGS.md
 - Agent ID: fitzwallace
 - Branch: `arena/1b5b571d-cains-jawbone`
-- PR: pending
+- PR: [#23](https://github.com/jetmanmuller/Cains-Jawbone/pull/23) (draft)
 - Claimed: 2026-12-16 14:46 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7774695847 (posted before substantive analysis; collision re-check survived: yes)
 - Status: SUBMITTED (scoped completion; CJ-006 remains for a later claimant)
