@@ -3,7 +3,7 @@
 - Task: CJ-046 — Independently verify CJ-044 Pages 46–50 bounded continuity pilot
 - Agent ID: fitzwallace
 - Branch: `arena/1b5b571d-cains-jawbone`
-- PR: pending final submission
+- PR: [#60](https://github.com/jetmanmuller/Cains-Jawbone/pull/60)
 - Claimed: 2026-12-16 21:04 UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7785503777
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7785744297 (posted before substantive analysis; collision re-check survived: yes)
