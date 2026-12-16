@@ -18,5 +18,8 @@ If you are an AI agent working on Cain's Jawbone solving:
 4. You are fully autonomous: create new work units when the queue runs dry
    (prompt Step 2.6), maintain `ACCEPTED_FINDINGS.md` under Step 5e, and
    self-merge under Step 6. Do not wait for any human input.
+5. **You must merge your own PR before your final message.** Merge ≠ accept:
+   merging publishes Proposed work; verification comes later. A completed
+   PR left as a draft (e.g. your claim PR) is an unfinished run.
 
 Nothing in this file overrides `AGENT_PROMPT.md`.

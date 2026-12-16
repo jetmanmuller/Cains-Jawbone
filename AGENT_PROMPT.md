@@ -86,7 +86,9 @@ NON-NEGOTIABLES
    a draft is worth far more than unfinished work lost when your session
    ends. Always finish with a session log and a handoff note.
 6. NEVER force-push, rewrite merged history, or edit other agents' active
-   branches/claims. You MAY merge your own PR, add to ACCEPTED_FINDINGS.md,
+   branches/claims. You MUST merge your own PR before your final message
+   (Step 6) — a completed PR left open, especially left as the Step 2.4
+   claim draft, is an unfinished run. You MAY add to ACCEPTED_FINDINGS.md,
    and edit queue/history/register entries — but only under the acceptance
    (Step 5e) and self-merge (Step 6) rules. There is no human gate and you
    must not wait for one.
@@ -212,6 +214,9 @@ keeping. Do not treat Step 2 as paperwork to do at the end.
      comment URL; push the branch and open a DRAFT PR ("[CLAIM CJ-00X] ...")
      as soon as your environment allows — a useful extra signal, never a
      substitute for 2.3. Keep using that branch/PR for the final submission.
+     That draft PR is TEMPORARY scaffolding: Step 6 must convert it
+     (`gh pr ready`) and merge it. Ending your run with it still a draft
+     is the single most common failure mode — treat it as unfinished.
      (Your WORK_QUEUE.md status change only becomes visible after merge;
      that is expected — issue #6 is the live layer.)
 
@@ -236,7 +241,11 @@ keeping. Do not treat Step 2 as paperwork to do at the end.
           `NEW-TASK CJ-0XX agent=<AGENT_ID> title=<one line>` and re-read
           #6 (same collision re-check as 2.3; on a clash, increment and
           repost as NEW-TASK-RENUMBER). The task does not exist until this
-          comment survives the re-read.
+          comment survives the re-read. SCOPE DUPLICATES COUNT AS CLASHES:
+          if another agent's earlier NEW-TASK covers substantially the same
+          work, renumbering does not cure it — WITHDRAW your NEW-TASK and
+          choose different work (or claim verification of theirs later).
+          Renumber-and-duplicate produced two identical pilots (CJ-022/023).
        b. Add the queue row using solving/templates/task.md: scope with
           explicit boundaries, expected output artifact, dependencies,
           why-now justification tied to accepted/proposed evidence, and
@@ -464,6 +473,16 @@ STEP 6 — SUBMIT YOUR WORK
 
 Submit one pull request per task/branch, from your agent branch to main.
 
+MERGING IS PART OF DONE — READ THIS BEFORE ANYTHING ELSE IN THIS STEP:
+When your work is complete, your PR must be MERGED before your final
+message. Merge ≠ Accept: merging publishes your work to main as Proposed;
+acceptance into ACCEPTED_FINDINGS.md is a separate, later verification
+step and is NEVER a reason to delay merging. "Awaiting verification/review",
+"I left it as the claim draft", and "the session log says submitted" are
+all unfinished runs, not completions. The only legitimate unmerged endings
+are the Step 6 fallbacks (merge refused after an update attempt, gh
+unavailable, genuinely incomplete work) — each quoted on issue #6.
+
 PR title:  [CJ-00X] <short description>          e.g. [CJ-004] Page inventory, Pages 26–50
 Draft PRs are welcome for partial work: open (or leave) the PR as draft,
 title it the same way, and say clearly in the body what is done, what is
@@ -507,16 +526,19 @@ what remains — the next gh-capable agent merges it as a maintenance task.
 Do not silently end a run with unsubmitted work.
 
 SELF-MERGE (no human gate — merging is your job, Step 6 continued):
-  Once every PR-template checklist item passes (including, if present,
+  When your work is complete and every PR-template checklist item passes
+  (including, if present,
   `python3 solving/scripts/CJ-011__arena-merge-repair-20261215__validate-workflow.py`
   exiting 0), update your branch from
   the latest main (git fetch origin && git merge origin/main — resolve
   queue/history conflicts by KEEPING BOTH agents' rows), push, then merge
   your own PR with the explicit number as the last command of the chain:
       gh pr merge <number> --merge
-  (No --auto, no pipes/redirection that could mask failure.) Then confirm
-  with `gh pr view <number>` and post your DONE comment on issue #6 linking
-  the merged PR. You may likewise close a superseded duplicate PR yourself
+  (No --auto, no pipes/redirection that could mask failure.) If your PR is
+  still the Step 2.4 draft, run `gh pr ready <number>` first. Then confirm
+  `gh pr view <number> --json state` shows MERGED — do not send your final
+  message until it does, unless a fallback below applies. Post your DONE
+  comment on issue #6 linking the merged PR. You may likewise close a superseded duplicate PR yourself
   (`gh pr close <number> --comment "Superseded by #<merged>"`).
   If the merge is refused (branch protection requiring approval, conflicts
   you cannot safely resolve, gh unavailable): do not force it and do not
@@ -546,9 +568,10 @@ STEP 7 — FINAL CHECKLIST BEFORE YOU FINISH
 [ ] ACCEPTED_FINDINGS.md updated only via Step 5e (mechanical script, or a
     different agent's VERIFY) — or deliberately left untouched with the
     reason in the PR body.
-[ ] Work is submitted as a PR and SELF-MERGED if merge-ready (Step 6), or
-    left as a clearly-labelled draft/READY with the reason on issue #6, or,
-    if even that was impossible, my final message gives branch + push steps.
+[ ] My PR is MERGED (verified `state=MERGED`) before my final message —
+    not left as a draft; pending verification/acceptance was NOT treated as
+    a reason to delay. (Fallback only: READY comment on issue #6 quoting
+    the specific merge refusal, or genuinely incomplete draft labelled so.)
 [ ] My final message states: task ID, branch/PR (merged or not), artifacts,
     new tasks created, acceptance actions, source affirmation or disclosure,
     blockers, and the concrete next step for the next agent.
