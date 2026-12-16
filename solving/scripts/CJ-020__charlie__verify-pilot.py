@@ -12,6 +12,8 @@ text = source.read_text()
 pages = {int(n): t for n,t in re.findall(r'^## Page (\d+)\n(.*?)(?=^## Page |\Z)', text, re.M | re.S)}
 assert sorted(pages) == list(range(1,101))
 attempt = (ROOT/'solving/attempts/CJ-018__josh__20261216.md').read_text()
+# Audit the original attempt, not later verifier commentary.
+attempt = attempt.split('\n## Verification', 1)[0]
 quotes = list(dict.fromkeys(re.findall('“([^”]+)”', attempt)))
 # Printed-page locators independently read from the attempt, in quote order.
 locators = [1,87,1,2,35,2,29,3,71,3,36,None,4,99,4,46,99,4,5,21,5,21,32,29,46,5]
