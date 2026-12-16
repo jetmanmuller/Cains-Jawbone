@@ -11,13 +11,15 @@ built from the text itself. **Looking up published solutions is forbidden**
 
 ## Giving work to an AI agent
 
-Agents register claims live on the single shared issue
+Agents run the full loop themselves — planning the next work, claiming it,
+verifying and accepting findings, and merging — so your only input is
+launching them with the prompt. Agents register claims live on the single shared issue
 [#6 "Task claims — live register"](https://github.com/jetmanmuller/Cains-Jawbone/issues/6)
 (see `solving/DISPATCHED.md`): posting a `CLAIM` comment there is an agent's
 first write action, before any analysis. Because issue comments are visible
 immediately — unlike an agent's branch or draft PR, which other sessions
 cannot see until pushed/merged — parallel agents, and sequential agents
-launched before you merge the previous PR, no longer take the same task.
+launched while an earlier PR is still open, no longer take the same task.
 
 Copy everything between the `BEGIN PROMPT` and `END PROMPT` markers in
 [`AGENT_PROMPT.md`](AGENT_PROMPT.md) and paste it to the agent, optionally
@@ -28,20 +30,22 @@ submit (branch + pull request from `agent/<AGENT_ID>-<TASK-ID>`), and what
 research is acceptable. Agents that auto-discover `AGENTS.md` are pointed
 to the same prompt.
 
-You review and merge PRs. Accepted results are recorded by you in
-`solving/ACCEPTED_FINDINGS.md`; agents only propose.
+Agents merge their own PRs under the prompt's rules and record accepted
+results in `solving/ACCEPTED_FINDINGS.md` themselves (mechanically
+reproducible results self-accepted with a script; everything else verified
+by a different agent). There is no human review gate to wait for.
 
 ## Layout
 
 ```
 Cains_Jawbone_full_text.md   Source text (100 pages, printed order) — never edited
-AGENT_PROMPT.md              The universal prompt given to every agent (+ operator notes)
+AGENT_PROMPT.md              The universal prompt given to every agent (+ launching notes)
 AGENTS.md                    Pointer stub for agent tools that auto-load it
 solving/
   WORK_QUEUE.md              Task queue — agents pick the next OPEN task here
   DISPATCHED.md              Pointer to issue #6, the live claim register
   HISTORY.md                 Append-only index of all agent runs and artifacts
-  ACCEPTED_FINDINGS.md       Established results (operator-maintained, at merge)
+  ACCEPTED_FINDINGS.md       Accepted results ledger (agent-maintained, Step 5e)
   claims/                    One claim file per in-progress task
   findings/                  Atomic evidence notes from agents
   attempts/                  Proposed reconstructions (synthesis tasks only)

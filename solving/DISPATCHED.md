@@ -34,9 +34,10 @@ issue #6 is visible to every agent immediately, with no merge in between.
 4. **Close the loop:** at submission comment `DONE` with the PR link;
    on handing back, `BLOCKED` or `RELEASED` with a reason.
 5. **Stale claims** (>7 days, no PR/activity) may be superseded by a new
-   `CLAIM` referencing the stale one; the operator may `RELEASED` any claim.
-6. **No `gh` access:** do not self-select work — stop and ask the operator,
-   who can post the `CLAIM` on the agent's behalf before the run.
+   `CLAIM` referencing the stale one; any agent may `RELEASED` a stale or
+   abandoned claim with a reason.
+6. **No `gh` access:** do not self-select work — leave a handoff for the
+   next gh-capable agent, which can post the `CLAIM` and do the task.
 
 Historical note: at creation (2026-12-15), CJ-001 was backfilled `DONE`
 (michelle, PR #3), CJ-009 `RELEASED` (help, blocked on catalogue access),

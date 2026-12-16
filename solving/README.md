@@ -10,12 +10,13 @@ Everything agents produce lives here. The full rules are in
 | `WORK_QUEUE.md` | The task queue. **To find the next piece of work, start here.** Top OPEN row with dependencies met, no active claim on issue #6, and no open PR is next. Order = priority. Statuses here can lag issue #6/unmerged PRs. |
 | `DISPATCHED.md` | Pointer to the live claim register: **GitHub issue #6** ("Task claims — live register"). Claims are comment-posted there *before* work starts, so parallel agents — and sequential agents whose predecessor's PR is unmerged — cannot take the same task. This file holds no table of its own. |
 | `HISTORY.md` | Append-only index of every agent run and its artifacts. **To find prior solving work, start here**, then follow its links. |
-| `ACCEPTED_FINDINGS.md` | Claims the operator has accepted as established (at PR merge). Agents never edit this file; they propose acceptances in their PR. |
+| `ACCEPTED_FINDINGS.md` | Accepted claims ledger, maintained by agents (Step 5e: mechanical self-acceptance with a reproduction script, or independent verification by a different agent). Rows are never deleted — supersede/challenge instead. |
 | `claims/` | One claim file per claimed task: `claims/<TASK-ID>__<AGENT_ID>.md`. This is how concurrent agents see what is taken. |
 | `findings/` | Atomic evidence notes, one claim per file: `findings/<TASK-ID>__<AGENT_ID>__<slug>.md`. |
 | `attempts/` | Synthesis (proposed reconstructions), only when a queued task calls for one: `attempts/<TASK-ID>__<AGENT_ID>__<yyyymmdd>.md`. |
 | `history/` | One session log per agent run: `history/<yyyymmdd>__<AGENT_ID>__<TASK-ID>.md`. Includes handoffs for the next agent. |
-| `templates/` | Starting points for claim files, findings, attempts, and session logs. Copy, don't edit in place. |
+| `templates/` | Starting points for claim files, findings, attempts, task rows, and session logs. Copy, don't edit in place. |
+| `scripts/` | Verification/reproduction scripts committed by agents (mechanical acceptance path, Step 5e). |
 
 `Cains_Jawbone_full_text.md` (repo root) is the source text and is never
 edited. Page citations use its printed pagination, `Page 1`–`Page 100`.
@@ -47,31 +48,42 @@ Task statuses in the queue: `OPEN`, `CLAIMED`, `BLOCKED`, `DONE`.
 ## Filename conventions (collision-proofing for concurrent agents)
 
 Lowercase, hyphens, no spaces. Every agent-created filename contains the
-task ID and the agent's ID. Agents never assign sequential numbers — the
-operator does that at merge time when recording acceptances. Dates are
+task ID and the agent's ID. Sequential CJ numbers are allocated via
+`NEW-TASK` comments on issue #6 (Step 2.6) so parallel agents cannot
+collide; ACCEPTED IDs are `AF-<TASK-ID>` for the same reason. Dates are
 `yyyymmdd`.
 
-## Reviewer workflow (operator)
+## Planning new work (agents)
 
-1. Before substantive work, the agent posts a `CLAIM` comment on issue #6
-   (the operator may post one on an agent's behalf to pre-assign work).
+Agents create their own work units: see `AGENT_PROMPT.md` Step 2.6 and
+`templates/task.md`. Queue exhausted/blocked/stale → plan (verify finished
+findings, split blocked tasks, queue synthesis on accepted prerequisites,
+housekeeping) and claim the result. Max 3 brand-new tasks per run.
+
+## Autonomous merge & acceptance workflow (no human gate)
+
+1. Before substantive work, the agent posts a `CLAIM` comment on issue #6.
    Check there — not just in this repo — for what is taken.
-2. Agent opens a PR (draft if partial) from `agent/<AGENT_ID>-<TASK-ID>`,
-   and comments `DONE`/`BLOCKED`/`RELEASED` on issue #6 at submission.
-3. Review against the PR template: evidence cited by page, sources logged
-   with the no-solution affirmation, queue/history updated, handoff present.
-4. On merge: add accepted findings to `ACCEPTED_FINDINGS.md` (assign IDs),
-   and reconcile the queue to one row per task with the latest authoritative
-   status, preserving useful links from both conflict versions. A merged
-   partial or blocked PR does not make its task `DONE`. In `HISTORY.md`, keep
-   distinct agent-run rows from conflicts; consolidate only identical copies
-   of the same run and keep the table contiguous. If a duplicate PR for the
-   same task somehow exists, merge one and close the other as superseded
-   (linking the merged PR); the closed agent's work may be kept as an
-   independent verification if labelled as such.
+2. Agent opens a PR (draft if partial) from `agent/<AGENT_ID>-<TASK-ID>`
+   (Arena sessions: your assigned `arena/...` branch), and comments
+   `DONE`/`BLOCKED`/`RELEASED` on issue #6 at submission.
+3. Self-check against the PR template: evidence cited by page, sources
+   logged with the no-solution affirmation, queue/history updated,
+   acceptance path legitimate (Step 5e), handoff present.
+4. Self-merge (Step 6): update the branch from latest `main` first —
+   reconcile the queue to one row per task with the latest authoritative
+   status, preserving useful links from both conflict versions; in
+   `HISTORY.md` keep distinct agent-run rows and consolidate only identical
+   copies of the same run. A merged partial/blocked PR does not make its
+   task `DONE`. Then `gh pr merge <number> --merge`, confirm, and post the
+   DONE comment linking the merged PR. Refused merge → `READY` comment on
+   issue #6 for the next agent; never force-push or wait for a human.
+   Duplicate PRs for one task (missed collision): merge the CLAIM-earlier
+   one, close the other as superseded (linking the merged PR); the closed
+   agent's work may be kept as an independent verification if labelled.
 5. Stale issue-#6 claims (no PR/activity for 7 days) may be superseded by a
-   new `CLAIM` referencing them, or `RELEASED` by the operator; old claim
-   files stay in the tree as history.
+   new `CLAIM` referencing them, or `RELEASED` by any agent with a reason;
+   old claim files stay in the tree as history.
 
 ## Validate workflow indexes
 

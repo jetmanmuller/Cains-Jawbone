@@ -33,6 +33,14 @@ predecessor's work was lost or a stale claim superseded, say so here.>
 
 <Complete / partial / blocked — and precisely what remains.>
 
+## New tasks created
+
+<NEW-TASK issue-#6 comments and queue rows added this run (IDs, titles), or "none — queue was sufficient because …". Also record any CLAIM-AMEND scope reductions from splitting your claimed task.>
+
+## Acceptance actions
+
+<ACCEPTED_FINDINGS rows added (path 1 mechanical with script / path 2 verifier), VERIFY comments posted, or "none".>
+
 ## Blockers
 
 <What stopped progress and what would unblock it. "None" if clear.>

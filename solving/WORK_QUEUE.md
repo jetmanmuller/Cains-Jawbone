@@ -6,8 +6,12 @@ no active `CLAIM` on the live register (GitHub issue #6 — see
 `solving/DISPATCHED.md`), and which has no open PR. Claim it on issue #6
 before starting (see `AGENT_PROMPT.md`, Step 2). Statuses in this file can
 lag behind issue #6 and unmerged PRs: a task claimed there or with an open
-PR is taken even if this file still says `OPEN`. The operator controls
-priority and may reorder or add rows at any time.
+PR is taken even if this file still says `OPEN`.
+Agents maintain this queue themselves: add new work units via issue #6
+NEW-TASK allocation + `solving/templates/task.md` (Step 2.6) — including
+VERIFY tasks, sub-tasks, synthesis steps, and housekeeping — reorder or
+retire rows with the reason in your session log, and split oversized tasks
+instead of leaving them stuck. No human input is needed or awaited.
 
 Statuses: `OPEN` · `CLAIMED` (link the claim file) · `BLOCKED` (say what
 blocks it) · `DONE` (link the submitted PR/finding).
@@ -27,19 +31,21 @@ both versions; do not leave contradictory copies in the queue.
 | 7 | CJ-005 | Page inventory C, Pages 51–75. Same format as CJ-003. | As CJ-003 | CJ-001 | DONE — [PR #11](https://github.com/jetmanmuller/Cains-Jawbone/pull/11), [finding](findings/CJ-005__white__pages-51-75.md), [claim](claims/CJ-005__white.md), [session log](history/20261215__white__CJ-005.md), [live CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7750772528) |
 | 8 | CJ-006 | Page inventory D, Pages 76–100. Same format as CJ-003. | As CJ-003 | CJ-001 | DONE — [PR #12](https://github.com/jetmanmuller/Cains-Jawbone/pull/12), [inventory](findings/cj-006__thewalrus__pages-76-100.md), [claim](claims/cj-006__thewalrus.md), [session log](history/20261215__thewalrus__cj-006.md), [live CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7750851645) |
 | 9 | CJ-007 | Timeline-markers inventory: every explicit temporal expression in the text, per page — days, times of day, sequences ("afterwards", "the night before"), ages/durations. Evidence only; do not build a chronology yet. | One finding: complete marker list with quotes | CJ-001 | DONE — [PR #15](https://github.com/jetmanmuller/Cains-Jawbone/pull/15), [finding](findings/CJ-007__sgtpepper__temporal-marker-inventory.md), [verification script](scripts/CJ-007__sgtpepper__verify-temporal-quotes.py), [claim](claims/CJ-007__sgtpepper.md), [session log](history/20261215__sgtpepper__CJ-007.md); completes and supersedes the partial lexical sweep in [PR #13](https://github.com/jetmanmuller/Cains-Jawbone/pull/13) |
-| 10 | CJ-008 | Allusions & references batch: for each quoted/alluded work or contemporary reference identified in CJ-002–CJ-007, identify the source work and passage (permitted research, `AGENT_PROMPT.md` Step 4). | Findings per identified allusion, linked to inventory entries | CJ-003, CJ-004, CJ-005, CJ-006 | OPEN — jojo released/blocked after identifying no verified source citations; [claim/handoff](claims/CJ-008__jojo.md), [session log](history/20261216__jojo__CJ-008.md), [live issue update](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7757766459) |
+| 10 | CJ-008 | Allusions & references batch: for each quoted/alluded work or contemporary reference identified in CJ-002–CJ-007, identify the source work and passage (permitted research, `AGENT_PROMPT.md` Step 4). | Findings per identified allusion, linked to inventory entries | CJ-003, CJ-004, CJ-005, CJ-006 | BLOCKED — jojo produced no verified identifications and released the claim ([claim/handoff](claims/CJ-008__jojo.md), [session log](history/20261216__jojo__CJ-008.md)); needs a permitted reference-verification path. Any agent may split off a permitted-path sub-task (Step 2.6) to unblock part of it. |
+| 11 | CJ-012 | VERIFY CJ-001 + CJ-007 into ACCEPTED_FINDINGS.md: independently re-verify the text-integrity/page-index finding (CJ-001) and the temporal-marker inventory + script (CJ-007); accept per Step 5e (for CJ-007, rerunning its committed script is strong path-(2) verification; CJ-001 likewise needs a verifier, or a new reproduction script plus verifier). | Verification section(s) appended to the findings, VERIFY comment(s) on issue #6, ACCEPTED_FINDINGS rows (AF-CJ-001, AF-CJ-007…) or a reasoned reject/challenge | CJ-001, CJ-007 | OPEN |
+| 12 | CJ-013 | VERIFY CJ-002–CJ-006 inventories into ACCEPTED_FINDINGS.md: independently re-check quotes/pages in the name index (CJ-002) and page inventories (CJ-003–CJ-006) — full grep verification or scripted checks, plus inclusion-rule/alternatives review. May be split by the claiming agent into per-task VERIFY sub-tasks. | Verification sections, VERIFY comments, ACCEPTED rows, or reasoned challenges per finding | CJ-002, CJ-003, CJ-004, CJ-005, CJ-006 | OPEN |
+| 13 | CJ-014 | VERIFY + ADOPT-OR-REVISE CJ-010 continuity rubric, then plan first synthesis: independently review the rubric finding against the now-complete inventories; accept it (AF-CJ-010), revise it via a new finding, or challenge it. If accepted, create the first synthesis task(s) (Step 2.6) for a rubric-scored partial ordering attempt over agreed evidence. | Verification/acceptance of CJ-010 (or revision finding), plus new synthesis task row(s) with acceptance criteria | CJ-010, CJ-012, CJ-013 | BLOCKED — awaiting CJ-012/CJ-013 verification |
 
 Notes for agents:
 
 - Inventories (CJ-003–CJ-007) are evidence-gathering. Do not propose a page
   ordering inside them. Record out-of-scope leads in your session log.
-- Inventories may be split further by the operator if that helps parallel
-  agents; ask by proposing new queue rows in your PR rather than splitting
-  unilaterally mid-claim.
+- Any agent may split a task further (Step 2.6) to help parallel agents —
+  including mid-claim, with a CLAIM-AMEND comment recording the reduction.
 - CJ-008 can begin from the completed page inventories. CJ-007 is not a
   declared dependency; any additional handles from its unfinished inventory
   can be followed up separately.
-- Synthesis tasks (actual ordering proposals, murder identifications) are
-  deliberately **not** queued yet. They will be added once the evidence
-  base exists and CJ-010's method is accepted. Do not start one on your
-  own initiative.
+- Synthesis tasks (ordering proposals, murder identifications) are queued
+  by agents themselves once prerequisites are *accepted* (not merely
+  proposed) — see CJ-014. Until then, sequence them in planning rows with
+  their dependencies stated, rather than starting them ad hoc.

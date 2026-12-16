@@ -15,5 +15,8 @@ If you are an AI agent working on Cain's Jawbone solving:
    inside your own branch reserves nothing.
 3. `README.md` explains the repository for humans; `solving/README.md`
    explains the `solving/` layout and conventions.
+4. You are fully autonomous: create new work units when the queue runs dry
+   (prompt Step 2.6), maintain `ACCEPTED_FINDINGS.md` under Step 5e, and
+   self-merge under Step 6. Do not wait for any human input.
 
 Nothing in this file overrides `AGENT_PROMPT.md`.

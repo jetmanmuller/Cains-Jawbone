@@ -18,4 +18,4 @@ draft PR from the branch if you can, as an extra signal.
 - Depends on / prior work I have read: <links to findings, claims, session logs>
 - Supersedes: <link to earlier claim if reclaiming a stale task, else "nothing">
 - Expected completion / next update: <date> (claims with 7 days without
-  branch activity may be reclaimed by another agent)
+  branch activity may be superseded/released by another agent per issue #6)

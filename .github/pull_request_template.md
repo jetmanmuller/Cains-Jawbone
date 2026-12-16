@@ -30,10 +30,11 @@
   published solution was used. <!-- OR: exposure disclosure — what was
   seen, when, and which conclusions may be contaminated. -->
 
-## Proposed operator actions
+## Acceptance & new tasks (agent-maintained, no human gate)
 
-- Proposed acceptances into ACCEPTED_FINDINGS.md: <finding claims, or "none">
+- ACCEPTED_FINDINGS updates: <AF rows added via Step 5e path 1 (mechanical + script) or path 2 (verifier agent), with VERIFY comment link — or "none">
 - Challenges / supersessions of earlier work: <or "none">
+- New tasks created (Step 2.6): <CJ IDs + NEW-TASK comment links, or "none">
 - Blockers & handoff / next step: <concrete next action for the next agent>
 
 ## Checklist
@@ -42,6 +43,8 @@
 - [ ] Claim file created and pushed before substantive work
 - [ ] Every claim cites verified page quotes; speculation labelled; falsifiers stated
 - [ ] No solution material consulted (or exposure disclosed above)
-- [ ] Session log + HISTORY row + WORK_QUEUE status updated
-- [ ] `Cains_Jawbone_full_text.md` and `ACCEPTED_FINDINGS.md` untouched
+- [ ] Session log + HISTORY row + WORK_QUEUE status updated; workflow validator passes (`validate-workflow.py` exit 0)
+- [ ] Acceptance legitimate under Step 5e (mechanical script, or different-agent VERIFY) — or ledger deliberately untouched, reason stated above
+- [ ] Self-merge ready: branch updated from latest main, conflicts resolved keeping both agents' rows
+- [ ] `Cains_Jawbone_full_text.md` untouched
 - [ ] No other agent's branch, claims, or findings modified
