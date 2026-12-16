@@ -7,7 +7,7 @@
 
 ## Claim
 
-A fresh page-by-page review of all 100 printed pages found 158 additional exact temporal, rate/pace, or sequence spans that were not represented in CJ-015’s per-page tables, including the three CJ-017 witnesses, and corrected several scope labels. The corrected inventory retains the predecessor’s page-local entries except for a non-temporal contrast row removed from Page 12 and noted classification clarifications. All listed table spans are verified against their stated source page by the committed exact-span verifier. Semantic classifications and coverage remain **Proposed** pending a different-agent review; the manual review does not prove exhaustive completeness.
+A fresh page-by-page review of all 100 printed pages found 158 additional unique printed-page/quote pairs for temporal, rate/pace, or sequence wording that were not represented in CJ-015’s per-page tables, including the three CJ-017 witnesses, and corrected several scope labels. The corrected inventory retains the predecessor’s page-local entries except for a non-temporal contrast row removed from Page 12 and noted classification clarifications. All listed table spans are verified against their stated source page by the committed exact-span verifier. Semantic classifications and coverage remain **Proposed** pending a different-agent review; the manual review does not prove exhaustive completeness.
 
 This is an evidence-only inventory. It makes no page-order, narrator/character identity, murderer, victim, motive, or allusion-source claim. No external identification or solution source is used.
 
@@ -24,7 +24,7 @@ The three challenge witnesses are present verbatim on their printed pages:
 | 7 | “It had always struck me” | Existing comparator: habitual past |
 | 14 | “Some fragments of dejected flesh still lay among the rests of the spilled wine” | Continuative past |
 
-All six cited pages and the additional 158 spans are page-bounded and grep-checked by `solving/scripts/CJ-019__leo__verify-temporal-inventory.py`.
+All six cited pages and the additional 158 unique page/quote pairs are page-bounded and grep-checked by `solving/scripts/CJ-019__leo__verify-temporal-inventory.py`.
 
 ## Review method and inclusion rules
 
@@ -48,7 +48,7 @@ Falsifier: any table quote absent from its stated page falsifies its occurrence 
 
 ## Mechanical verification status
 
-The committed script page-bounds every quote in this corrected inventory, calls fixed-string `grep` for each span, verifies 100 source/inventory headings and 100 review rows, and asserts the three CJ-017 witnesses. Its run checked 619 spans (158 new entries; one inherited non-temporal entry removed) with zero mismatches. It does not establish that every possible semantic expression has been found. AF-CJ-015 remains unchanged and limited to the predecessor’s 464 literal spans; no new `ACCEPTED_FINDINGS.md` row is added by this author-side semantic review.
+The committed script page-bounds every distinct `(printed page, exact quote)` pair in this corrected inventory, calls fixed-string `grep` for each pair, verifies 100 source/inventory headings and 100 review rows, and asserts the three CJ-017 witnesses. Its run checked 619 unique pairs (158 additions; one inherited non-temporal pair removed) with zero mismatches. It does not establish that every possible semantic expression has been found. AF-CJ-015 remains unchanged and limited to the predecessor’s 464 literal spans; no new `ACCEPTED_FINDINGS.md` row is added by this author-side semantic review.
 
 ## Page-by-page review record
 

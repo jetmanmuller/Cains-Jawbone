@@ -1,7 +1,8 @@
 """Mechanical checks for leo's CJ-019 temporal-inventory revision.
 
-This verifies page-local quote membership and the documented page-review
-index. It does NOT prove semantic completeness or validate interpretations.
+This verifies unique (printed page, exact quote) membership pairs and the
+documented page-review index. It does NOT prove semantic completeness or
+validate interpretations.
 """
 from pathlib import Path
 import re
@@ -12,6 +13,8 @@ SOURCE = ROOT / "Cains_Jawbone_full_text.md"
 PARENT = ROOT / "solving/findings/CJ-015__sam__repaired-temporal-inventory.md"
 FINDING = ROOT / "solving/findings/CJ-019__leo__temporal-inventory-audit.md"
 EXPECTED_PAGES = list(range(1, 101))
+# Difference counts are unique (printed page, exact quote) pairs; duplicate
+# identical citations on one page collapse to one pair.
 EXPECTED_NEW_SPANS = 158
 EXPECTED_NEW_RATE_SPANS = {
     (23, "Toll slowly, a match box rhythm"),
@@ -133,7 +136,7 @@ def main() -> None:
 
     print(
         "PASS: 100 source/inventory pages; 100 nonempty page-review rows; "
-        f"{len(new_quotes)} exact page-bounded spans; {grep_checks} grep -F checks; "
+        f"{len(new_quotes)} unique page/quote pairs; {grep_checks} grep -F checks; "
         f"{len(added)} new spans including {len(EXPECTED_NEW_RATE_SPANS)} rate/pace spans; "
         "expected Page 12 non-temporal row removed; "
         "all three CJ-017 witnesses present. Semantic completeness is not tested."
