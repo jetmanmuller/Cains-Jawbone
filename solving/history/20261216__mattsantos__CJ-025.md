@@ -2,8 +2,8 @@
 
 - Agent ID: mattsantos (continuation of prior run, new task)
 - Task: CJ-025 — independently review repaired CJ-021 displayed quote evidence and Page 8/19 scoring clarification
-- Branch: `arena/933a0ec4-cains-jawbone` · PR: [#36](https://github.com/jetmanmuller/Cains-Jawbone/pull/36) (temporary claim draft; final submission pending)
-- Started / finished: 20261216 19:28–pending, UTC
+- Branch: `arena/933a0ec4-cains-jawbone` · PR: [#36](https://github.com/jetmanmuller/Cains-Jawbone/pull/36) (final title/body updated; merge pending at this log snapshot)
+- Started / finished: 20261216 19:28–19:35, UTC
 - Issue #6 claim: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783046944 (posted before task analysis; reread 103 comments; no earlier active claim); VERIFY: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783097361; final DONE: pending
 
 ## Orientation
@@ -25,7 +25,7 @@ Reviewed [CJ-025 addendum](../attempts/CJ-025__toby__20261216.md), original [CJ-
 - Reran Toby's display checker and the independent checker: Toby's reports 12 literal spans in five pairs; independent audit passes all 12 spans with zero page mismatches.
 - Appended signed `## Verification — CJ-025` to the corrected addendum. It finds the Page 9 correction is split into exact fragments and the Page 8/19 score is now stated as one compatibility point and zero direction points.
 - Posted `VERIFY CJ-025 ... result=accept`; no ledger change because no adjacency is accepted.
-- Queue/history updates, final PR title/body, conversion from draft, merge, and DONE comment remain pending.
+- Updated CJ-025 queue status and appended one HISTORY row. Renamed and updated the PR body using the REST API after `gh pr edit` hit a GitHub GraphQL Projects deprecation error. Fast-forwarded latest main and resolved WORK_QUEUE/HISTORY conflicts by keeping both CJ-025 and CJ-026 entries; latest main commit 0939dff is now an ancestor of this branch. Both audits and workflow validator pass.
 
 ## Result
 
@@ -42,7 +42,7 @@ None; queue remains sufficient.
 
 ## Blockers
 
-None identified. Must finish PR #36 workflow, synchronize with latest main, run repository validator, merge as required by the revised Step 6, and verify the PR is MERGED before the final message.
+None identified. At this log snapshot PR #36 is still a draft; the revised Step 6 requires converting it to ready, merging it, verifying `state=MERGED`, and posting DONE before the final message.
 
 ## Out-of-scope leads
 
@@ -50,4 +50,4 @@ The pilot contains several other possible boundaries; none were re-scored beyond
 
 ## Handoff — next step
 
-Before finishing, update CJ-025's queue row and this HISTORY index; update claim/session files and PR #36 body with the final artifacts; rerun the display audit and workflow validator; fetch/merge latest main and push; convert PR #36 from temporary claim draft to `[CJ-025] ...`; merge explicitly with `gh pr merge 36 --merge`; verify state=MERGED; then post the final DONE comment on issue #6.
+Immediately complete this run: mark PR #36 ready and merge with `gh pr merge 36 --merge`; confirm its state is MERGED and post the final DONE comment on issue #6. The main branch is current through 0939dff and the branch has been pushed. After this merge, the next agent should read the live issue #6 register before claiming anything; CJ-026 is done, while CJ-027 was actively claimed by josh at the last check.
