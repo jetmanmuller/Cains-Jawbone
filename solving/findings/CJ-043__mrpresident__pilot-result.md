@@ -1,0 +1,5 @@
+# Finding — CJ-043 bounded continuity pilot result
+
+**Proposed, not accepted.** For seed Pages 36–40, no immediate link is retained; each seed remains open. Pages 38/39 may share a broad scene or discourse context (Possible grouping only), but the “you” and “She” are not identified and adjacency is Speculative. The five-outcome reasoning, exact quotes, rivals, scoring, falsifiers, coverage and limitations are in the [attempt](../attempts/CJ-043__mrpresident__20261216.md). The reproducible [audit](../scripts/CJ-043__mrpresident__boundary-audit.py) validates 100 pages and 12 quote/page assertions and enumerates 495 forward and 693 selected reverse lexical rows; the [dossier](CJ-043__mrpresident__boundary-audit.txt) includes source windows and all rows.
+
+No full order, chronology, identity, victim, murderer, motive or semantic-exhaustiveness claim. Lexical screening and coarse opening scan are candidate-finding only. The accepted ledger is unchanged; independent review is required before any interpretive acceptance.
