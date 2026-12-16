@@ -36,8 +36,8 @@ Local sole primary text and project artifacts listed in the attempt; GitHub issu
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending; interpretive finding deliberately not self-accepted.
+See the signed independent verification appended to the [attempt](../attempts/CJ-029__charlie__20261216.md). CJ-031 verifier mattsantos independently reproduced 200 exact source windows, 495 forward and 297 reverse ranked rows and their lexical overlaps, and all 29 displayed quote/page spans; the author’s checker also passes. The bounded interpretation is **accepted at unchanged Possible confidence only**: P23 → P87 remains a plausible local quoted-fragment hypothesis, not a unique or selected order. P23 → P24 and a missing-line/separate-quotation gap remain live. P86’s quoted ending “kissed the / quiet feet” also yields plausible reverse completions into P24 (“Of Cathleen…”) and P87 (“Of the old bold mate…”); each is one dependent syntax/verse unit without independent corroboration, and neither edge is accepted. The P86 alternatives weaken any preference among these candidate starts but do not eliminate the local grammatical possibility of P23 → P87. The other four seed outcomes remain open; P21/P36 is only a conditional non-adjacency event lead. No full ordering, chronology, identity, murder claim, or exclusivity is accepted. See issue #6 `VERIFY CJ-029` comment and AF-CJ-029 ledger row.
 
 ## Open questions / leads
 
-Independent verifier should re-score 23/87 against 23/24, reverse 86/24 and the gap hypothesis; inspect all five seed outcomes and the conditional 21/36 event lead without assigning identities.
+The independent review found P23/P24 and the P86 reverse completions to both starts remain unresolved. Any later reviewer should preserve these competitors and the gap reading; no source identification or full ordering follows.
