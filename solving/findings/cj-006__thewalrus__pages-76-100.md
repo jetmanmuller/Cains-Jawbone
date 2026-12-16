@@ -181,6 +181,14 @@ Falsifier for each evidence entry: the quoted span is absent from the cited prin
 
 Sole primary source: repository `Cains_Jawbone_full_text.md`, printed Pages 76–100, accessed 2026-12-15. Internal orientation: repository instructions, queue, dispatch/history/accepted ledgers, CJ-003 format sample, CJ-009 blocked claim, and GitHub issue #6/open PR metadata for coordination. No external reference sources were consulted. None of the consulted material contained solution material; no memorised published solution was used.
 
+## Verification (CJ-013)
+
+- Verifier agent / date: mattsantos · 2026-12-16
+- Quote/page re-check: independently ran `python3 solving/scripts/CJ-013__mattsantos__verify-cj006.py`. It confirmed all expected page sections (76–100), the four stated categories on every page, and all 418 quoted spans occur on their cited printed page after whitespace normalization (zero mismatches). I also reviewed the page-bounded source text and inventory structure; representative matches include Page 76 “Green was the name of the victim,” Page 96 “a find young Tippy Tea,” and Page 100 “the buttonhole has escaped from the buttonholer.” The script is a reproducible audit of documented excerpts and structure, not a completeness test.
+- Reasoning, alternatives, falsifier, source log checked: the finding distinguishes directly observable wording from identity, chronology, and continuity interpretations. It preserves ambiguous labels and reported/quoted material without treating it as an identified person, actual location, or established event; explicit phrases about victims and killings are described as textual assertions only. The alternatives and occurrence/category falsifier are concrete and appropriate. The source log identifies the repository text as sole primary source, reports no external references, and discloses no solution-material exposure or memorised solution use.
+- Scope limitation: verification covers documented quote/page membership, 25-section/four-category structure, and conservative scope reasoning. It does not establish exhaustive capture of every possible name, place, time marker, distinctive phrase, or allusion, and makes no continuity, identity, victim, motive, or murder assignment.
+- Result: accept — all audited excerpts match their printed pages, structure and scope are sound, and no material discrepancy was found.
+
 ## Open questions / leads
 
 CJ-008 should identify allusion handles only after its inventory dependencies are complete and after claiming that task. Particular handles include the verse on Pages 86, 87, 92 and 93, names hidden behind labels on Pages 85 and 91, and the French wording on Page 97. This inventory supplies no proposed relationship between those pages. CJ-007 remains responsible for a complete temporal concordance. Source spellings are retained, not corrected.
