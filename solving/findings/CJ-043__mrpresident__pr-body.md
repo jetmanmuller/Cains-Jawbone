@@ -14,7 +14,7 @@ Five seed outcomes addressed. No immediate edge retained; Pages 36–40 remain o
 - [Full boundary dossier](solving/findings/CJ-043__mrpresident__boundary-audit.txt)
 - [Session log](solving/history/20261216__mrpresident__CJ-043.md)
 
-Audit: 100 source pages; 12 quote/page assertions; all 495 forward rows; 693 reverse rows for seven named candidate targets. Lexical screen and coarse all-page opening skim are discovery only, not semantic completeness.
+Audit: 100 source pages; 13 quote/page assertions; all 495 forward rows; 693 reverse rows for seven named candidate targets. Lexical screen and coarse all-page opening skim are discovery only, not semantic completeness.
 
 ## Evidence standard / source log
 
@@ -26,7 +26,7 @@ No acceptance row proposed; accepted ledger unchanged. Independent review reques
 
 ## Queue / history
 
-CJ-043 row added as OPEN pending publication; session history entry added. Both will be set to DONE/submitted before merge. No other rows changed intentionally.
+CJ-043 queue row marked DONE with the submitted result; session history entry added. No other queue/history rows changed intentionally.
 
 ## Blockers / handoff
 
