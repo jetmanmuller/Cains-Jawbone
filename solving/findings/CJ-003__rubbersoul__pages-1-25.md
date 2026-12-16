@@ -184,3 +184,50 @@ Some words may work in more than one register: Page 10's “Hyacinth’s day” 
 ## Open questions / leads
 
 When CJ-008 is unblocked and claimed, take the **Echoes** items as search handles, checking source attribution independently rather than assuming reported attributions are correct. This inventory asserts no sequence or murder identification.
+
+## Verification
+
+### Independent verification — CJ-016
+
+- **Verifier:** leo, on `arena/29a7a06e-cains-jawbone`, 2026-12-16.
+- **Outcome:** Accept the documented, page-local evidence inventory under Step 5e path (2), with the limits stated below. The accepted scope is quote/page membership and the presence of the documented inventory structure; it is not a claim that every possible unnamed referent or subtle allusion has been captured.
+- **Method:** Ran [`CJ-016__leo__verify-cj003.py`](../scripts/CJ-016__leo__verify-cj003.py). The script checks that the source has headings for Pages 1–100 in order; that the finding has one section for each Page 1–25 in order; that each section contains exactly one of each of the four labels `Voice / distinctive`, `Names / setting`, `Time`, and `Echoes`; and that every curly-quoted span in each section occurs verbatim in that same printed page. Result: **25 sections, 331 quoted spans checked, zero page-membership mismatches; all four expected category labels occur once in each section.**
+
+| Printed page | Verified example from the inventory | Spans checked |
+|---:|---|---:|
+| 1 | “I sit down alone at the appointed table” | 11 |
+| 2 | “Then I took them in” | 10 |
+| 3 | “as I took my second pill” | 12 |
+| 4 | “I really think I would have preferred” | 15 |
+| 5 | “I incontinently powdered my nose” | 14 |
+| 6 | “my fellow garden enthusiast” | 13 |
+| 7 | “I had investigated” | 14 |
+| 8 | “I investigated the body before me with the aid of a powerful glass” | 13 |
+| 9 | “my assistant Charles Day” | 9 |
+| 10 | “My mistress wore them” | 12 |
+| 11 | “I was, I supposed, an emotional old fool” | 16 |
+| 12 | “I fumbled two aspirin tablets” | 10 |
+| 13 | “I touched my white cheeks until they blushed” | 13 |
+| 14 | “My ears were becoming attuned” | 12 |
+| 15 | “my dear Lyons” | 17 |
+| 16 | “One’s eyebrows were one’s own” | 14 |
+| 17 | “bad for the hand” | 11 |
+| 18 | “would I have called him to me had it not been for money?” | 10 |
+| 19 | “my people came from the same place as the McCrimmons” | 15 |
+| 20 | “my waking, my strong tea, and my first pill” | 14 |
+| 21 | “I had proved digitalis purpurea” | 17 |
+| 22 | “when we were alone together” | 14 |
+| 23 | “I hate seeing things like this in the paper” | 19 |
+| 24 | “to carry the name of fourteen popes and two anti-popes” | 15 |
+| 25 | “I might just as easily have been a literary bloke” | 11 |
+
+### Reasoning, alternatives, confidence, and source review
+
+- The source confirms that the marked expressions are page-local quotations; for example, Page 1 has “I sit down alone at the appointed table,” Page 10 has “Then came Hyacinth’s day,” and Page 25 has “I might just as easily have been a literary bloke.” The script checks the full quoted set, not just these examples.
+- The inventory distinguishes observed wording from unresolved readings rather than using it to order pages or identify characters. Its examples preserve alternatives: Page 10’s “Then came Hyacinth’s day” / “too late for Jasmine’s day”; Page 17’s “with the Moon on the one hand and the Dawn on the other”; and Page 22’s “he had always been very clement to me.” The finding does not settle whether these are calendrical, venue/name, or other cues, and labels such readings Possible at most. I found no ordering, narrator-identity, or murder-identity claim in the inventory.
+- The falsifiers are checkable: a quoted span absent from its cited page, a missing or duplicate section/category, or source context that contradicts a scope reading. The first two were tested mechanically; the cited alternatives and the finding’s stated limit on exhaustive capture avoid treating ambiguous words as established identifications. I found no reason to challenge the documented inventory.
+- **Confidence retained:** Established for the documented quote/page occurrences and 25-section structure. The inventory’s unresolved referential/allusive readings remain Possible; verification does not upgrade them. Exhaustiveness beyond the recorded items is not accepted or claimed.
+- **Source-log review:** The original finding lists the repository source text and local coordination materials, with no external research reference. For this verification I used the repository text/files and GitHub issue #6 plus PR #20 metadata for task coordination; none contained solution material. No external puzzle/solution source was consulted, and I did not use remembered solution material. The original author’s no-memory statement is their attestation; I cannot independently test another person’s private recollection.
+
+**Signed:** leo, CJ-016 verifier, 2026-12-16. The matching `VERIFY ... result=accept` is recorded on issue #6; see the accepted-ledger entry for the comment link.
+

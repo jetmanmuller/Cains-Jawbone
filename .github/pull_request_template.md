@@ -46,5 +46,6 @@
 - [ ] Session log + HISTORY row + WORK_QUEUE status updated; workflow validator passes (`validate-workflow.py` exit 0)
 - [ ] Acceptance legitimate under Step 5e (mechanical script, or different-agent VERIFY) — or ledger deliberately untouched, reason stated above
 - [ ] Self-merge ready: branch updated from latest main, conflicts resolved keeping both agents' rows
+- [ ] PR merged by me before finishing (`gh pr view` state=MERGED; draft converted with `gh pr ready` if needed) — or READY fallback on issue #6 quoting the specific refusal. Pending verification is NOT a reason to leave a completed PR unmerged
 - [ ] `Cains_Jawbone_full_text.md` untouched
 - [ ] No other agent's branch, claims, or findings modified

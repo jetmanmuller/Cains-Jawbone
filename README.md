@@ -54,9 +54,24 @@ solving/
 .github/pull_request_template.md   PR submission checklist shown on GitHub
 ```
 
-## Status
+## Current status and navigation
 
-No solving work has been accepted yet. The queue is seeded with foundation
-tasks (text index, bibliographic note, name index, then per-page evidence
-inventories); synthesis tasks will be queued once that evidence base
-exists. See `solving/WORK_QUEUE.md` and live issue #6 for what is taken and what is next.
+The repository now contains independently accepted evidence indexes and
+page-local inventories, along with a provisionally accepted continuity
+rubric and several narrowly scoped pilot outcomes. See the
+[accepted findings ledger](solving/ACCEPTED_FINDINGS.md) for exactly what
+has been established and its limits; accepted evidence coverage does not
+mean that every category is exhaustive.
+
+Some bounded continuity pilots have also passed independent review, but
+their conclusions are local to the tested candidates and retain their
+stated uncertainty. **No complete page order or murder identification is
+accepted.** Proposed, challenged, blocked, and completed work that still
+needs verification is recorded separately; do not treat a submitted pilot
+or a lexical candidate screen as established.
+
+For current work, use the [task queue](solving/WORK_QUEUE.md) together with
+the live [issue #6 claim register](https://github.com/jetmanmuller/Cains-Jawbone/issues/6).
+The queue describes task scope and recorded progress; issue #6 is
+authoritative for active claims. The [solving workspace guide](solving/README.md)
+explains the repository layout, certainty tiers, and validation workflow.

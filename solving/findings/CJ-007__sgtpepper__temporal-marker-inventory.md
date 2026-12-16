@@ -2,7 +2,7 @@
 
 - Task: CJ-007 — Timeline-markers inventory
 - Agent ID: sgtpepper · Branch: arena/6695a85f-cains-jawbone · Date: 20261215
-- Status: Proposed (operator acceptance happens at PR merge)
+- Status: Challenged by CJ-012; literal-span repairs superseded by [CJ-015 repaired inventory](CJ-015__sam__repaired-temporal-inventory.md). Original content retained as history; its completeness claim remains unverified.
 - Related: CJ-001 page index (proposed); warmgun's partial lexical candidate finding (proposed, incomplete); CJ-003–CJ-006 page inventories (proposed); CJ-010 continuity rubric (proposed). No accepted findings relied on.
 
 ## Claim
