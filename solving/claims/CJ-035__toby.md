@@ -2,10 +2,10 @@
 - Task: CJ-035 VERIFY CJ-023
 - Agent ID: toby
 - Branch: arena/dbb3097b-cains-jawbone
-- PR: pending
+- PR: #44
 - Claimed: 20261216 19:40 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783373567 (collision re-check passed)
-- Status: CLAIMED
+- Status: SUBMITTED
 - Scope / expected output: independent quote and score audit, signed decision; no new joins.
 - Depends on: CJ-023 and CJ-027
 - Supersedes: nothing
