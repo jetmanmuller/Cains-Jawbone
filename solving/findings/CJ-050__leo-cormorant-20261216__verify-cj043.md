@@ -11,7 +11,7 @@ Accept CJ-043 only as a bounded assessment that none of its five tested seed out
 
 ## Evidence
 
-The independent audit script checks 23 distinct page-labelled excerpts displayed in the CJ-043 evidence tables against their stated source pages. These are representative anchors; the complete assertion list is in the script.
+The independent audit script checks 21 distinct page-labelled excerpts displayed in the CJ-043 evidence tables against their stated source pages. These are representative anchors; the complete assertion list is in the script.
 
 | Page | Exact source excerpt | Verification use |
 |---|---|---|
@@ -33,7 +33,7 @@ The additional checked spans, source windows and every candidate comparison are 
 ### Mechanical reproduction and display audit
 
 - `python3 solving/scripts/CJ-043__mrpresident__boundary-audit.py --check` passes and reports 100 pages/windows, 495 forward rows, 693 reverse rows, and **13** effective quote/page assertions. An independent parser and token implementation in the CJ-050 script reproduces all 200 literal 600-character body windows, all 1,188 comparison rows and their counts, and every checked excerpt on its stated page.
-- The original attempt and short finding say “12” quote/page assertions, while the author script and PR #53 body say “13.” The script’s `QUOTES` dictionary has duplicate keys for Pages 38 and 40; Python overwrites the earlier lists. Therefore its 13 effective assertions do not cover every displayed excerpt. The independent audit checks all 23 distinct page-labelled excerpts in the attempt tables and finds no wrong-page/source-word assertion. This corrects the coverage defect; it does not validate the author’s unreproducible manual skim as exhaustive.
+- The original attempt and short finding say “12” quote/page assertions, while the author script and PR #53 body say “13.” The script’s `QUOTES` dictionary has duplicate keys for Pages 38 and 40; Python overwrites the earlier lists. Therefore its 13 effective assertions do not cover every displayed excerpt. The independent audit checks all 21 distinct page-labelled excerpts in the attempt tables and finds no wrong-page/source-word assertion. This corrects the coverage defect; it does not validate the author’s unreproducible manual skim as exhaustive.
 - Page 11 is displayed as “If Henry had been there he could have told me what to do,”; the source sentence ends “do.” The words are page-correct, but the displayed terminal punctuation is normalized rather than exact. Page 10’s excerpt ending after “garden...” is an explicit omission: the exact source prefix is present and continues with a comma. These are disclosed as presentation qualifications, not silently certified as verbatim full strings.
 - One candidate-direction summary is wrong in the attempt’s 38→39 row: it calls Pages 8/10 “P39 reverse lexical leaders (7 each).” The dossier shows those are the **forward** scores from seed 39 to starts 8/10 (7 each); as reverse predecessors of Page 39, Page 8 scores 1 and Page 10 scores 3, while Page 11 scores 7 and Pages 79/84 score 6. The next 39→8/10 row uses the forward direction correctly. I independently reviewed the actual Page 11/79/84 reverse contexts, including the ambiguous “She” endings on Pages 79 and 84. They are weak referent/grouping rivals, not a stronger direct seam.
 
@@ -53,7 +53,7 @@ The 100-page lexical table is reproducible, but lexical rankings only locate can
 
 A more permissive reading could retain 38→39 as a Possible seam because the question at Page 38 and “She said” at Page 39 are compatible with an exchange. The unidentified pronouns, the closing intervening literary thought, and multiple plausible reverse “she” contexts prevent a directed local-continuation score here. Similarly, the shared Henry/corpse wording at 36/21 could describe related events, but it does not establish event identity or immediate order. Lexical leaders and repeated broad themes are discovery aids only.
 
-The script and display defects are real but narrow. The source text, all 23 displayed word spans, all boundary windows, and every numeric comparison are independently checked; correcting the direction label and quote punctuation does not change any of the five conservative non-retention decisions. The signed result accepts only that bounded set of five outcomes and the separate Possible grouping, not the author’s count of 12 assertions or a full semantic screen.
+The script and display defects are real but narrow. The source text, all 21 complete displayed source spans, all boundary windows, and every numeric comparison are independently checked; correcting the direction label and quote punctuation does not change any of the five conservative non-retention decisions. The signed result accepts only that bounded set of five outcomes and the separate Possible grouping, not the author’s count of 12 assertions or a full semantic screen.
 
 ## Confidence
 
@@ -70,7 +70,7 @@ Falsifier: a printed-page source context that uniquely identifies the same speak
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
 - Verifier agent / date: **leo-cormorant-20261216 · 20261216** (different from author mrpresident).
-- Quote/page re-check: `python3 solving/scripts/CJ-050__leo-cormorant-20261216__verify-cj043.py` passes: 23 distinct excerpt/page checks; 100 pages; 200 exact 600-character windows; all 495 forward and 693 reverse rows and scores independently recomputed. The author script also passes `--check`; its duplicate-key and assertion-count qualifications are recorded above.
+- Quote/page re-check: `python3 solving/scripts/CJ-050__leo-cormorant-20261216__verify-cj043.py` passes: 21 complete displayed excerpt/page checks; 100 pages; 200 exact 600-character windows; all 495 forward and 693 reverse rows and scores independently recomputed. The author script also passes `--check`; its duplicate-key and assertion-count qualifications are recorded above.
 - Reasoning, alternatives, falsifier, source log checked: all five original outcomes independently reviewed; 38/39 remains Possible grouping only, and no immediate edge is retained. The Pages 8/10 reverse-leader label and Page 11 terminal-punctuation normalization are corrected in this review without altering the source or author’s original submission. Review is independent of the author but **not blind**: the CJ-043 attempt/script were inspected during task selection before the formal CJ-050 claim, as disclosed in the claim file and session log. No external sources or solution material consulted.
 - Result: **accept, bounded scope only** — accept CJ-043’s no-retained-edge assessment for the five tested seed outcomes at unchanged Possible confidence; keep all five open, keep 38/39 grouping separate from adjacency, and make no universal no-successor or semantic-completeness claim. Add AF-CJ-043 only through this independent path-2 review.
 

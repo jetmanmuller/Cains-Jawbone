@@ -6,7 +6,7 @@ Run from any directory with:
 
 This verifier independently parses the source pages, reconstructs the 600-
 character boundary windows and every published lexical count, and checks all
-23 distinct page-labelled source excerpts in the CJ-043 attempt. The lexical
+21 distinct page-labelled source excerpts in the CJ-043 attempt. The lexical
 screen is a reproducibility check only, not evidence of semantic completeness.
 """
 from __future__ import annotations
@@ -34,8 +34,11 @@ STOP = set(
 QUOTE_SPANS = (
     (36, "I would give him another day, and then. . . ."),
     (36, "He had buried the corpse ; only the eyes showed."),
-    (21, "To reckon with Henry! That was never easy."),
-    (21, "bending over the body of his latest victim."),
+    (
+        21,
+        "To reckon with Henry! That was never easy. Just beyond the laurels, "
+        "I turned sharply and there he was, bending over the body of his latest victim.",
+    ),
     (11, "If Henry had been there he could have told me what to do"),
     (22, "He always talked to me about murder"),
     (37, "Death’s clumsy fingered, that was the really frightful thing :"),
@@ -60,10 +63,10 @@ QUOTE_SPANS = (
     ),
     (39, "They made a bet."),
     (8, "Could I be developing a green-eyed streak?"),
-    (10, "Then came Hyacinth’s day."),
     (
         10,
-        "He laughed when he remembered that, as we were walking round the garden",
+        "Then came Hyacinth’s day. He laughed when he remembered that, as we "
+        "were walking round the garden",
     ),
     (40, "What chemistry! That the winds are really not infectious."),
     (
@@ -271,7 +274,7 @@ def main() -> None:
         "QUALIFICATION: the CJ-043 script's QUOTES dictionary repeats keys "
         f"{duplicate_keys}; Python overwrites earlier P38/P40 lists, leaving "
         f"{effective_checks} effective assertions (script output says 13, "
-        "while attempt/finding say 12). The independent 23-span audit covers "
+        "while attempt/finding say 12). The independent 21-span audit covers "
         "the displayed excerpts the author script omits. P11's displayed "
         "terminal comma differs from the source period; P10's ellipsis is an "
         "explicit abbreviation whose source prefix is exact."
