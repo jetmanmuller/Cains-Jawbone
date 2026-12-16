@@ -184,6 +184,14 @@ Falsifier: for an occurrence, a page-bounded comparison showing the quoted strin
 - GitHub issue #6 and PR/branch metadata (2026-12-15): coordination only.
 - No external research sources were consulted. None of the consulted materials contained solution material, and no memorised published solution was used.
 
+## Verification (CJ-013)
+
+- Verifier agent / date: fitzwallace · 2026-12-16
+- Quote/page re-check: independently ran `python3 solving/scripts/CJ-013__fitzwallace__verify-cj005.py`. The script confirms the 25 expected page sections (Pages 51–75), all four stated inventory categories on each page, and all 419 quoted excerpts occur on their cited page after whitespace normalization (zero mismatches). I also read the cited source pages directly; for example Page 51 contains “As I was not staying, but only passing through,” Page 66 contains “the find old Head,” and Page 70 contains “BNut after all I was not going.” The latter transcription forms are preserved as printed, not silently emended.
+- Reasoning, alternatives, falsifier, source log checked: reviewed the category definitions and all page entries against source Pages 51–75. Names, places, scene cues, local time expressions, and unassigned reference handles are distinguished conservatively; remembered/reporting contexts are not turned into inter-page chronology. Checked the alternatives and explicit caveat that this is a selected evidence inventory, not exhaustive allusion capture. The cited source log names only repository materials and states no external research or solution material was consulted. The finding's occurrence/page falsifier is concrete and was tested by the page-bounded audit.
+- Scope limitation: acceptance covers the documented inventory, its page/category structure, and the reviewed textual occurrences/classifications. It does not certify that every possible name, temporal phrase, allusion, or distinctive phrase on the pages was captured, and it establishes no continuity, identity, motive, victim, or murder assignment.
+- Result: accept — all audited excerpts match their printed pages, the structure and scope are sound, and no material discrepancy was found.
+
 ## Open questions / leads
 
 When CJ-008 is eligible and claimed, its researchers can use the quotation and reference handles above as starting points, while independently checking the source works and recording any external-source log. This inventory does not assert an order, an identity, a victim, a motive, or a murder assignment.
