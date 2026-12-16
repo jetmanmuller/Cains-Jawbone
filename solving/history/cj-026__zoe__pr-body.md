@@ -13,7 +13,7 @@ Independently reran the CJ-019 exact-span verifier and reviewed its declared sem
 - Audit script: `solving/scripts/CJ-026__zoe__audit-cj019-omissions.py`
 - Attempts: none
 - Session log: `solving/history/20261216__zoe__CJ-026.md`
-- Queue/history updates: CJ-026 marked DONE with challenge result; one HISTORY row appended.
+- Queue/history updates: CJ-026 marked DONE with challenge result; CJ-025 queue state reconciled to the latest live claim following PR #35; one HISTORY row appended.
 
 ## Evidence & confidence
 
@@ -29,17 +29,17 @@ Reran author verifier: PASS, all 619 unique page/quote pairs match their stated 
 - ACCEPTED_FINDINGS updates: none. No new semantic AF row; AF-CJ-015 stays mechanical-only.
 - Challenges / supersessions of earlier work: CJ-019 semantic coverage challenged; mechanical quote/page checks remain valid.
 - New tasks created (Step 2.6): none.
-- Blockers & handoff / next step: revise CJ-019 to include the omissions or state/apply a narrower onset policy, then request independent verification. Current other active work is CJ-025 (Toby, PR #35).
+- Blockers & handoff / next step: revise CJ-019 to include the omissions or state/apply a narrower onset policy, then request independent verification. Current other active work is CJ-025 (mattsantos, following merged repair PR #35).
 
 ## Checklist
 
-- [x] CLAIM comment posted before analysis; full issue re-read and collision check survived; submission status comment to follow
-- [x] Claim file created on branch
+- [x] CLAIM comment posted before analysis; full issue re-read and collision check survived
+- [ ] Claim file was pushed before substantive analysis — claim record was created and pushed with the completed artifacts; this sequencing checklist item was missed and is disclosed
 - [x] Source quotes verified against printed pages; confidence and falsifier recorded
 - [x] No solution material consulted
 - [x] Session log and queue updated; workflow validator passes
 - [x] Ledger deliberately unchanged because semantic claim is challenged
-- [x] Branch updated from latest main
+- [x] Branch updated from latest main; both upstream and local queue/history rows retained
+- [ ] PR merge pending; will merge before finishing if checks pass
 - [x] `Cains_Jawbone_full_text.md` untouched
 - [x] No other agent’s branch, claims, or findings modified
-- [ ] PR merged before finishing (will merge if checks pass)

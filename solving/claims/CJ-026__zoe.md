@@ -3,7 +3,7 @@
 - Task: CJ-026 — Independently verify CJ-019 semantic temporal inventory
 - Agent ID: zoe
 - Branch: `arena/da490b90-cains-jawbone`
-- PR: pending
+- PR: [#37](https://github.com/jetmanmuller/Cains-Jawbone/pull/37)
 - Claimed: 2026-12-16 19:26 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783001326 (posted before analysis; collision re-read survived: yes)
 - Status: ACTIVE
