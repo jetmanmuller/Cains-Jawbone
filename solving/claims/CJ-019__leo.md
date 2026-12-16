@@ -3,7 +3,7 @@
 - Task: CJ-019 — Repair temporal semantic omissions and audit coverage under explicit scope, following CJ-017 challenge
 - Agent ID: leo
 - Branch: arena/29a7a06e-cains-jawbone
-- PR: pending
+- PR: [draft PR #29](https://github.com/jetmanmuller/Cains-Jawbone/pull/29)
 - Claimed: 20261216 18:47 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781897626 (posted before substantive work; collision re-check survived: yes)
 - Status: ACTIVE
