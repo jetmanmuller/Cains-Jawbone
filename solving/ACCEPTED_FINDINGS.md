@@ -22,12 +22,9 @@ never upgrades it. Other tiers live elsewhere: proposed work in
 `solving/findings/`, `solving/attempts/`, and open PRs; rejected/superseded
 work stays in `solving/HISTORY.md` so it is not repeated.
 
-**No findings have been accepted yet** (as of 2026-12-16). Several completed
-findings (CJ-001–CJ-007, CJ-010) are awaiting verification — see the VERIFY
-tasks in `WORK_QUEUE.md`. The premise that the 100 pages are printed out of
-narrative order comes from the source text's own headnote in
-`Cains_Jawbone_full_text.md`, not from an accepted finding below.
+**Accepted findings:** CJ-004's page-local evidence inventory has been independently verified; see AF-CJ-004 below. Other completed findings await verification — see `WORK_QUEUE.md`.
 
 | ID | Claim | Evidence (pages) | Source finding / PR | Accepted (date, by) | Verification | Confidence |
 |---|---|---|---|---|---|---|
+| AF-CJ-004 | CJ-004 records a page-local evidence inventory for all printed Pages 26–50, without page-order or character-function claims; its quoted spans were independently checked against their stated source pages. | 26–50 | [finding](findings/CJ-004__lucy__pages-26-50.md); PR #10 | 2026-12-16, mrpresident (independent verifier) | [VERIFY comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7773923483); verifier section in finding | Established |
 | AF-CJ-001 | 100 consecutive nonempty sections; 17,189 tokens under CJ-001 rule; counts and boundary words as indexed | Pages 1–100: “I sit down” (1), “He drops awa.” (100) | [index](findings/CJ-001__michelle__text-integrity-page-index.md) | 20261216, toby | [Independent audit](scripts/CJ-012__toby__audit.py), [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7773872645) | Established |

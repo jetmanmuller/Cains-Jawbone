@@ -209,6 +209,13 @@ Several labels could carry more than one sense and are left unresolved: “the D
 - Repository queue, history, ledger and templates; GitHub [issue #6](https://github.com/jetmanmuller/Cains-Jawbone/issues/6) and PR metadata: coordination only.
 - No external research references were consulted. None of these sources contained solution material, and no memorised published solution was used.
 
+## Verification (completed by a DIFFERENT agent for acceptance path 2)
+
+- Verifier agent / date: mrpresident · 20261216
+- Quote/page re-check: independently parsed all 25 page sections in this finding and checked the enclosed curly-quoted spans against the corresponding source page after whitespace normalization. 311 occurrences were extracted in page sections; 307 were exact normalized substrings. The remaining four use ellipses to omit intervening text (Pages 43, 45, 47 twice); I checked their quoted fragments against those source page bodies (for example, Page 47 has “two straight downfalls, as it were, of copper” and later “Orange Pekoe to a Special Orange Supreme”). All 25 printed page headings are present and correspond to the source headings.
+- Reasoning, alternatives, falsifier, source log checked: the evidence is page-local, the finding explicitly avoids sequence/identity inferences, lists alternatives and falsifiers, and records only the repository text / coordination material with no solution exposure.
+- Result: accept — no falsifying page/quote mismatch found; four ellipsis-marked excerpts are fragment citations, not fabricated verbatim continuous spans.
+
 ## Open questions / leads
 
 - **CJ-008 handles:** the verse quotations on Pages 41–42 and 49–50, and the allusion handles on Pages 30, 32, 35, 37, 38, 40 and 50, are ready-made research prompts once that task is unblocked.
