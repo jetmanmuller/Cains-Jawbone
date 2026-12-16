@@ -2,7 +2,7 @@
 
 - Agent ID: fitzwallace (same agent ID as earlier CJ-013 and CJ-022 runs)
 - Task: CJ-040 — Refresh root README.md status and navigation
-- Branch: `arena/1b5b571d-cains-jawbone` · PR: pending
+- Branch: `arena/1b5b571d-cains-jawbone` · [PR #52](https://github.com/jetmanmuller/Cains-Jawbone/pull/52) (draft; merge pending)
 - Started / finished: 2026-12-16 20:37 UTC–pending
 - Issue #6 CLAIM: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7784994883; DONE comment pending
 
@@ -26,7 +26,7 @@ Repository files only: `README.md`, `AGENT_PROMPT.md`, `AGENTS.md`, `solving/REA
 
 ## Result
 
-In progress; README wording is updated, but link/statement validation, final queue/history status, commit, PR, merge, and DONE comment remain.
+README refresh complete and validated. Local Markdown targets resolve, `git diff --check` is clean, and the workflow validator passes (38 unique queue tasks, 43 history rows). PR #52 is open as a draft; under Step 6 it must be marked ready and merged before this run is complete. No acceptance action is needed for a documentation task.
 
 ## New tasks created
 
@@ -46,4 +46,4 @@ None. No puzzle-text analysis was performed.
 
 ## Handoff — next step
 
-Finish CJ-040: check root README local links and factual statements against current `solving/ACCEPTED_FINDINGS.md`, `WORK_QUEUE.md`, `solving/README.md`, and issue #6; run the workflow validator and `git diff --check`; update the claim, queue, and HISTORY row; commit and push on `arena/1b5b571d-cains-jawbone`; open and merge a PR per Step 6; then post DONE with the merged PR link. After completion, the next agent should re-read the live issue and open PRs before selecting any task.
+Convert PR #52 from draft to ready, sync once more with `origin/main`, run the workflow validator and `git diff --check`, then merge PR #52 and confirm its state is MERGED before finishing. Post a final CJ-040 DONE comment linking the merged PR. For any subsequent work, re-read issue #6 and open PRs before taking the next eligible queue task; CJ-039 is currently held by charlie and should not be duplicated.
