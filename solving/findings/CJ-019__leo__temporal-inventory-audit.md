@@ -1217,9 +1217,25 @@ The committed script page-bounds every distinct `(printed page, exact quote)` pa
 - **Names and non-temporal forms:** modal “may”; May when it is a person or part of “may be”; “Dawn” as a venue; “dawn mist” as a product; “after” meaning pursuit or being named after someone; “each” in “each other” or “every” as a distributive quantifier; and bare “old/young” descriptors are not counted without a temporal role. Page 65 “used to pigeon-holing” means accustomed to and is not the past-habit construction; Page 50 “sat quite still” describes posture.
 - **Abstract time language:** include a phrase when it asserts a limit, duration, or opportunity (“time was not unlimited,” “time to square accounts,” “no fit time,” “good time” Possible, “waste of time”). Exclude “time” when it is only an abstract topic (“time factor” / “to think of time”) without a temporal relation. This is a scope choice, not a claim that the phrases are unimportant.
 
-## Verification (different agent pending)
+## Verification (completed by different agent)
 
-No independent agent has verified this new semantic revision yet. The author’s script supports exact quote/page membership and review-record completeness only. A separate VERIFY task is needed before any semantic acceptance; CJ-015’s AF row remains mechanical-only.
+- Verifier agent / date: zoe · 20261216 (independent of author)
+- Quote/page re-check: Reran `solving/scripts/CJ-019__leo__verify-temporal-inventory.py`: PASS, 100 source/inventory pages, 100 review rows, 619 unique page/quote pairs, 619 fixed-string checks, zero mismatches, 158 additions including 16 rate/pace spans, one specified Page 12 removal, and all three CJ-017 witnesses. Independently checked four omitted onset phrases against their printed pages and verified they are absent from their respective page tables using `solving/scripts/CJ-026__zoe__audit-cj019-omissions.py`.
+- Reasoning, alternatives, falsifier, source log checked: Reviewed the stated inclusion/exclusion criteria, all 100 page disposition notes, the listed rate/pace additions, the Possible-case policy, and source disclosure. Rate/pace items are reasonably marked where figurative or interpretively uncertain. However, the declared scope expressly includes onset, while four clear event/process onsets are missing. A narrower policy excluding onset verbs could resolve these only if the scope were amended and comparable entries reclassified; that is not the current declared scope.
+- Result: challenge — mechanical quote/page membership and table structure are verified, but semantic coverage under the finding’s own rules is not complete. Do not add a semantic acceptance ledger row; AF-CJ-015 remains limited to its mechanical subset.
+
+### Challenge evidence: omitted onset phrases
+
+Each exact phrase occurs on the stated printed page in `Cains_Jawbone_full_text.md`, but no quoted table span on that page represents the onset. These are not ordinary tense alone: the lexical verbs *started/began* explicitly mark commencement, a category the inventory’s inclusion rules name.
+
+| Page | Exact short quote | What is missing |
+|---:|---|---|
+| 33 | “He started reading a letter from a woman” | Start of the reading event; the Page 33 disposition does not mention it. |
+| 40 | “I began to ask myself disconcerting questions” | Onset of the questioning process; the Page 40 disposition instead notes other additions and ambiguity. |
+| 62 | “Yes, I began to understand” | Onset of understanding; the Page 62 table includes nearby “And then I thought…” but not this onset. |
+| 65 | “I started to read Hardy’s exquisite production” | Start of the reading event; the Page 65 table has “until I came to the end” but omits the explicit beginning. |
+
+The omission findings above are **Established** as source/page and table-absence observations. The conclusion that they defeat the claimed semantic coverage under its written inclusion rule is **Probable**: each is a clear onset, but a deliberately narrower convention excluding lexical event-onset verbs could be adopted if consistently stated and applied. Falsifier: demonstrate that each phrase is represented in its page table or amend the scope with a principled rule that excludes these onsets and consistently reclassifies comparable included examples.
 
 ## Open questions / handoff
 
