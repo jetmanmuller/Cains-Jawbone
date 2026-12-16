@@ -1014,3 +1014,11 @@ Page boundaries were not used to merge phrases. A phrase that begins on one page
 The only primary source used was `Cains_Jawbone_full_text.md` in the repository root, read in full on 2026-12-15. Repository workflow documents (`README.md`, `solving/README.md`, `solving/WORK_QUEUE.md`, `solving/HISTORY.md`, `solving/ACCEPTED_FINDINGS.md`, `solving/templates/`) were used for conventions and prior-work coordination. No external source was consulted. No published solution, ordering, or murder identification was consulted or used; no memorised solution material was relied upon.
 
 Every quotation in this finding was checked with a page-bounded exact-substring script, `solving/scripts/CJ-007__sgtpepper__verify-temporal-quotes.py`, which splits the source at its `## Page N` headings and asserts that each quoted span occurs in the cited page body. The script's run count and result are reported in the session log.
+
+## Verification
+
+Toby (toby), CJ-012, 20261216 — challenge literalness and completeness; no blanket acceptance. Both source declarations reviewed for this audit; no external or solution material used.
+
+Established: the original verifier passes 463 spans across 100 pages but normalizes typography and searches fragments separately. Independent page-bounded fixed-string grep (`solving/scripts/CJ-012__toby__audit.py`) finds 38 nonliteral spans (425 literal). Compare Cains_Jawbone_full_text.md Page 4 “intent to buy the day’s buttonhole” (curly apostrophe) and Page 60 “had, with his collaborator, done the trick” (intervening words omitted). Editorial abbreviation can preserve meaning but cannot establish contiguous occurrence. A literal rerun matching those entries would overturn this objection.
+
+Established omission: Page 96 “take castor oil in the morning” has no morning entry. Possible generic rather than dated reference, but quoted time of day falls within the stated rules, unlike object counts. Show a covering entry or explicit exclusion to overturn. Page 1 “to-day is the day” supports a present label; that does not validate all scope notes. Restore source punctuation and full spans, check quotation coverage, then reverify.

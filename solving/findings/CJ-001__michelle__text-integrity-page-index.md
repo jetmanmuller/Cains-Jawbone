@@ -168,3 +168,8 @@ No external sources were consulted. The sole source was `Cains_Jawbone_full_text
 ## Open questions / leads
 
 A future operator-approved integrity check against a publication facsimile could resolve the four possible anomalies. Such comparison was outside this text-only task and could enter a research grey area, so it was not attempted.
+
+## Verification
+
+Toby (toby), CJ-012, 20261216 — accept mechanical index only, Established.
+Independent audit `solving/scripts/CJ-012__toby__audit.py` checked consecutive headings and every row against Cains_Jawbone_full_text.md using alphabetic runs joined by any single allowed connector. All 100 nonempty bodies agree (17,189 tokens; Page 1 “I sit down”, Page 100 “He drops awa.”). Splitting hyphenated words changes the convention, not this result; any row mismatch under the stated rule would reverse acceptance. All four anomaly excerpts match, but deliberate wording remains possible. Original source declaration checked; no external or solution sources used.
