@@ -7,7 +7,7 @@
 
 ## Claim
 
-A fresh page-by-page review of all 100 printed pages found 142 additional exact temporal or sequence spans that were not represented in CJ-015’s per-page tables, including the three CJ-017 witnesses, and corrected several scope labels. The corrected inventory retains the predecessor’s page-local entries except for a non-temporal contrast row removed from Page 12 and noted classification clarifications. All listed table spans are verified against their stated source page by the committed exact-span verifier. Semantic classifications and coverage remain **Proposed** pending a different-agent review; the manual review does not prove exhaustive completeness.
+A fresh page-by-page review of all 100 printed pages found 158 additional exact temporal, rate/pace, or sequence spans that were not represented in CJ-015’s per-page tables, including the three CJ-017 witnesses, and corrected several scope labels. The corrected inventory retains the predecessor’s page-local entries except for a non-temporal contrast row removed from Page 12 and noted classification clarifications. All listed table spans are verified against their stated source page by the committed exact-span verifier. Semantic classifications and coverage remain **Proposed** pending a different-agent review; the manual review does not prove exhaustive completeness.
 
 This is an evidence-only inventory. It makes no page-order, narrator/character identity, murderer, victim, motive, or allusion-source claim. No external identification or solution source is used.
 
@@ -24,15 +24,15 @@ The three challenge witnesses are present verbatim on their printed pages:
 | 7 | “It had always struck me” | Existing comparator: habitual past |
 | 14 | “Some fragments of dejected flesh still lay among the rests of the spilled wine” | Continuative past |
 
-All six cited pages and the additional 142 spans are page-bounded and grep-checked by `solving/scripts/CJ-019__leo__verify-temporal-inventory.py`.
+All six cited pages and the additional 158 spans are page-bounded and grep-checked by `solving/scripts/CJ-019__leo__verify-temporal-inventory.py`.
 
 ## Review method and inclusion rules
 
 I re-read the printed source sections from Page 1 through Page 100, compared each page with CJ-015’s table, and used a broad lexical candidate sweep only as a recall aid. Candidate words were adjudicated against their local syntax and context; the 100-row record below logs the page dispositions, additions, and material exclusions. The candidate sweep is not a proof of completeness and ordinary verb tense alone was not treated as an explicit marker.
 
-Include wording that directly denotes a temporal point or interval, duration, day/date/season/time of day, age or life stage, relative before/after/when relation, endpoint/onset, recency, repetition, frequency, habitual recurrence, continuation, or event/text sequence. Include quoted/alluded language when the temporal words occur on the printed page, while labeling the quoted layer. Ordinals are included when they order an event, experience, relationship, or textual progression (for example, a second dose, a third event, or the first few words); a quantity or rank without a temporal sequence is not automatically a marker.
+Include wording that directly denotes a temporal point or interval, duration, event rate or pace, day/date/season/time of day, age or life stage, relative before/after/when relation, endpoint/onset, recency, repetition, frequency, habitual recurrence, continuation, or event/text sequence. Rate/pace wording is included when it directly qualifies how quickly or slowly an action/process unfolds; no clock duration is inferred from it. Include quoted/alluded language when the temporal words occur on the printed page, while labeling the quoted layer. Ordinals are included when they order an event, experience, relationship, or textual progression (for example, a second dose, a third event, or the first few words); a quantity or rank without a temporal sequence is not automatically a marker.
 
-Exclude ordinary tense without a lexical cue; modal *may*; spatial/pursuit uses of *before*, *after*, and *past*; adversative *yet* or *still*; “still” meaning motionless; proper names, titles, products, and place names that only resemble day/season words; bare age adjectives; distributive “each/every” without recurrence; and object/rank counts that do not order an event or experience. Where both readings remain plausible, the entry is labeled **Possible** or the page record explicitly excludes it. Exact scope rules are not a claim about narrative chronology.
+Exclude ordinary tense without a lexical cue; modal *may*; spatial/pursuit uses of *before*, *after*, and *past*; adversative *yet* or *still*; “still” meaning motionless; proper names, titles, products, and place names that only resemble day/season words; bare age adjectives; distributive “each/every” without recurrence; and object/rank counts that do not order an event or experience. A speed word is excluded when it only describes sensory sharpness or an ordinary trait rather than a process rate (for example, “quick ears”); ambiguous poetic or cognitive uses are marked Possible. Where both readings remain plausible, the entry is labeled **Possible** or the page record explicitly excludes it. Exact scope rules are not a claim about narrative chronology.
 
 ## Confidence and falsifier
 
@@ -48,7 +48,7 @@ Falsifier: any table quote absent from its stated page falsifies its occurrence 
 
 ## Mechanical verification status
 
-The committed script page-bounds every quote in this corrected inventory, calls fixed-string `grep` for each span, verifies 100 source/inventory headings and 100 review rows, and asserts the three CJ-017 witnesses. Its run checked 603 spans (142 new entries; one inherited non-temporal entry removed) with zero mismatches. It does not establish that every possible semantic expression has been found. AF-CJ-015 remains unchanged and limited to the predecessor’s 464 literal spans; no new `ACCEPTED_FINDINGS.md` row is added by this author-side semantic review.
+The committed script page-bounds every quote in this corrected inventory, calls fixed-string `grep` for each span, verifies 100 source/inventory headings and 100 review rows, and asserts the three CJ-017 witnesses. Its run checked 619 spans (158 new entries; one inherited non-temporal entry removed) with zero mismatches. It does not establish that every possible semantic expression has been found. AF-CJ-015 remains unchanged and limited to the predecessor’s 464 literal spans; no new `ACCEPTED_FINDINGS.md` row is added by this author-side semantic review.
 
 ## Page-by-page review record
 
@@ -76,15 +76,15 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 20 | No further marker added. Yet is contrastive; second-best bed is a rank, not temporal order. |
 | 21 | Added never, at last, usually, and latest. After him means pursuit, not temporal succession. |
 | 22 | Added when-alone, two always occurrences, and just as. These mark habitual context and immediate sequence. |
-| 23 | Added never and sudden. First/second has an elided referent and is retained only as a Possible ordinal sequence. |
+| 23 | Added never and sudden. First/second has an elided referent and is retained only as a Possible ordinal sequence. Added quoted “Toll slowly” as a tempo/rate marker. |
 | 24 | Added next in dream next as Possible future sequence; adjacency/poetic syntax remains an alternative. |
 | 25 | Added page-initial After as a Possible incomplete connective. Abstract time-as-topic is excluded; no prior page is inferred. |
 | 26 | Added once settled, hitherto, sudden, and first two killings. The ordinals order referenced events, not people or a full chronology. |
 | 27 | Added usual mixture as habitual. Existing day-after-day, years-ago, age, and morning entries retained. |
 | 28 | Added ever, never, and again. Present/up-to-date and edition-year entries retained. |
-| 29 | Added one never knew as generalized negation. Modal may is excluded. |
-| 30 | Added eternity as an unbounded duration in a rhetorical line; existing night/then entries retained. |
-| 31 | Added often, both sometimes occurrences, and time to square accounts as temporal readiness. Yet is adversative. |
+| 29 | Added one never knew as generalized negation. Modal may is excluded. Added “quick stroll” as an explicit pace/duration phrase. |
+| 30 | Added eternity as an unbounded duration in a rhetorical line; existing night/then entries retained. “Dame Quickly” is a proper name, not a speed marker. |
+| 31 | Added often, both sometimes occurrences, and time to square accounts as temporal readiness. Yet is adversative. Added speeding as an action-rate term and kept “slow” in the bomb simile Possible. |
 | 32 | Added when as a recurring condition within the Earl’s stated habit. |
 | 33 | Added never, quoted present circumstances, and never-again. Just opened is Possible because just may mean only or recently. |
 | 34 | Added fit time, soon, always, and perpetual. Before mine describes gaze direction, not time. |
@@ -95,7 +95,7 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 39 | Added still and always. After rabbits means pursuit, not time. |
 | 40 | Added never. Long she was remains Possible because physical length and duration are both plausible from the local wording. |
 | 41 | Added youth, sometimes, still, and when. Still/first dog is Possible; no dog identity or chronology is inferred. |
-| 42 | Added both sometimes occurrences and cocktail after cocktail. Existing quoted now/then/suddenly/next entries retained. |
+| 42 | Added both sometimes occurrences and cocktail after cocktail. Existing quoted now/then/suddenly/next entries retained. “Quick ears” means keen/sensitive hearing, not temporal speed. |
 | 43 | Added when as a recurring condition. The Dawn is a named venue; it is not treated as daybreak. |
 | 44 | Added first St. Bruno as Possible first serving/experience and second wife as family sequence; no identity or date is inferred. |
 | 45 | Added usually/normally. First half may refer to an interval of the day but leaves that interval unspecified. |
@@ -104,8 +104,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 48 | Added the omitted when clauses. Next to anything is a degree expression, not “next” in time. |
 | 49 | Added still alone as a continuing state. Existing occasions/always/then/first-introduction entries retained. |
 | 50 | Added always think. Still in “sat quite still” describes posture, not duration. |
-| 51 | Added both heartbeat phrases as recurrence/interval. Ninety has no stated unit; none is supplied. |
-| 52 | Added page after page as textual progression, not narrative page order. Existing first-sight and interview-duration entries retained. |
+| 51 | Added both heartbeat phrases as recurrence/interval. Ninety has no stated unit; none is supplied. Added “go slow” as an explicit action-rate marker. |
+| 52 | Added page after page as textual progression, not narrative page order. Existing first-sight and interview-duration entries retained. Added “quickly” as process-rate wording. |
 | 53 | Added at a time as staged cadence; no duration is stated. May is modal. |
 | 54 | Added the last smear as the final serving in the breakfast sequence. Existing day/before-breakfast/once-more entries retained. |
 | 55 | Re-read the full page; existing day-before, first-of-day, holiday, fifth, and once entries cover temporal content; “other fifth” remains unresolved. |
@@ -118,11 +118,11 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 62 | Re-read the full page; the hour-before and Guy Fawkes night are retained. Then in “what then should be said” is inferential; last of gold is an item count. |
 | 63 | Added putting it on again. Existing always/when/Lent/never/second-Sundae entries retained. |
 | 64 | Re-read the full page; last-day, afterwards, before, today, first, always, and until entries retained. |
-| 65 | Re-read the full page; existing until/when/now entries retained. Used to pigeon-holing means accustomed to, not past habitual used-to; every muscle is distributive. |
+| 65 | Re-read the full page; existing until/when/now entries retained. Used to pigeon-holing means accustomed to, not past habitual used-to; every muscle is distributive. “Slow methodical brain” is retained as Possible cognitive pace. |
 | 66 | Re-read the full page; now retained. Before me is spatial and the remaining speculation is not a temporal expression. |
 | 67 | Re-read the full page; first/till/for ever/day/by this time/in the end/as usual entries retained. |
 | 68 | Re-read the full page; date, after, often, simultaneity, and last-meeting entries retained. Yet is adversative. |
-| 69 | Added never previously, the star’s when/now relation, and when one is alone. Before my eyes means in the speaker’s presence, not earlier than. |
+| 69 | Added never previously, the star’s when/now relation, and when one is alone. Before my eyes means in the speaker’s presence, not earlier than. Added “slowly to death” as process-rate/duration wording. |
 | 70 | Re-read the full page; 1912/since, instantaneously, morning, and when entries retained. After all is concessive. |
 | 71 | Added never and the coastguard when clause. Before tea is temporal; once is already recorded. |
 | 72 | Added last paragraphs and first few words as textual-sequence markers, not a narrative chronology. |
@@ -136,10 +136,10 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 80 | Added again, future yet, and preliminary. Old/young alone are not age anchors. |
 | 81 | Re-read the full page; now, retrospect, no-more, and finally entries retained. |
 | 82 | Added third dog and first dog noticed as life/experience sequence; no date or identity is inferred. Existing very-beginning/never entries retained. |
-| 83 | Re-read the full page; one-of-these-days and late-night entries retained. Young flowers are descriptive, not life-stage markers. |
+| 83 | Re-read the full page; one-of-these-days and late-night entries retained. Young flowers are descriptive, not life-stage markers. Added hurried departure and swiftness as action rates; “slow sweet name” remains Possible cadence. |
 | 84 | Re-read the full page; now/today entries retained. Each other is reciprocal, not frequency; the arm phrase is explicitly today. |
 | 85 | Added still going strong. Next room is spatial; next day and often-as-a-schoolboy are retained. |
-| 86 | Re-read the full page; next day, all the while, again, and last week entries retained. |
+| 86 | Re-read the full page; next day, all the while, again, and last week entries retained. “Hasten to inform” is retained as Possible rhetorical immediacy. |
 | 87 | Re-read the full page; again, when, and yet entries retained; no additional in-scope span found. |
 | 88 | Added first quarrel, third son, and began-to-say onset. New distemper is a product/color label, not a temporal marker. |
 | 89 | Added intermittent and ever. Momentary and just-introduced entries retained; long/intermittent wording is quoted speech. |
@@ -150,9 +150,9 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | 94 | Re-read the full page; recent/final/last-night/suddenly/then/every-year entries retained. Children is not itself a temporal anchor. |
 | 95 | Re-read the full page; five minutes, double time, moment, then/after, hour-by-hour/day-by-day/inception/culmination entries retained. |
 | 96 | Re-read the full page; all inherited now/then/while/at-this-moment/time/night/whenever/morning spans retained, including the corrected castor-oil quotation; no scene-time inference. |
-| 97 | Re-read the full page; day/never/before/too-soon/quickly/then entries retained. Quickly describes speed, not a dated interval. |
-| 98 | Re-read the full page; last/then/as-soon-as/finally/yet/May/sunset/evening entries retained. May be is modal, not a separate month date. |
-| 99 | Re-read the full page; closing-day/morning/time/suddenly entries retained. Still in “Still I had three more left” is adversative; three more is quantity. |
+| 97 | Re-read the full page; day/never/before/too-soon/quickly/then entries retained. “Quickly” is an action-rate qualifier, not a clock time. |
+| 98 | Re-read the full page; last/then/as-soon-as/finally/yet/May/sunset/evening entries retained. May be is modal, not a separate month date. Added “not to be hurried” and “money changed hands slowly” as pace markers. |
+| 99 | Re-read the full page; closing-day/morning/time/suddenly entries retained. Still in “Still I had three more left” is adversative; three more is quantity. Added swift/rapidity as Possible rate descriptions in figurative wording. |
 | 100 | Re-read the full page; juncture/last-noticed/May/first-and-last-time entries retained. Past Woolworth’s is spatial movement, not the temporal adverb past. |
 
 ## Corrected per-page inventory
@@ -395,6 +395,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “I am never asked” | Habitual / negation | General absence of invitations. |
 | “It is all so sudden” | Onset / duration | "Sudden" may describe unexpectedness rather than speed; retained as Possible temporal abruptness. |
 | “having his first, and perhaps his second, in there” | Ordinal sequence / ambiguous referent | The wording gives first/second occurrences but omits what is counted; retained as Possible and no referent is supplied. |
+| “Toll slowly, a match box rhythm” | Quoted rate / tempo | “Slowly” directs the cadence of the quoted rhythm; it records pace, not a scene date. |
+
 ### Page 24
 
 | Exact wording | Type | Scope / note |
@@ -457,6 +459,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “after an unsatisfactory visit to the spareroom” | Sequence | "After" the visit. |
 | “On that day---and indeed I was well inspired” | Past | "On that day" anchors the gardening action. |
 | “one never knew” | Generalized negation | "Never" encodes repeated/indefinite absence of knowledge; the phrase is not a dated event. |
+| “a quick stroll among my flowers” | Duration / pace | “Quick” marks the stroll’s brisk/brief pace; no elapsed time is specified. |
+
 ### Page 30
 
 | Exact wording | Type | Scope / note |
@@ -476,6 +480,9 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “Sometimes I felt sudden enough” | Frequency / Possible onset | "Sometimes" is explicit frequency; the following "sudden enough" is syntactically irregular and not treated as a dated event. |
 | “sometimes but triturative” | Frequency / fragment | Second "sometimes" occurrence retained verbatim despite the fragmentary syntax. |
 | “it was time to square accounts” | Opportunity / temporal readiness | "Time to" identifies a perceived occasion or readiness, not a clock reading; "yet could I" nearby is adversative, not temporal. |
+| “the pleasure of speeding” | Possible action rate | “Speeding” names rapid movement as an activity; no travel duration or scene order is inferred. |
+| “only slow and godly and exceeding small” | Possible rate / metaphor | “Slow” may describe the bomb-like simile’s pace, or a non-temporal quality; retained as Possible. |
+
 ### Page 32
 
 | Exact wording | Type | Scope / note |
@@ -680,6 +687,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “beat them twenty-nine times in ten years” | Duration | A ten-year competitive span; the only explicit long interval on the page. |
 | “counted a distinct ninety between each beat of my heart” | Interval / recurrence | The wording gives an interval between beats but does not name a unit; none is inferred. |
 | “Each beat, I saw, puffed out of my breast like purple smoke from an exhaust” | Recurrent event | "Each" distributes over a repeated heartbeat sequence. |
+| “I would have to go slow” | Rate / pace | “Go slow” describes the pace of the contemplated action; no duration is quantified. |
+
 ### Page 52
 
 | Exact wording | Type | Scope / note |
@@ -691,6 +700,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “at my first sight of him” | First occurrence | "First sight" marks the initial perception. |
 | “till the end of my interview, and even after” | Duration / sequence | "Till" closes the interview; "after" extends beyond it. |
 | “page after page” | Sequence / repetition | The phrase orders projected commentary across successive pages of text, not novel pages. |
+| “How quickly the quicksands of crime got hold of the mind’s feet” | Rate / duration | “Quickly” directly describes how rapidly a process unfolds; the phrase is metaphorical and does not date a scene. |
+
 ### Page 53
 
 | Exact wording | Type | Scope / note |
@@ -817,6 +828,7 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “until I came to the end” | Sequence | "Until" marks the limit of the reading. |
 | “when he uncorked his ink” | Past | Temporal clause in the Monk Arnulphus comparison. |
 | “I would now be able to reap the harvest” | Present / future | Present "now" plus prospective "would". |
+| “a slow methodical brain” | Possible cognitive rate | “Slow” may describe the brain’s processing pace; it could also be a general trait, so no timing is inferred. |
 
 ### Page 66
 
@@ -856,6 +868,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “I had never previously deceived myself” | Past / negation | "Never previously" bounds prior experience. |
 | “when yon same star, that’s westward from the pole, had made his course to illume that part of heaven where now it burns” | Past-to-present relation | The "when" clause and "now" explicitly contrast a prior course with the star’s described present; no clock time is inferred. |
 | “when one is alone” | General temporal condition | "When" introduces a recurring circumstance, not a dated episode. |
+| “done slowly to death” | Rate / duration | “Slowly” describes the time-course of the death process; no duration is quantified. |
+
 ### Page 70
 
 | Exact wording | Type | Scope / note |
@@ -995,6 +1009,9 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 |---|---|---|
 | “I must learn Spanish one of these days” | Future / indefinite | "One of these days" is an unspecified future. |
 | “the late night final” | Time of day | "Late night" locates the newspaper's final edition. |
+| “hurried away perforce without gaining her point” | Rate / sequence | “Hurried away” describes a rapid departure, not the page’s position in any chronology. |
+| “daughterly swiftness” | Rate / pace | “Swiftness” directly qualifies the retrieval’s pace; it does not establish a scene duration. |
+| “that slow sweet name” | Possible rate / cadence | “Slow” may describe a prolonged sound/cadence, but could be purely evaluative; retained as Possible. |
 
 ### Page 84
 
@@ -1021,6 +1038,7 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “Next day I let Caroline Jasmine---what a name!---do her very damnedest for my guest” | Future | "Next day" relative to the preceding scene. |
 | “But I was doubtful of her influence all the while” | Duration | "All the while" spans the preceding activity. |
 | “a tool I have used, and shall use again, turned, as it were, under my hand last week” | Past / future repetition | "Last week" is the explicit interval; "shall use again" projects repetition. |
+| “I hasten to inform him or her” | Possible immediacy / pace | “Hasten” can denote prompt communication, though here it may be a rhetorical transition; no chronology follows. |
 
 ### Page 87
 
@@ -1163,6 +1181,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “May be. May be not.” | Wordplay | The phrase puns on the month-name "May"; it is not a separate date reference. |
 | “Sunset was already reddish-purple above the Quarry hills” | Time of day | "Sunset" is the explicit daily marker. |
 | “like a bruise on the breast of the evening” | Time of day | "Evening" reinforces the sunset scene. |
+| “I was not to be hurried” | Pace / delay | “Hurried” describes the intended pace of the action, without specifying elapsed time. |
+| “The money changed hands slowly” | Rate / duration | “Slowly” marks the transaction’s pace; no interval is quantified. |
 
 ### Page 99
 
@@ -1175,6 +1195,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 | “Rather a waste of time, though” | Abstract time | A judgement about wasted time; no interval. |
 | “Suddenly I felt that I had put my foot in it” | Sequence | "Suddenly" marks an abrupt realisation. |
 | “Still I had three more left” | Sequence / continuative | "Still" marks continuation; not strictly temporal. |
+| “swift-darting as the stars” | Possible rate / simile | “Swift” marks rapid movement in a simile; the image does not give a dated interval. |
+| “rapidity resting on depth” | Possible rate / quality | “Rapidity” may describe speed of movement or mental action; the referent is uncertain, so no chronology is inferred. |
 
 ### Page 100
 
@@ -1190,7 +1212,8 @@ The committed script page-bounds every quote in this corrected inventory, calls 
 - **Aspect vs contrast:** Page 2 “yet I alive” and Page 80 “yet it will be” are retained as Possible/temporal because a continuation reading is available; Page 9 “yet one I vaguely distrusted,” Page 12 “Yet the keen eyes…,” Page 14 “yet not like,” Page 20 “and yet,” Page 31 “Yet could I,” Page 38 “Still you couldn’t…,” Page 68 “Yet, I supposed…,” Page 88 “Yet I knew…,” and Page 99 “Still I had…” are adversative and not counted. Page 90 “who yet reserved…” remains Possible between “still” and “nevertheless.”
 - **Spatial or pursuit senses:** Page 8 “before me,” Page 21 “after him,” Page 39 “after rabbits,” Page 66 “before me,” Page 69 “before my eyes,” Page 90 “before me,” and Page 100 “past Woolworth’s” are not temporal relations. The Page 25 initial “After” is retained only as a Possible incomplete connective; it does not authorize a link to another printed page.
 - **Ordinals:** event/experience sequences are included where the wording supports them: Page 3 second pill, Page 10 third point, Page 23 first/second with an omitted referent (Possible), Page 26 first two killings, Page 44 first St. Bruno (Possible) and second wife, Page 54 last serving, Page 58 third/fourth, Page 72 first/last textual positions, Page 77 third wife, Page 82 third/first dog experiences, Page 88 first quarrel/third son, and Page 92 last oysters. Pure spatial rank (“second cellar”), title/rank (“first Lord King”), adjective rank (“second-best bed”), and remaining quantity (“three more left”) are excluded. No person is identified and no full sequence is inferred.
-- **Ambiguous adjectives/metaphor:** Page 23 “so sudden,” Page 33 “just opened,” Page 35 “good time,” Page 40 “Long she was,” Page 41 “still the first dog,” Page 44 “first St. Bruno,” Page 45 “first half,” Page 47 “thunder sunset,” Page 51 “distinct ninety,” Page 56 “young day,” Page 90 “yet reserved,” and Page 91 “at least…last / at last…least” are marked Possible or explained in the page record. They do not support stronger chronology claims.
+- **Ambiguous adjectives/metaphor and rate:** Page 23 “so sudden,” Page 31 “slow,” Page 33 “just opened,” Page 35 “good time,” Page 40 “Long she was,” Page 41 “still the first dog,” Page 44 “first St. Bruno,” Page 45 “first half,” Page 47 “thunder sunset,” Page 51 “distinct ninety,” Page 56 “young day,” Page 65 “slow methodical brain,” Page 83 “slow sweet name,” Page 86 “hasten to inform,” Page 90 “yet reserved,” and Page 91 “at least…last / at last…least” are marked Possible or explained in the page record. They do not support stronger chronology claims. Explicit process-rate wording is included as a rate/pace marker, not converted into a dated interval.
+- **Rate and pace:** Direct speed/tempo descriptions are in scope when they qualify an action or process, including “Toll slowly,” “a quick stroll,” “go slow,” “how quickly” a process unfolded, “done slowly to death,” and “money changed hands slowly.” “Dame Quickly” is a proper name, and “quick ears” denotes sensory acuity rather than rate. Poetic, cognitive, or rhetorical rate descriptions (Pages 31, 65, 83, 86, 99) are included only as Possible. This category records tempo/rate, not elapsed time, a date, or cross-page order.
 - **Names and non-temporal forms:** modal “may”; May when it is a person or part of “may be”; “Dawn” as a venue; “dawn mist” as a product; “after” meaning pursuit or being named after someone; “each” in “each other” or “every” as a distributive quantifier; and bare “old/young” descriptors are not counted without a temporal role. Page 65 “used to pigeon-holing” means accustomed to and is not the past-habit construction; Page 50 “sat quite still” describes posture.
 - **Abstract time language:** include a phrase when it asserts a limit, duration, or opportunity (“time was not unlimited,” “time to square accounts,” “no fit time,” “good time” Possible, “waste of time”). Exclude “time” when it is only an abstract topic (“time factor” / “to think of time”) without a temporal relation. This is a scope choice, not a claim that the phrases are unimportant.
 
@@ -1200,4 +1223,4 @@ No independent agent has verified this new semantic revision yet. The author’s
 
 ## Open questions / handoff
 
-Independent reviewer: first inspect the **Possible** entries and the page record for Pages 23–25, 33–35, 40–45, 47, 51–56, 90–92; then sample the remaining pages against the inclusion/exclusion rules and rerun the committed verifier. Accept or challenge semantic coverage with specific page/quote evidence. Do not infer a page order, identity, murderer, victim, motive, or allusion source.
+Independent reviewer: first inspect the **Possible** entries and the rate/pace decisions on Pages 23–25, 31, 33–35, 40–45, 47, 51–56, 65, 83, 86, 90–92, 99; then sample the remaining pages against the inclusion/exclusion rules and rerun the committed verifier. Accept or challenge semantic coverage with specific page/quote evidence. Do not infer a page order, identity, murderer, victim, motive, or allusion source.

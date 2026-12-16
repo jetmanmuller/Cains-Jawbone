@@ -12,7 +12,25 @@ SOURCE = ROOT / "Cains_Jawbone_full_text.md"
 PARENT = ROOT / "solving/findings/CJ-015__sam__repaired-temporal-inventory.md"
 FINDING = ROOT / "solving/findings/CJ-019__leo__temporal-inventory-audit.md"
 EXPECTED_PAGES = list(range(1, 101))
-EXPECTED_NEW_SPANS = 142
+EXPECTED_NEW_SPANS = 158
+EXPECTED_NEW_RATE_SPANS = {
+    (23, "Toll slowly, a match box rhythm"),
+    (29, "a quick stroll among my flowers"),
+    (31, "the pleasure of speeding"),
+    (31, "only slow and godly and exceeding small"),
+    (51, "I would have to go slow"),
+    (52, "How quickly the quicksands of crime got hold of the mind’s feet"),
+    (65, "a slow methodical brain"),
+    (69, "done slowly to death"),
+    (83, "hurried away perforce without gaining her point"),
+    (83, "daughterly swiftness"),
+    (83, "that slow sweet name"),
+    (86, "I hasten to inform him or her"),
+    (98, "I was not to be hurried"),
+    (98, "The money changed hands slowly"),
+    (99, "swift-darting as the stars"),
+    (99, "rapidity resting on depth"),
+}
 EXPECTED_REMOVED = {(12, "But a softer fellow")}
 REQUIRED = {
     1: "St. Lazarus-in-the-Chine is full, no doubt, already",
@@ -77,6 +95,7 @@ def main() -> None:
     added = new_quotes - old_quotes
     removed = old_quotes - new_quotes
     assert len(added) == EXPECTED_NEW_SPANS, (len(added), sorted(added)[:10])
+    assert EXPECTED_NEW_RATE_SPANS <= added, sorted(EXPECTED_NEW_RATE_SPANS - added)
     assert removed == EXPECTED_REMOVED, sorted(removed)
 
     failures = []
@@ -115,7 +134,8 @@ def main() -> None:
     print(
         "PASS: 100 source/inventory pages; 100 nonempty page-review rows; "
         f"{len(new_quotes)} exact page-bounded spans; {grep_checks} grep -F checks; "
-        f"{len(added)} new spans; expected Page 12 non-temporal row removed; "
+        f"{len(added)} new spans including {len(EXPECTED_NEW_RATE_SPANS)} rate/pace spans; "
+        "expected Page 12 non-temporal row removed; "
         "all three CJ-017 witnesses present. Semantic completeness is not tested."
     )
 
