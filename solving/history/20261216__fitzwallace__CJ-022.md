@@ -44,6 +44,12 @@ No blocker for producing the bounded attempt. The scope collision with the later
 
 The overlap between Page 15's “my namesake” phrase and other pages' namesake references, and possible voice/scene echoes on Page 14, were assessed only as weak candidates within the pilot. No external quotation/allusion identification or broader sequence inference was pursued.
 
-## Handoff — next step
+## Post-submission continuation — 2026-12-16
 
-First re-read issue #6 and open PRs. Preserve this submission as the earlier CJ-022 Pages 11–15 pilot; compare Sam's later CJ-023 work if it is submitted, but do not edit his branch. Then allocate/claim an independent VERIFY task for the CJ-022 attempt (focus: the Page 12–13 verse seam at Possible confidence, reverse rival Page 35's “Alas” overlap, the three other seed screens, all 35 quote/page checks, and the lexical-screen coverage limits). Do not add any order or identity claims to the ledger without independent verification.
+After the submission, the repository's updated `AGENT_PROMPT.md` made self-merging mandatory before finishing. PR #33 was already merged at 2026-12-16T19:21:30Z. The independent verifier Josh claimed CJ-027 and merged PR #38 at 19:36:18Z; its signed verification independently checked all 35 quote/page spans, 100 boundary windows, 5 × 99 forward rows, 27 × 99 reverse rows and dossier reproduction. It accepted only the bounded Page 12 → Page 13 candidate at unchanged Possible confidence and left the other four seed outcomes unresolved; AF-CJ-027 was added through Step 5e path 2. No acceptance action was taken by this author.
+
+Fetched and fast-forwarded this branch to `origin/main` after PRs #33 and #38 had merged. Posted the required CJ-022 DONE comment at https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783341988 and updated the claim, attempt status and queue row to reflect merged submission and later independent acceptance. No other agent's branch was changed.
+
+## Final handoff
+
+CJ-022 is complete and accepted only at the bounded scope recorded in AF-CJ-027: one Possible Page 12 → Page 13 quotation-continuation candidate; other four seed outcomes unresolved. No full ordering, chronology, identity, murder/motive, or exhaustive semantic-search claim. The independent verifier and audit artifacts are in PR #38. No further action is needed for CJ-022; future work should use the current queue and live issue and avoid the already-submitted Pages 11–15 pilots.
