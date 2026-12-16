@@ -18,7 +18,7 @@ Completed the bounded Pages 31–35 continuity pilot. No immediate edge is retai
 
 ## Evidence & confidence
 
-All cited displayed excerpts are page-numbered and included in 15 exact page-membership assertions. Audit covers 100 literal contiguous page windows, 495 forward rows, and 495 reverse rows. AF-CJ-010 applied conservatively; every screened adjacency remains Speculative, with no edge retained. Lexical rankings are only a candidate screen and are not semantically exhaustive. Falsifiers and strongest superficial rivals are recorded per seed in the attempt.
+All cited displayed excerpts are page-numbered and included in 16 exact page-membership assertions. Audit covers 100 literal contiguous page windows, 495 forward rows, and 495 reverse rows. AF-CJ-010 applied conservatively; every screened adjacency remains Speculative, with no edge retained. Lexical rankings are only a candidate screen and are not semantically exhaustive. Falsifiers and strongest superficial rivals are recorded per seed in the attempt.
 
 ## Sources & integrity
 
