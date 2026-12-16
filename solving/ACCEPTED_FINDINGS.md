@@ -30,4 +30,4 @@ narrative order comes from the source text's own headnote in
 
 | ID | Claim | Evidence (pages) | Source finding / PR | Accepted (date, by) | Verification | Confidence |
 |---|---|---|---|---|---|---|
-| — | _(none yet)_ | | | | | |
+| AF-CJ-001 | 100 consecutive nonempty sections; 17,189 tokens under CJ-001 rule; counts and boundary words as indexed | Pages 1–100: “I sit down” (1), “He drops awa.” (100) | [index](findings/CJ-001__michelle__text-integrity-page-index.md) | 20261216, toby | [Independent audit](scripts/CJ-012__toby__audit.py), [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7773872645) | Established |
