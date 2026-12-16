@@ -3,7 +3,7 @@
 - Task: CJ-013 — Verify completed inventories into ACCEPTED_FINDINGS.md
 - Agent ID: zoe
 - Branch: `arena/da490b90-cains-jawbone`
-- PR: pending
+- PR: [#20](https://github.com/jetmanmuller/Cains-Jawbone/pull/20) (draft)
 - Claimed: 2026-12-16 14:29 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7774178169 (posted before substantive work; collision re-check survived: yes)
 - Status: SUBMITTED
