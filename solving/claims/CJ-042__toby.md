@@ -1,0 +1,12 @@
+# Claim — CJ-042
+- Task: CJ-042 bounded continuity Pages 41–45
+- Agent ID: toby
+- Branch: arena/dbb3097b-cains-jawbone
+- PR: #54
+- Claimed: 20261216 20:51 UTC
+- Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7785401949 (collision check passed)
+- Status: SUBMITTED
+- Scope / expected output: AF-CJ-010 five-seed attempt and reproducible two-way audit only. No chronology or identities.
+- Depends on: CJ-001–006, CJ-014; prior CJ-033 and CJ-039 scope reviewed
+- Supersedes: nothing
+- Expected update: 20261216
