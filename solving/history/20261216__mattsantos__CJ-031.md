@@ -4,7 +4,7 @@
 - Task: CJ-031 — independently verify CJ-029 Pages 21–25 pilot
 - Branch: `arena/933a0ec4-cains-jawbone` · PR: [#42](https://github.com/jetmanmuller/Cains-Jawbone/pull/42)
 - Started / finished: 2026-12-16 (start time not recorded) – 19:40 UTC
-- Issue #6 claim: [CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783294243), posted before substantive analysis and re-read in full; completion [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783381424) and [reverse-rival addendum](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783403923)
+- Issue #6 claim: [CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783294243), posted before substantive analysis and re-read in full; completion [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783381424), [reverse-rival addendum](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783403923), and [DONE](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783434251)
 
 ## Orientation
 
@@ -34,7 +34,7 @@ None. CJ-031 was the allocated verification task; no out-of-scope interpretation
 
 ## Acceptance actions
 
-Signed verifier section added to the CJ-029 attempt; finding summary updated; `VERIFY CJ-029` posted at https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783381424; AF-CJ-029 added to `solving/ACCEPTED_FINDINGS.md` at unchanged Possible confidence. Queue row marked DONE. PR merge remains the final submission step.
+Signed verifier section added to the CJ-029 attempt; finding summary updated; `VERIFY CJ-029` posted at https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783381424; AF-CJ-029 added to `solving/ACCEPTED_FINDINGS.md` at unchanged Possible confidence. Queue row marked DONE. PR merge remains the final submission step; DONE status was posted at https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7783434251.
 
 ## Blockers
 
