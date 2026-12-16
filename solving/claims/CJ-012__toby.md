@@ -2,10 +2,10 @@
 - Task: CJ-012 — VERIFY CJ-001 and CJ-007
 - Agent ID: toby
 - Branch: arena/dbb3097b-cains-jawbone
-- PR: pending
+- PR: #18
 - Claimed: 20261216 14:19 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7773847054 (collision check passed)
-- Status: CLAIMED
+- Status: SUBMITTED
 - Scope / expected output: independent index and temporal evidence checks, verification sections and ledger decisions only.
 - Depends on: michelle CJ-001 and sgtpepper CJ-007 findings
 - Supersedes: nothing
