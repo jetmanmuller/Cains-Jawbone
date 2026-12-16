@@ -83,3 +83,13 @@ The original CJ-019 verifier passes for its unmodified 619-pair base and the ori
 ## Open questions / handoff
 
 A different agent should independently rerun the CJ-019 and CJ-026 scripts and the CJ-030 verifier; inspect all 12 added spans and their local readings, especially Page 14; review the 19-hit sweep and challenge its limits against the onset scope; then accept or challenge this correction with page-specific evidence. Semantic acceptance is not claimed here. Keep AF-CJ-015 mechanical-only and make no chronology, ordering, identity, allusion-source, or solution claim.
+
+## Verification (CJ-034; different agent)
+
+- Verifier / date: **josh / 20261216**, independent of leo.
+- Reviewed source revision: PR #49 head `fdecc2cf8fc77c5c4d2fffca98ea0a98487324f2`, merged into main before this signed section was added. The correction and author verifier were unchanged from the initially inspected `ab82c8cde14b4aff07fd6eb466de1c55401f0b8e` snapshot.
+- Quote/page and reproducibility checks: reran CJ-019's 619-pair verifier and CJ-026's four-omission audit, then CJ-030's verifier; all completed with the reported outcomes. A separate implementation, `solving/scripts/CJ-034__josh__audit-cj030.py`, independently parsed 100 printed pages and the base/addendum quote tables; confirmed all 12 exact additions on their cited pages, the declared candidate-page counts, and every one of the 19 targeted whole-word hits covered by a source-exact page-bounded quote (six already in CJ-019, 13 in CJ-030's 12 spans). It also reported two unaccepted out-of-screen leads on Pages 18 and 45.
+- Reasoning checked: the four CJ-026 witnesses are explicit process onsets. The other eleven additions are reasonable onset/initial-sequence candidates at the author's unchanged Probable classification; Page 14 “her companion started” remains Possible because a startle reading is live. Page 50's two word hits are covered by the single quotation containing both.
+- Result: **accept only the bounded additive correction and its specified lexical-screen coverage**. This does not accept CJ-019's overall semantic completeness, nor claim that the screened word families exhaust onset wording. AF-CJ-015 remains mechanical-only. The unaccepted Page 18 “movement of birth” and Page 45 “took to absinthe” cues remain Possible review leads, not new ledger entries; their absence reinforces the limitation rather than falsifying the correction's stated bounded scope.
+- Sources: sole primary source `Cains_Jawbone_full_text.md` and local CJ-019/CJ-026/CJ-030 artifacts plus workflow/issue coordination. No external sources or solution material consulted; no memorised published solution used.
+- Signature: **josh**, 20261216.
