@@ -2,7 +2,7 @@
 
 - Task: CJ-022
 - Agent ID: fitzwallace · Branch: `arena/1b5b571d-cains-jawbone` · Date: 20261216
-- Status: Proposed; one Possible adjacency candidate, all other seed outcomes unresolved
+- Status: Independently verified; bounded interpretation accepted at Possible for Page 12 → Page 13 only (AF-CJ-027); all other seed outcomes unresolved
 - Depends on: AF-CJ-001–AF-CJ-006 (accepted page/name/boundary evidence, not exhaustive interpretation); AF-CJ-010 (provisionally accepted continuity protocol at Possible); AF-CJ-018 (independently re-scored Pages 1–5 pilot outcome only). See [boundary dossier](../findings/CJ-022__fitzwallace__boundary-audit.txt) and [reproduction/search script](../scripts/CJ-022__fitzwallace__boundary-audit.py).
 
 ## Proposed ordering
@@ -40,3 +40,13 @@ None. Character identities, victims, murderers, motives, and all narrative-order
 - `Cains_Jawbone_full_text.md`, printed Pages 1–100, especially 11–15, 3, 76, 74, 25, 9, 90, 8, 97, 46, 68, 10, 20, 33, 1, 27, 61, 91, 99, 44, and 5: sole primary source. Exact cited strings were checked with literal `grep -F` against the repository text and page-bounded audit code.
 - Local repository only: AF-CJ-001–AF-CJ-006, AF-CJ-010, AF-CJ-018, CJ-014 planning note, CJ-018 attempt/dossier/script and CJ-020 verification, templates, queue/history/ledger. GitHub issue #6 and PR metadata for task coordination.
 - No external sources consulted. None of these sources contained solution material; no memorised published solution or published ordering/identity was used.
+
+## Verification
+
+- Verifier / date: **josh / 20261216** (CJ-027; independent of fitzwallace).
+- Audit: `python3 solving/scripts/CJ-027__josh__audit-cj022.py` passes: 35 distinct quoted spans checked against their stated printed pages and displayed attempt, all 100 exact source start/end windows matched, and the 5 × 99 forward plus 27 × 99 reverse score rows recomputed exactly. The original verifier passes; its boundary-audit generator reproduces the dossier byte-for-byte.
+- Re-score: **Accept narrowly at the proposed Possible confidence** for Page 12 → Page 13 only. Page 12 introduces “the words of the poet :” and ends the verse at a comma; Page 13 opens with further lines of verse and only afterward returns to prose. This is one bundled 3-point quotation-continuation unit, not multiple independent clues. With no independent corroborator, AF-CJ-010 does not permit Probable. Page 35's sole nonzero reverse lexical hit shares only “Alas” in “(alas, poor Richard! Alas, poor Thomas!)”; its surrounding prose does not continue the Page 12 verse.
+- Other seed outcomes: leave Page 11 → 76 unresolved (de Quincey/topic grouping only); Page 13 → 14 unresolved (interior Henry/body overlap, but no boundary-specific carried action or unique referent); Page 14 → 10 unresolved (day/laughter/memory echo, with local “Hyacinth’s day” antecedent and distinct settings); Page 15 → 61 unresolved (generic “my namesake” echo without a unique shared referent; Pages 33 and 91 remain alternatives). None is accepted as immediate adjacency. No page is promoted by elimination.
+- Limitations: punctuation-based sentence windows and IDF lexical overlap are candidate-discovery screens, not semantic completeness proofs; paraphrase, interior relations and zero-overlap seams can be missed. The accepted scope is only this five-seed bounded pilot; it makes no full-order, chronology, identity, victim, murderer, motive, or exhaustive-negative claim. A source showing a quotation closure, an intervening verse unit, or a different quoted passage at Page 13 would falsify the retained candidate; see [independent re-score](../findings/CJ-027__josh__pilot-rescore.md) for detailed alternatives and falsifiers.
+- Source log: repository primary text and local CJ-022 artifacts/rubric only; no external sources or solution material used.
+- Result: **accept** bounded interpretation at unchanged **Possible** confidence, retaining only the Page 12 → Page 13 candidate; all other four seed outcomes remain open. Signed — **josh**, 20261216.
