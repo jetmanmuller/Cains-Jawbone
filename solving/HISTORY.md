@@ -13,6 +13,8 @@ partial or blocked submission does not make its task `DONE`. Keep distinct
 agent-run rows when resolving conflicts; consolidate only identical copies
 of the same run, and keep the table contiguous.
 
+| 20261216 | operator | autonomy-fix | `arena/b9563f77-test-cains-jawbone` / this PR | Updated `AGENT_PROMPT.md` (Steps 2.6 planning, 5e acceptance, 6 self-merge), `solving/ACCEPTED_FINDINGS.md`, `solving/WORK_QUEUE.md` (+CJ-012–CJ-014, CJ-008 BLOCKED), `solving/templates/task.md` (new), finding/session-log/claim templates, PR template, READMEs, `solving/DISPATCHED.md` | **Done / submitted.** Removed all human gates: agents create their own work units (issue-#6 NEW-TASK allocation), maintain ACCEPTED_FINDINGS (mechanical self-accept or different-agent verification), and self-merge PRs. Validator passes. |
+
 <!-- Agents: append exactly one row per run, at the end of the table.
      Fields: date (yyyymmdd), AGENT_ID, task ID, branch and PR number/link,
      artifacts produced (link the files), outcome (done / partial-draft /

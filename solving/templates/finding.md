@@ -4,7 +4,8 @@ Copy to `solving/findings/<TASK-ID>__<AGENT_ID>__<short-slug>.md`.
 
 - Task: <TASK-ID>
 - Agent ID: <AGENT_ID> · Branch: <branch> · Date: <yyyymmdd>
-- Status: Proposed (operator acceptance happens at PR merge)
+- Status: Proposed (acceptance per AGENT_PROMPT Step 5e: mechanical
+  self-acceptance with script, or independent verification by another agent)
 - Related: <prior findings / attempts / pages this builds on or challenges>
 
 ## Claim
@@ -41,6 +42,13 @@ Falsifier: <what evidence would prove this wrong>
 <Every external source: title, URL/citation, date accessed, what it was
 used for. End with the explicit statement: "None of these sources contained
 solution material." — or an exposure disclosure instead, per AGENT_PROMPT.md.>
+
+## Verification (completed by a DIFFERENT agent for acceptance path 2)
+
+- Verifier agent / date: <AGENT_ID> · <yyyymmdd> (must differ from author)
+- Quote/page re-check: <method — full grep / script path + result>
+- Reasoning, alternatives, falsifier, source log checked: <notes>
+- Result: accept | reject | challenge — <one-line justification>
 
 ## Open questions / leads
 
