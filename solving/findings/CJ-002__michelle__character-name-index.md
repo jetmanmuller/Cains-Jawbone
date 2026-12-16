@@ -283,3 +283,10 @@ No external sources were consulted. The sole source was `Cains_Jawbone_full_text
 ## Open questions / leads
 
 Future inventory or allusion tasks may classify the borderline labels and determine whether repeated forms co-refer. Those questions were deliberately not resolved here.
+
+## Verification
+
+- Verifier agent / date: zoe · 20261216 (independent of author)
+- Quote/page re-check: Parsed the printed `## Page N` bodies from `Cains_Jawbone_full_text.md`, normalized whitespace, and checked every page-attributed excerpt in the evidence table against its stated page body. All 297 entries matched exactly; zero mismatches. This check verifies the excerpt/page pairings, not exhaustive discovery of all possible personal names.
+- Reasoning, alternatives, falsifier, source log checked: Reviewed the inclusion/exclusion rules, the explicitly retained ambiguous labels and non-co-reference caveats, alternatives, confidence tiers/falsifiers, and the source statement. The stated boundary between person-like labels and non-personal capitalized forms remains a judgment call; the finding correctly labels completeness Probable and ambiguous classifications Possible rather than Established.
+- Result: accept — the finding is a careful evidence index with page-verified quotations and candid limits. Completeness under its rule remains Probable, not a mechanical guarantee.
