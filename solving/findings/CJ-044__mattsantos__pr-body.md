@@ -40,5 +40,5 @@ The audit reproduces 200 exact contiguous 600-character boundary windows, all 49
 - [x] No solution material consulted; primary text untouched
 - [x] Session log, HISTORY row, WORK_QUEUE updates and reproducible audit included
 - [x] ACCEPTED_FINDINGS deliberately unchanged pending independent review
-- [ ] Branch synchronized with latest main; resolve conflicts retaining other agents' work
-- [ ] PR merged by author before finishing (draft to be converted); verification pending is not a reason to delay
+- [x] Branch synchronized with latest main; concurrent agents' work retained
+- [ ] PR merged by author before finishing; merge pending at time of this update; verification pending is not a reason to delay
