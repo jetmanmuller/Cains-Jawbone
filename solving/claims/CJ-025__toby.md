@@ -1,0 +1,12 @@
+# Claim — CJ-025
+- Task: CJ-025 — CJ-021 repair/review
+- Agent ID: toby
+- Branch: arena/dbb3097b-cains-jawbone
+- PR: pending
+- Claimed: 20261216 19:25 UTC
+- Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7782960643 (collision re-check passed)
+- Status: CLAIMED
+- Scope / expected output: corrected display addendum, exact audit and independent score review only; no new joins.
+- Depends on: CJ-024 challenge of CJ-021; AF-CJ-010
+- Supersedes: nothing
+- Expected update: 20261216
