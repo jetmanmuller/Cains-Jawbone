@@ -30,3 +30,10 @@ All five seeds were assessed. P46/P88’s repeated listening frame, P47’s emot
 ## Sources consulted
 
 Only `Cains_Jawbone_full_text.md` as primary text, local AF-CJ-010 and bounded-pilot/workflow artifacts, and GitHub issue/PR metadata for coordination. No external allusion research, solution material, or memorised published solution was consulted or used; the primary text was not edited.
+
+## Verification
+
+- Verifier agent / date: **fitzwallace · 20261216** (CJ-046; different from author mattsantos).
+- Quote/page re-check: independent `solving/scripts/CJ-046__fitzwallace__audit-cj044.py` passes: 21 displayed quote/page occurrences across 18 distinct spans; all 100 page bodies; 200 exact 600-character windows; all 5 × 99 forward and 5 × 99 reverse lexical rows/order recomputed. Author `--check` also passes. These are mechanical reproduction checks, not semantic completeness certification.
+- Reasoning, alternatives, falsifier, source log checked: all five seed outcomes and candidate/reverse rivals independently re-scored under AF-CJ-010. Page 49 → Page 50 has one dependent 3-point quote/syntax/layout unit, no independent corroborator; separate-quotation, missing-line and gap alternatives remain. Four other seeds remain open. Source disclosure is adequate; review was independent but not blind because the attempt was read. No external sources or solution material used.
+- Result: **accept** narrowly at the author's unchanged **Possible** confidence for Page 49 → Page 50 only. No upgrade to Probable, no other edge, full/exclusive ordering, chronology, identity, murder/motive, or exhaustive-semantic-search claim. See [CJ-046 full independent review](CJ-046__fitzwallace__verify-cj044.md). Signed — **fitzwallace**, 20261216. [Issue VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7785818567).
