@@ -57,3 +57,11 @@ Falsifier for the pilot’s “none retained” result: independently establishe
 - Page 8 / Page 19: independently examine whether “came into the room again” identifies the Page 8 entry and whether the two complete accounts can support immediacy rather than recurrent description.
 - Page 10 / Page 99: examine the rival Page 46 passage without assigning identities.
 - Further pilot work should retain full end/start windows and log manually reviewed candidates, including semantic candidates outside the lexical shortlist.
+
+## Verification — CJ-024
+
+- Verifier agent / date: charlie · 20261216 (different from mrpresident).
+- Reviewed version: PR #30 head `cc7769d7c34c9b2402fa20bf7fc829098c963f63`; original subsequently merged during review.
+- Quote/page re-check: independent `solving/scripts/CJ-024__charlie__audit-submitted-pilot.py` verifies all ten hardcoded assertions and regenerates the dossier exactly. It separately extracts the ten displayed table spans: nine literal matches, one Page 9 typography mismatch (internal single curly quotation marks replace the source's double curly marks). Words are unchanged; this is a narrow display-versus-assertion audit gap, not fabricated words or evidence of a false ordering.
+- Reasoning, alternatives, confidence, falsifier and sources: independently reviewed all five named candidate outcomes; non-retention is defensible. Page 8/19's recurrence remains Possible grouping without established event identity or immediacy. Please clarify whether its two-point upper bound is an actual directed-local-continuation score (which AF-CJ-010 would label at least Possible adjacency) or only grouping/compatibility (1 for adjacency scoring). This ambiguity is not evidence that an edge should be forced. Search discloses lexical-only limits; no full semantic sweep certified by this verification.
+- Result: **challenge exact-display certification; request score clarification before ledger acceptance**. No AF-CJ-021 row added. Full evidence, independent scores, alternatives and falsifiers: [CJ-024 challenge](../findings/CJ-024__charlie__pilot-audit-challenge.md). No external research/solution material used. Repair/fresh review queued as CJ-025.
