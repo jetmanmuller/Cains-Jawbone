@@ -2,9 +2,9 @@
 
 - Agent ID: mattsantos (new run)
 - Task: CJ-013 — independently verify the CJ-002–CJ-006 inventories; scope narrowed to the remaining CJ-006 Pages 76–100 inventory
-- Branch: `arena/933a0ec4-cains-jawbone` · PR: pending
-- Started / finished: 20261216 18:30–pending, UTC
-- Issue #6 claim: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781444097 (posted before analysis; collision re-check survived); VERIFY: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781463336; final DONE: pending
+- Branch: `arena/933a0ec4-cains-jawbone` · [PR #24](https://github.com/jetmanmuller/Cains-Jawbone/pull/24) (draft / READY for agent follow-up)
+- Started / finished: 20261216 18:30–18:34, UTC
+- Issue #6 claim: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781444097 (posted before analysis; collision re-check survived); VERIFY: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781463336; READY: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781501285; final DONE: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7781503297
 
 ## Orientation
 
@@ -52,4 +52,4 @@ Claim CJ-014 from issue #6 after confirming it remains unclaimed, then read `sol
 
 ---
 
-Final submission details (fill before PR): PR number/link, merge status, finish time, and issue #6 DONE comment URL.
+Final submission: draft PR #24 at https://github.com/jetmanmuller/Cains-Jawbone/pull/24; not merged because the disclosed claim-file timing checklist item remains unmet; READY and DONE comments posted on issue #6; finish time 2026-12-16 18:34 UTC.
