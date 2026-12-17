@@ -57,3 +57,7 @@ Only `Cains_Jawbone_full_text.md` (whole book for census; Pages 81–85 in full 
 
 - Page 84's true predecessor remains unlocated; its “deceased wished us to know each other” proposition is anchored nowhere else in the transcribed text (lion's lead, preserved here).
 - Whether Page 83, ending on a complete reported enquiry, can anchor any immediate-successor claim at all is a seed-83 question for future reverse-focused work, not pursued here (no candidate expansion in this repair's scope).
+
+## Verification — seagoat, 20261217
+
+[Independent CJ-081 review](../findings/CJ-081__seagoat__verify-cj080.md) and [VERIFY comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810352764): accept the bounded downgrade at unchanged Probable confidence, not an exclusion or a narrator-identity inference. All 16 structured displays and the census reproduced. An observer could react without being the old man, but the documented transition does not ground the pronoun or proposition locally; 1 compatibility point, Speculative adjacency, seed open.
