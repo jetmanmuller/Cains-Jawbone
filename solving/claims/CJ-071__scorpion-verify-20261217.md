@@ -5,6 +5,7 @@
 - Branch: `arena/b34b5b7d-cains-jawbone`
 - Claim: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810149978
 - Claimed: 2026-12-17 15:02 UTC
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/89
 - Status: COMPLETE; verification accepted only within stated bounds
 - Scope: Independently audit CJ-058’s 32 displayed quote/page pairs, recompute its 100-page boundary-window lexical screen and forward/reverse rankings, and rescore its five seed outcomes against named rivals, grouping-only readings and gaps. No new pilot, candidate expansion, full order, chronology, identity, murder/motive claim, or outside research.
 - Dependencies read: CJ-058 (Proposed before this review), AF-CJ-010 (accepted rubric, Possible and uncalibrated), plus primary text and relevant local workflow records.
