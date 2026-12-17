@@ -1,0 +1,1796 @@
+{
+  "task": "CJ-100",
+  "agent": "bull",
+  "stash": "1e9d4845d9a7c31e53f7787ef985f1c3cd7d1549",
+  "snapshot_parent": "f44cfa7e571b064f19ff94bd1e73121a9ead16be",
+  "pinned_main": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+  "source_value": {
+    "mode": "100644",
+    "blob": "3f91502b8ae816d161cb250cfc61f6c2d759fb99"
+  },
+  "removed_paths": [],
+  "files": [
+    {
+      "path": "solving/ACCEPTED_FINDINGS.md",
+      "mode": "100644",
+      "blob": "1fab208dd74c5c628918855706242e23df33ca22",
+      "status": "historical-version-at-same-path",
+      "witness_commit": "e9ca2b8bf4fbfe7d99aba1a90ce3d9a94a84147b",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6115fbb7528169332351036b4c17f2419b516dd2"
+      }
+    },
+    {
+      "path": "solving/HISTORY.md",
+      "mode": "100644",
+      "blob": "0723ddb24048761d42027ea8f666a427a716f72a",
+      "status": "historical-version-at-same-path",
+      "witness_commit": "e9ca2b8bf4fbfe7d99aba1a90ce3d9a94a84147b",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b3ad526d0ea1d508e4ca16aa93d446ce7ca1a0d0"
+      }
+    },
+    {
+      "path": "solving/README.md",
+      "mode": "100644",
+      "blob": "b50c4d2f2c5a4336d3651c93689cd028a94f6443",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b50c4d2f2c5a4336d3651c93689cd028a94f6443"
+      }
+    },
+    {
+      "path": "solving/WORK_QUEUE.md",
+      "mode": "100644",
+      "blob": "e50197ba4e6fedba636ae114ac41c8672f60039a",
+      "status": "historical-version-at-same-path",
+      "witness_commit": "e9ca2b8bf4fbfe7d99aba1a90ce3d9a94a84147b",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "adc0de34cf5de96743c1051b803f3619145c9a13"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-053__ram__20261217.md",
+      "mode": "100644",
+      "blob": "bbd1575fbac6126ff1a920e56d660eb0129effdd",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bbd1575fbac6126ff1a920e56d660eb0129effdd"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-057__scales__20261217.md",
+      "mode": "100644",
+      "blob": "06e4b61da7697c4e1181eec9adfdf3b5dc827b92",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "06e4b61da7697c4e1181eec9adfdf3b5dc827b92"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-058__scorpion__20261217.md",
+      "mode": "100644",
+      "blob": "088db5b31a509c94b30971091d95a27b3029060f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "088db5b31a509c94b30971091d95a27b3029060f"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-060__fish__20261217.md",
+      "mode": "100644",
+      "blob": "f05103de694c6d66028faba573e6ed8a2fe74242",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f05103de694c6d66028faba573e6ed8a2fe74242"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-062__archer__20261217.md",
+      "mode": "100644",
+      "blob": "68f23b8bc6896dc9c20916dbd33ca951e7d8e275",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "68f23b8bc6896dc9c20916dbd33ca951e7d8e275"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-063__twin__20261217.md",
+      "mode": "100644",
+      "blob": "31c882502195e133ad2c080a7ba7cc6f61be6c60",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "31c882502195e133ad2c080a7ba7cc6f61be6c60"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-075__archer__20261217.md",
+      "mode": "100644",
+      "blob": "3244a423e2e4fda098b03689f9504825b5a0e1f3",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3244a423e2e4fda098b03689f9504825b5a0e1f3"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-080__ram__20261217.md",
+      "mode": "100644",
+      "blob": "d3efd0ab6f56a5f6db51616395cc03c831921d5a",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d3efd0ab6f56a5f6db51616395cc03c831921d5a"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-087__ram__20261217.md",
+      "mode": "100644",
+      "blob": "e56e1e67cc15d2c151a478875c45b372d08d6b69",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e56e1e67cc15d2c151a478875c45b372d08d6b69"
+      }
+    },
+    {
+      "path": "solving/attempts/CJ-090__ram__20261217.md",
+      "mode": "100644",
+      "blob": "4e1cff1ece0a1552e97b6227947919c53d8c62c9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "4e1cff1ece0a1552e97b6227947919c53d8c62c9"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-052__twin.md",
+      "mode": "100644",
+      "blob": "a0b1dd7b9e9226eafe194e5706713f423c0adba7",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "a0b1dd7b9e9226eafe194e5706713f423c0adba7"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-053__ram.md",
+      "mode": "100644",
+      "blob": "47f683ffce2208d55469b7fa8041bcdf1d53fc78",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "47f683ffce2208d55469b7fa8041bcdf1d53fc78"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-054__bull.md",
+      "mode": "100644",
+      "blob": "aa189544c568c8e5d8c711a8cf5a054fc791ebba",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "aa189544c568c8e5d8c711a8cf5a054fc791ebba"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-056__lion.md",
+      "mode": "100644",
+      "blob": "34d18eccaba110c0f4bfe049da20ee56130031a5",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "34d18eccaba110c0f4bfe049da20ee56130031a5"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-057__scales.md",
+      "mode": "100644",
+      "blob": "2a9886f783428b2f7c96bb697678e363ead7214d",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "2a9886f783428b2f7c96bb697678e363ead7214d"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-058__scorpion.md",
+      "mode": "100644",
+      "blob": "a008a6ba35b324ba65c5343a6e12fa4969e22988",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "a008a6ba35b324ba65c5343a6e12fa4969e22988"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-059__seagoat.md",
+      "mode": "100644",
+      "blob": "4269fc87705a1053486732f922905627148eaf5c",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "4269fc87705a1053486732f922905627148eaf5c"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-060__fish.md",
+      "mode": "100644",
+      "blob": "6a6507b635e8e0e365e2487ab26471df0e8a5465",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6a6507b635e8e0e365e2487ab26471df0e8a5465"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-062__archer.md",
+      "mode": "100644",
+      "blob": "e26a151f6bf9a0ad5e967fdabebb24e8107a9605",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e26a151f6bf9a0ad5e967fdabebb24e8107a9605"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-063__twin.md",
+      "mode": "100644",
+      "blob": "fc9347ce5e09f8ef9f5dfd1bf3fa4cec80c337d5",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "fc9347ce5e09f8ef9f5dfd1bf3fa4cec80c337d5"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-066__bull.md",
+      "mode": "100644",
+      "blob": "6364a596d18444446dde31a6e639635e5522da28",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6364a596d18444446dde31a6e639635e5522da28"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-067__ram.md",
+      "mode": "100644",
+      "blob": "1f1c07724940c73d1993e31fbc28f653db20a29f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1f1c07724940c73d1993e31fbc28f653db20a29f"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-068__bull.md",
+      "mode": "100644",
+      "blob": "23791664b3007a6079c9844572456bc0edde058e",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "23791664b3007a6079c9844572456bc0edde058e"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-069__seagoat.md",
+      "mode": "100644",
+      "blob": "3d8bd389693436e187c477a55bcf6b951b58b25f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3d8bd389693436e187c477a55bcf6b951b58b25f"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-070__lion.md",
+      "mode": "100644",
+      "blob": "36267922a17f97920629a4dc45dd75845d9687d2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "36267922a17f97920629a4dc45dd75845d9687d2"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-071__scorpion-verify-20261217.md",
+      "mode": "100644",
+      "blob": "11ae2d162530be586bb60166236f0e93d5c7bf51",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "11ae2d162530be586bb60166236f0e93d5c7bf51"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-072__seagoat.md",
+      "mode": "100644",
+      "blob": "1c9d9ee3a1341b156cf7669ce64d1863daa12ac0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1c9d9ee3a1341b156cf7669ce64d1863daa12ac0"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-073__twin.md",
+      "mode": "100644",
+      "blob": "bf7427e5b3558a08b75b789351b62d2e95f52f62",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bf7427e5b3558a08b75b789351b62d2e95f52f62"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-074__bull.md",
+      "mode": "100644",
+      "blob": "f7112453ddc3fd676352403abd1dfe5706cdf0bf",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f7112453ddc3fd676352403abd1dfe5706cdf0bf"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-075__archer.md",
+      "mode": "100644",
+      "blob": "d72ebeda61147a694dba72f10569118115fafd2d",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d72ebeda61147a694dba72f10569118115fafd2d"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-076__lion.md",
+      "mode": "100644",
+      "blob": "ed006013163cec47e1deaaa086699396ee091959",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ed006013163cec47e1deaaa086699396ee091959"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-078__twin.md",
+      "mode": "100644",
+      "blob": "5374b3325ddd24a296023e74de71907f0b526ea3",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "5374b3325ddd24a296023e74de71907f0b526ea3"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-079__seagoat.md",
+      "mode": "100644",
+      "blob": "39b2a7d5b6151a0841c75030ac797d17f2d24da9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "39b2a7d5b6151a0841c75030ac797d17f2d24da9"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-080__ram.md",
+      "mode": "100644",
+      "blob": "e8d8f8a2859374074f36fbdf8f0465c73a503f0a",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e8d8f8a2859374074f36fbdf8f0465c73a503f0a"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-081__seagoat.md",
+      "mode": "100644",
+      "blob": "fa13e9d392909bb1dc6fa832e208a185fd6559f9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "fa13e9d392909bb1dc6fa832e208a185fd6559f9"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-082__ram.md",
+      "mode": "100644",
+      "blob": "736338e1831d75043065b32f241f2ed685b9e794",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "736338e1831d75043065b32f241f2ed685b9e794"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-083__scales.md",
+      "mode": "100644",
+      "blob": "88bf6ef0e57eed56d0ba50cf8ac114597361d401",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "88bf6ef0e57eed56d0ba50cf8ac114597361d401"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-084__fish.md",
+      "mode": "100644",
+      "blob": "68498d1c5fd7ba8344c3182b6c74fb6d14eea80b",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "68498d1c5fd7ba8344c3182b6c74fb6d14eea80b"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-085__lion.md",
+      "mode": "100644",
+      "blob": "ce0314b972b805ef75ba541082346b0493cb6393",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ce0314b972b805ef75ba541082346b0493cb6393"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-087__ram.md",
+      "mode": "100644",
+      "blob": "689d9c42b70bd88e4f38d2eddd1a36b2b6fe4c2b",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "689d9c42b70bd88e4f38d2eddd1a36b2b6fe4c2b"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-088__twin.md",
+      "mode": "100644",
+      "blob": "6b8ffca0abd113b5e995a5eef9c5504cf320b1cb",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6b8ffca0abd113b5e995a5eef9c5504cf320b1cb"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-090__ram.md",
+      "mode": "100644",
+      "blob": "bea48b3fd8524b95cf8f187b3d70d4012c6929db",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bea48b3fd8524b95cf8f187b3d70d4012c6929db"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-091__seagoat.md",
+      "mode": "100644",
+      "blob": "9516334b75765e59162ff9ad273b4daa52e1a984",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "9516334b75765e59162ff9ad273b4daa52e1a984"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-092__bull.md",
+      "mode": "100644",
+      "blob": "a81ec9739354aaa6e08d41c30b35d8326d9c5ed6",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "a81ec9739354aaa6e08d41c30b35d8326d9c5ed6"
+      }
+    },
+    {
+      "path": "solving/claims/CJ-094__lion.md",
+      "mode": "100644",
+      "blob": "45645b488360db93dc7925432646e928b996c89e",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "45645b488360db93dc7925432646e928b996c89e"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-049__donna__pilot.md",
+      "mode": "100644",
+      "blob": "aff0904a312480d22bafc8fcf30271c7fef061f9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "aff0904a312480d22bafc8fcf30271c7fef061f9"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-052__twin__verify-cj049.md",
+      "mode": "100644",
+      "blob": "c0aa29a33b0bc275926405e96eacddc87052b6d8",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "c0aa29a33b0bc275926405e96eacddc87052b6d8"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-053__ram__boundary-windows.txt",
+      "mode": "100644",
+      "blob": "856d887300d22401357daacb3a800864d07c3de2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "856d887300d22401357daacb3a800864d07c3de2"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-053__ram__pilot-result.md",
+      "mode": "100644",
+      "blob": "9c7bc38342a3671c166bf3d52005baf48bc52de4",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "9c7bc38342a3671c166bf3d52005baf48bc52de4"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-054__bull__pr-reference-reconciliation.md",
+      "mode": "100644",
+      "blob": "ee4b4f1430c7625911291a798e3b85bd113e24ee",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ee4b4f1430c7625911291a798e3b85bd113e24ee"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-056__lion__pilot-edge-register.md",
+      "mode": "100644",
+      "blob": "2f1305479de5132f2f1040cd9a4b1e746dea9efd",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "2f1305479de5132f2f1040cd9a4b1e746dea9efd"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-056__lion__pilot-register.json",
+      "mode": "100644",
+      "blob": "afe6d5c74a1279f1b064b0c7e38224fb9d308bdf",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "afe6d5c74a1279f1b064b0c7e38224fb9d308bdf"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-057__scales__boundary-screen.txt",
+      "mode": "100644",
+      "blob": "abc3865a0385af38ee802e885347bca6384b49ff",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "abc3865a0385af38ee802e885347bca6384b49ff"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-057__scales__pilot-result.md",
+      "mode": "100644",
+      "blob": "f9e2f5aacd4e6b87ca54fc40265cc2114d838c13",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f9e2f5aacd4e6b87ca54fc40265cc2114d838c13"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-058__scorpion__boundary-windows.txt",
+      "mode": "100644",
+      "blob": "596bea7fb48bbc90351d1808f2946346cdc067ab",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "596bea7fb48bbc90351d1808f2946346cdc067ab"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-058__scorpion__pilot-result.md",
+      "mode": "100644",
+      "blob": "0726a5de4e11287be265670c08d67fa2c99a0eee",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "0726a5de4e11287be265670c08d67fa2c99a0eee"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-059__seagoat__verify-cj053.md",
+      "mode": "100644",
+      "blob": "8f7f6704604afdaa477acbf877cb72a7921e70f9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8f7f6704604afdaa477acbf877cb72a7921e70f9"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-060__fish__boundary-windows.txt",
+      "mode": "100644",
+      "blob": "450271f46f4792c6bc841eff3ab4ae6b39d4541a",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "450271f46f4792c6bc841eff3ab4ae6b39d4541a"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-060__fish__pilot-result.md",
+      "mode": "100644",
+      "blob": "1f0318bbe655e8082e66ba1371a95290824368d2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1f0318bbe655e8082e66ba1371a95290824368d2"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-062__archer__bounded-pilot-result.md",
+      "mode": "100644",
+      "blob": "cb520c51cdadb4973f9742219796a65c9724c650",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "cb520c51cdadb4973f9742219796a65c9724c650"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-063__twin__pilot-result.md",
+      "mode": "100644",
+      "blob": "bc45675dc6240f56df052c6c051478485d83d69b",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bc45675dc6240f56df052c6c051478485d83d69b"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-066__bull__workflow-regression-suite.md",
+      "mode": "100644",
+      "blob": "8b0a6ab95f128e10e51539d81bf1f62669808bd1",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8b0a6ab95f128e10e51539d81bf1f62669808bd1"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-067__ram__verify-cj063.md",
+      "mode": "100644",
+      "blob": "7c7b2fea1bc359338c870063a235d3c8a853429f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "7c7b2fea1bc359338c870063a235d3c8a853429f"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-068__bull__verify-cj062.md",
+      "mode": "100644",
+      "blob": "0689f665df03bee93908bbf3058684ae05834033",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "0689f665df03bee93908bbf3058684ae05834033"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-070__lion__verse-boundary-index.md",
+      "mode": "100644",
+      "blob": "d4991376eadc951d607aa0ec060b63ef7e0d02ac",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d4991376eadc951d607aa0ec060b63ef7e0d02ac"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-070__lion__verse-boundary-index.txt",
+      "mode": "100644",
+      "blob": "e25799cd8871b0139f59bea41dbaf657395567b9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e25799cd8871b0139f59bea41dbaf657395567b9"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-071__scorpion-verify-20261217.md",
+      "mode": "100644",
+      "blob": "0b6f93e124349d3d0c819b0f134cbfaa7ed3e6a0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "0b6f93e124349d3d0c819b0f134cbfaa7ed3e6a0"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-072__seagoat__coverage-delta.md",
+      "mode": "100644",
+      "blob": "36eddd9351e6412a802155a66599ccd6ffeabd2e",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "36eddd9351e6412a802155a66599ccd6ffeabd2e"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-073__twin__quote-inventory.md",
+      "mode": "100644",
+      "blob": "0eb7149c23ecb4546bf81e57beb3bb2ff8816ea8",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "0eb7149c23ecb4546bf81e57beb3bb2ff8816ea8"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-074__bull__verify-quotation-contexts.md",
+      "mode": "100644",
+      "blob": "3d74a8fc7a010f0de60c3cdc5ea8b4d724c983a2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3d74a8fc7a010f0de60c3cdc5ea8b4d724c983a2"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-075__archer__page92-verse-continuation.md",
+      "mode": "100644",
+      "blob": "589614e6d2e900f195625cc04663471f2ba00baa",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "589614e6d2e900f195625cc04663471f2ba00baa"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-076__lion__verify-cj060.md",
+      "mode": "100644",
+      "blob": "46abfeb509909bdd010a714ade4e3bb266f2a40d",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "46abfeb509909bdd010a714ade4e3bb266f2a40d"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-078__twin__quote-inventory.md",
+      "mode": "100644",
+      "blob": "ef2aaabc8257db9cea4f08a120a014324741c789",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ef2aaabc8257db9cea4f08a120a014324741c789"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-079__seagoat__coverage-delta.md",
+      "mode": "100644",
+      "blob": "c6d909b11ca441ba27cf257cb25bf5ed24617900",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "c6d909b11ca441ba27cf257cb25bf5ed24617900"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-080__ram__repair-cj060.md",
+      "mode": "100644",
+      "blob": "126c9812817a6f428b24770fbb9b6fc5744ef757",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "126c9812817a6f428b24770fbb9b6fc5744ef757"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-081__seagoat__verify-cj080.md",
+      "mode": "100644",
+      "blob": "d374a0474c3098cb62efa6ff016ff5703a50f7cb",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d374a0474c3098cb62efa6ff016ff5703a50f7cb"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-082__ram__verify-cj078.md",
+      "mode": "100644",
+      "blob": "3fab8cd83cf83fa810d21a23369cf3a258925f9b",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3fab8cd83cf83fa810d21a23369cf3a258925f9b"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-083__scales__verify-cj075.md",
+      "mode": "100644",
+      "blob": "d20e15184bbeef4cc97b79d03ef356494b0b83cb",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d20e15184bbeef4cc97b79d03ef356494b0b83cb"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-084__fish__quote-inventory.md",
+      "mode": "100644",
+      "blob": "b9541723f294526ee2db95181b9bbce33065794e",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b9541723f294526ee2db95181b9bbce33065794e"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-085__lion__verify-cj057.md",
+      "mode": "100644",
+      "blob": "938c965c9db2a61d36baca4c5952547c4517d03e",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "938c965c9db2a61d36baca4c5952547c4517d03e"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-087__ram__repair-cj033.md",
+      "mode": "100644",
+      "blob": "d9c30eba5eb09c5ae5f551d40ef539a256bdd6da",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d9c30eba5eb09c5ae5f551d40ef539a256bdd6da"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-088__twin__verify-cj087.md",
+      "mode": "100644",
+      "blob": "cc7e94ca3962c85d1f1a1f14600690e9ab783da7",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "cc7e94ca3962c85d1f1a1f14600690e9ab783da7"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-090__ram__repair-cj023.md",
+      "mode": "100644",
+      "blob": "6e8553ce7155f61644fa9f02ac01376b26170804",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6e8553ce7155f61644fa9f02ac01376b26170804"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-091__seagoat__verify-cj090.md",
+      "mode": "100644",
+      "blob": "8cdba1db1ffad4287f536ed2dfcab1fc8d82e330",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8cdba1db1ffad4287f536ed2dfcab1fc8d82e330"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-092__bull__quote-inventory.md",
+      "mode": "100644",
+      "blob": "4368f60d8b344d5bccba3788d52a5bcdc288d418",
+      "status": "historical-version-at-same-path",
+      "witness_commit": "b52fdc64d2d1ea6bc2b46ff33d85ab1830a676b1",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8ef8543efc18a304d8e8c99d9b118444f61fe5d1"
+      }
+    },
+    {
+      "path": "solving/findings/CJ-094__lion__verify-cj084.md",
+      "mode": "100644",
+      "blob": "145307d4f1ec498980d67eafc6a6a663a354b66a",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "145307d4f1ec498980d67eafc6a6a663a354b66a"
+      }
+    },
+    {
+      "path": "solving/history/20261217__archer__CJ-062.md",
+      "mode": "100644",
+      "blob": "e93eff0569f2fd25c655feba5cba9eaf9d8f18f4",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e93eff0569f2fd25c655feba5cba9eaf9d8f18f4"
+      }
+    },
+    {
+      "path": "solving/history/20261217__archer__CJ-075.md",
+      "mode": "100644",
+      "blob": "e93b563f0e6f31b16babf127971661069904b74b",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e93b563f0e6f31b16babf127971661069904b74b"
+      }
+    },
+    {
+      "path": "solving/history/20261217__bull__CJ-054.md",
+      "mode": "100644",
+      "blob": "8d6e37faf0003787ec9c30f7d318575ace6a4918",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8d6e37faf0003787ec9c30f7d318575ace6a4918"
+      }
+    },
+    {
+      "path": "solving/history/20261217__bull__CJ-066.md",
+      "mode": "100644",
+      "blob": "21b08cf4d9385a326d0f64355535c9d66329d9d0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "21b08cf4d9385a326d0f64355535c9d66329d9d0"
+      }
+    },
+    {
+      "path": "solving/history/20261217__bull__CJ-068.md",
+      "mode": "100644",
+      "blob": "56d08906fb654d7eae30892488ff1822a5341a16",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "56d08906fb654d7eae30892488ff1822a5341a16"
+      }
+    },
+    {
+      "path": "solving/history/20261217__bull__CJ-074.md",
+      "mode": "100644",
+      "blob": "9e11e8c7d19cbd9300b93c35a3af1441daa3d3fd",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "9e11e8c7d19cbd9300b93c35a3af1441daa3d3fd"
+      }
+    },
+    {
+      "path": "solving/history/20261217__bull__CJ-092.md",
+      "mode": "100644",
+      "blob": "94c4cf65a1a1238cc4ba81674a967591aca36a6f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "94c4cf65a1a1238cc4ba81674a967591aca36a6f"
+      }
+    },
+    {
+      "path": "solving/history/20261217__fish__CJ-060.md",
+      "mode": "100644",
+      "blob": "1f0851f5df17d599149958a6b671f877577277ab",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1f0851f5df17d599149958a6b671f877577277ab"
+      }
+    },
+    {
+      "path": "solving/history/20261217__fish__CJ-084.md",
+      "mode": "100644",
+      "blob": "19bce770ba6523f67088e2e9342e137ff641e300",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "19bce770ba6523f67088e2e9342e137ff641e300"
+      }
+    },
+    {
+      "path": "solving/history/20261217__lion__CJ-056.md",
+      "mode": "100644",
+      "blob": "5007b47792933c053d02956e46b8ea3de6ad3628",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "5007b47792933c053d02956e46b8ea3de6ad3628"
+      }
+    },
+    {
+      "path": "solving/history/20261217__lion__CJ-070.md",
+      "mode": "100644",
+      "blob": "3b0bbfd24be8d139e46b650899c486a31fc52829",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3b0bbfd24be8d139e46b650899c486a31fc52829"
+      }
+    },
+    {
+      "path": "solving/history/20261217__lion__CJ-076.md",
+      "mode": "100644",
+      "blob": "b67d907e0e9b3fada3f7edba813fb12add086ee2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b67d907e0e9b3fada3f7edba813fb12add086ee2"
+      }
+    },
+    {
+      "path": "solving/history/20261217__lion__CJ-085.md",
+      "mode": "100644",
+      "blob": "6bf6cbe34842cc9086852e81bd023529f83657f6",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6bf6cbe34842cc9086852e81bd023529f83657f6"
+      }
+    },
+    {
+      "path": "solving/history/20261217__lion__CJ-094.md",
+      "mode": "100644",
+      "blob": "1314de8ba5d809440c1067a8db84e291b38adaa4",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1314de8ba5d809440c1067a8db84e291b38adaa4"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-053.md",
+      "mode": "100644",
+      "blob": "e0347d6384b94f7021c470e4099e679ddcb0611f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e0347d6384b94f7021c470e4099e679ddcb0611f"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-067.md",
+      "mode": "100644",
+      "blob": "d3ded3e3b4b0b918e29f6755587c06aea67c80b0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "d3ded3e3b4b0b918e29f6755587c06aea67c80b0"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-080.md",
+      "mode": "100644",
+      "blob": "bbdc9b9506cdedc536fe3adf6bb5c70598ecb12f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bbdc9b9506cdedc536fe3adf6bb5c70598ecb12f"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-082.md",
+      "mode": "100644",
+      "blob": "be3c9baa1a67425ad6873ba054a1cb7331c51048",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "be3c9baa1a67425ad6873ba054a1cb7331c51048"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-087.md",
+      "mode": "100644",
+      "blob": "b0d8feef3afd984f56028640b831b092769e8051",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b0d8feef3afd984f56028640b831b092769e8051"
+      }
+    },
+    {
+      "path": "solving/history/20261217__ram__CJ-090.md",
+      "mode": "100644",
+      "blob": "31e3ddc17f0378bcf5f9f629decf07649f81511c",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "31e3ddc17f0378bcf5f9f629decf07649f81511c"
+      }
+    },
+    {
+      "path": "solving/history/20261217__scales__CJ-057-continuation.md",
+      "mode": "100644",
+      "blob": "852ca6d28d5520c43e879ebbce2894f072415bb4",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "852ca6d28d5520c43e879ebbce2894f072415bb4"
+      }
+    },
+    {
+      "path": "solving/history/20261217__scales__CJ-057.md",
+      "mode": "100644",
+      "blob": "e1986224f72e4211c62c5dcfef293023fc9d1b4f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e1986224f72e4211c62c5dcfef293023fc9d1b4f"
+      }
+    },
+    {
+      "path": "solving/history/20261217__scales__CJ-083.md",
+      "mode": "100644",
+      "blob": "6aec625e1a753229f96c7658784b57e67fbc2f64",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6aec625e1a753229f96c7658784b57e67fbc2f64"
+      }
+    },
+    {
+      "path": "solving/history/20261217__scorpion-verify-20261217__CJ-071.md",
+      "mode": "100644",
+      "blob": "99b41cd50ad08f8cd7124899b3b96da6df8fd5b6",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "99b41cd50ad08f8cd7124899b3b96da6df8fd5b6"
+      }
+    },
+    {
+      "path": "solving/history/20261217__scorpion__CJ-058.md",
+      "mode": "100644",
+      "blob": "93e5a23dc46f22b48a7506ffcf28a9c083f233fa",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "93e5a23dc46f22b48a7506ffcf28a9c083f233fa"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-059.md",
+      "mode": "100644",
+      "blob": "713621773a566b57bc38533621ee9c3214e7f0c3",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "713621773a566b57bc38533621ee9c3214e7f0c3"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-069.md",
+      "mode": "100644",
+      "blob": "3fbefc44f93d80fd1970f05f8321523ff724027f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3fbefc44f93d80fd1970f05f8321523ff724027f"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-072.md",
+      "mode": "100644",
+      "blob": "4f22a1fef3425ced13dbffbe40307f046d30b1e5",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "4f22a1fef3425ced13dbffbe40307f046d30b1e5"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-079.md",
+      "mode": "100644",
+      "blob": "6bec341be746a6ad66d9fe45343fb623a969d780",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6bec341be746a6ad66d9fe45343fb623a969d780"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-081.md",
+      "mode": "100644",
+      "blob": "51a8a6bf79f97e39625f2bb2f7aac2439cf7ea32",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "51a8a6bf79f97e39625f2bb2f7aac2439cf7ea32"
+      }
+    },
+    {
+      "path": "solving/history/20261217__seagoat__CJ-091.md",
+      "mode": "100644",
+      "blob": "38dc4977235fae27744a62adf6244a6c1cf6f645",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "38dc4977235fae27744a62adf6244a6c1cf6f645"
+      }
+    },
+    {
+      "path": "solving/history/20261217__twin__CJ-052.md",
+      "mode": "100644",
+      "blob": "3ad4c394dc35fe59cb33b7dd4aa0037d94169ca2",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3ad4c394dc35fe59cb33b7dd4aa0037d94169ca2"
+      }
+    },
+    {
+      "path": "solving/history/20261217__twin__CJ-063.md",
+      "mode": "100644",
+      "blob": "91610876e1f54e2fcf20691e3411554dcde86fc0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "91610876e1f54e2fcf20691e3411554dcde86fc0"
+      }
+    },
+    {
+      "path": "solving/history/20261217__twin__CJ-073.md",
+      "mode": "100644",
+      "blob": "837cfb01c101158bfb2e54a298f4e318047aa873",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "837cfb01c101158bfb2e54a298f4e318047aa873"
+      }
+    },
+    {
+      "path": "solving/history/20261217__twin__CJ-078.md",
+      "mode": "100644",
+      "blob": "48e0330004427b047441273d03042638d1e5e845",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "48e0330004427b047441273d03042638d1e5e845"
+      }
+    },
+    {
+      "path": "solving/history/20261217__twin__CJ-088.md",
+      "mode": "100644",
+      "blob": "cb6c10a043140dedabf7ee841dbac943420e70da",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "cb6c10a043140dedabf7ee841dbac943420e70da"
+      }
+    },
+    {
+      "path": "solving/history/cj057-pr-body-scales.md",
+      "mode": "100644",
+      "blob": "87c1ece59b9b2404385d967add571fa5a7a07179",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "87c1ece59b9b2404385d967add571fa5a7a07179"
+      }
+    },
+    {
+      "path": "solving/history/cj083-pr-body-scales.md",
+      "mode": "100644",
+      "blob": "e5d0a7c83191db97a68d16170e466496c63284e1",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "e5d0a7c83191db97a68d16170e466496c63284e1"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-052__twin__audit-cj049.py",
+      "mode": "100644",
+      "blob": "1f5fae54aaee92293f2b6b2198fd9531a364dfc1",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "1f5fae54aaee92293f2b6b2198fd9531a364dfc1"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-053__ram__boundary-pilot.py",
+      "mode": "100644",
+      "blob": "6f2689f3f62a66fa83b398a44c0e98a3cb4349bb",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6f2689f3f62a66fa83b398a44c0e98a3cb4349bb"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-054__bull__audit-pr-references.py",
+      "mode": "100644",
+      "blob": "44342d50dd8bf46e3e803f9dc6f66c0e54379efe",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "44342d50dd8bf46e3e803f9dc6f66c0e54379efe"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-056__lion__register-audit.py",
+      "mode": "100644",
+      "blob": "51b56ccd14a4f41135ef1035ea5d791d87a5d6b9",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "51b56ccd14a4f41135ef1035ea5d791d87a5d6b9"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-057__scales__boundary-screen.py",
+      "mode": "100644",
+      "blob": "ba27b52253c57f3d1988ae72e574dfb911bf9e78",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ba27b52253c57f3d1988ae72e574dfb911bf9e78"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-058__scorpion__boundary-pilot.py",
+      "mode": "100644",
+      "blob": "9b2212f394ac85a8792f15c3330d82d555ad5359",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "9b2212f394ac85a8792f15c3330d82d555ad5359"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-059__seagoat__audit-cj053.py",
+      "mode": "100644",
+      "blob": "cc82450cb55c79e76c3846c974a34dc46e82276c",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "cc82450cb55c79e76c3846c974a34dc46e82276c"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-060__fish__boundary-pilot.py",
+      "mode": "100644",
+      "blob": "bfa04635786499120f9852db14eaec752f298633",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "bfa04635786499120f9852db14eaec752f298633"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-062__archer__boundary-audit.py",
+      "mode": "100644",
+      "blob": "435c6079f39679281f187bfee0f29260301fc695",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "435c6079f39679281f187bfee0f29260301fc695"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-063__twin__screen.py",
+      "mode": "100644",
+      "blob": "8e3c888732381f284f69578d835ee5e7e6330f87",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "8e3c888732381f284f69578d835ee5e7e6330f87"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-066__bull__test-workflow-validator.py",
+      "mode": "100644",
+      "blob": "5e17146fe66e765f19097e3752e05e16d7973d35",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "5e17146fe66e765f19097e3752e05e16d7973d35"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-067__ram__audit-cj063.py",
+      "mode": "100644",
+      "blob": "7f98721e910b2452033dd261cf4361c95468b256",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "7f98721e910b2452033dd261cf4361c95468b256"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-068__bull__audit-cj062.py",
+      "mode": "100644",
+      "blob": "244c25292130afebde4f547080f08f4f17d22383",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "244c25292130afebde4f547080f08f4f17d22383"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-069__seagoat__check-register-freshness.py",
+      "mode": "100644",
+      "blob": "7eadbcfa2de45d08d4fbf81a512860e3595aa9a5",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "7eadbcfa2de45d08d4fbf81a512860e3595aa9a5"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-070__lion__verse-boundary-index.py",
+      "mode": "100644",
+      "blob": "de4f5ef295fa5e6210f6e2a3ad72846d1e8322da",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "de4f5ef295fa5e6210f6e2a3ad72846d1e8322da"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-072__seagoat__audit-coverage-delta.py",
+      "mode": "100644",
+      "blob": "b61ed807650ed27deeb4cc26e425a822dfc52dc0",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "b61ed807650ed27deeb4cc26e425a822dfc52dc0"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-073__twin__quote-index.py",
+      "mode": "100644",
+      "blob": "2a95384dd6c5021a4e30686132eba08feffe1827",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "2a95384dd6c5021a4e30686132eba08feffe1827"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-074__bull__verify-contexts.py",
+      "mode": "100644",
+      "blob": "fa1693436e51842589f3c005983a1aea6f17eed4",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "fa1693436e51842589f3c005983a1aea6f17eed4"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-075__archer__page92-verse-pilot.py",
+      "mode": "100644",
+      "blob": "46f83ee3c0f2c3a9eb3aafe7d57634a498299374",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "46f83ee3c0f2c3a9eb3aafe7d57634a498299374"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-076__lion__audit-cj060.py",
+      "mode": "100644",
+      "blob": "42722158018573949a3110bfb52ecb19dcaed4cc",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "42722158018573949a3110bfb52ecb19dcaed4cc"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-078__twin__quote-index.py",
+      "mode": "100644",
+      "blob": "6bed49761a6f3acf90c063c70f7545b6ec921f58",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6bed49761a6f3acf90c063c70f7545b6ec921f58"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-079__seagoat__audit-coverage-delta.py",
+      "mode": "100644",
+      "blob": "fed47ae643d83585a706dc75319e6723ffcd31ed",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "fed47ae643d83585a706dc75319e6723ffcd31ed"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-080__ram__audit-cj060-repair.py",
+      "mode": "100644",
+      "blob": "4dea4fa97be9a86ee5daf2ef4b29ccf0648a4b0f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "4dea4fa97be9a86ee5daf2ef4b29ccf0648a4b0f"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-081__seagoat__audit-cj080.py",
+      "mode": "100644",
+      "blob": "f2464c3ad5b848d1f98dcf9fc69095dddba6ebea",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f2464c3ad5b848d1f98dcf9fc69095dddba6ebea"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-082__ram__audit-cj078.py",
+      "mode": "100644",
+      "blob": "a8a9acc2f666883c5d5e6ba823c0c7772b95efe7",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "a8a9acc2f666883c5d5e6ba823c0c7772b95efe7"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-083__scales__audit-cj075.py",
+      "mode": "100644",
+      "blob": "434dbf79c09b850a214fd1368b7670a16866af10",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "434dbf79c09b850a214fd1368b7670a16866af10"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-084__fish__quote-index.py",
+      "mode": "100644",
+      "blob": "6f61f0d749aedd79b933353d3750cb7ad86299dd",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6f61f0d749aedd79b933353d3750cb7ad86299dd"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-085__lion__audit-cj057.py",
+      "mode": "100644",
+      "blob": "c7576bbaa89ea55eacd448f89e6f95173df8fabe",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "c7576bbaa89ea55eacd448f89e6f95173df8fabe"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-087__ram__audit-cj033-repair.py",
+      "mode": "100644",
+      "blob": "ab7f9230255da5f0eac2a7c9881b64dcbbdbc763",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "ab7f9230255da5f0eac2a7c9881b64dcbbdbc763"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-088__twin__audit-cj087.py",
+      "mode": "100644",
+      "blob": "fcd6e1e642b927536a5882ed90a59d3a7a99ad84",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "fcd6e1e642b927536a5882ed90a59d3a7a99ad84"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-090__ram__audit-cj023-repair.py",
+      "mode": "100644",
+      "blob": "f9089856cab9b667524ccbfcf5032cfdc4d4c35f",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f9089856cab9b667524ccbfcf5032cfdc4d4c35f"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-091__seagoat__audit-cj090.py",
+      "mode": "100644",
+      "blob": "3394f139e639c82c2a8e4204c3ba963eb6d2bbd6",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "3394f139e639c82c2a8e4204c3ba963eb6d2bbd6"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-092__bull__quote-index.py",
+      "mode": "100644",
+      "blob": "6edcf8d11d4d11ddb8017e87fb6b5f1ce9dbb53d",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "6edcf8d11d4d11ddb8017e87fb6b5f1ce9dbb53d"
+      }
+    },
+    {
+      "path": "solving/scripts/CJ-094__lion__audit-cj084.py",
+      "mode": "100644",
+      "blob": "f9ba886ff61773f9f09721f88dbe13a857ad9a77",
+      "status": "identical-at-pinned-main",
+      "witness_commit": "7e6bb7e26fdda2e4bc352c5504f038ae574ef818",
+      "pinned_value": {
+        "mode": "100644",
+        "blob": "f9ba886ff61773f9f09721f88dbe13a857ad9a77"
+      }
+    }
+  ]
+}
