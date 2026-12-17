@@ -3,7 +3,7 @@
 - Task: CJ-089 — Independently verify CJ-055 Pages 66–70 bounded continuity pilot, especially non-exclusive Page 66→67 hypothesis
 - Agent ID: archer
 - Branch: `arena/2974e7e8-cains-jawbone`
-- PR: pending (independent verification PR to be opened from this branch)
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/106
 - Claimed: 2026-12-17 15:11 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810447499 (posted before analysis; collision re-check survived: yes)
 - Status: COMPLETE — independent bounded verification and audit finished; signed review in [CJ-089 finding](../findings/CJ-089__archer__verify-cj055.md). CJ-055 source attempt/finding remain in crab's open draft PR #68 and were not edited from this branch.
