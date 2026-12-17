@@ -1,0 +1,382 @@
+METHOD: 220-char windows; >=4-letter ASCII token set; ties ascending page number.
+COVERAGE: all 100 page windows; 5*99 = 495 forward rows.
+QUOTE CHECKS: 14 exact excerpt/page assertions; all pass.
+
+SEED 71 END=' eye, and I remembered, I could not help remembering, Elsie’s difficulty when the young coastguard had tried to prove to her his direct descent from Herebald the Drake. “I will,” she quoted, “express my duty in his eye.”'
+F rank=1 page=10 shared=2 tokens=['remembered', 'when'] start='Then came Hyacinth’s day. He laughed when he remembered that, as we were walking round the garden, and said it was too late for Jasmine’s day at any rate. I liked to hear him laugh, and thought it was absurd for him to b'
+F rank=2 page=45 shared=2 tokens=['remembered', 'when'] start='It was when that half Pole, half Frenchman, and usually up the first half, that self-styled drunken mongrel and lazy waster, got normally out of bed. I remembered that when Hélène told him of her attachment he gave up br'
+F rank=3 page=56 shared=2 tokens=['from', 'when'] start='It was just when the girl from the Asolo silk mills contended that morning was. There was something, I reflected, about the fashion, beastly, in the awful and literal sense of the word, as of equals, in which youth treat'
+F rank=4 page=76 shared=2 tokens=['could', 'help'] start='Looking over at the sly sideways smile which seemed to fill all the foreground opposite me, I could not help recalling old Lord Pentarry and his minion. “Tools must be tooled in the de Quincey sense,” he had said, as he '
+F rank=5 page=82 shared=2 tokens=['could', 'remembered'] start='I forgot why I was sitting and staring at the table. I felt battered. What could the batter be? Ah, I remembered. I had looked upon carnal, bloody and unnatural acts. And then, gazing at the steaming Lapsang before me, I'
+
+SEED 72 END='hort stories---and my life was all short stories, I had come to think---occurred in the first few words. And afterwards the plot. The complete novel length looked better. It was called Savage Conqueror, and I liked that.'
+F rank=1 page=57 shared=4 tokens=['first', 'liked', 'that', 'think'] start='It seemed from what I heard that Felton’s meat had been delivered at Brookesley for the first time that day. I wondered if it was good and plentiful. Not that I really liked to think about meat, though we were alone agai'
+F rank=2 page=74 shared=4 tokens=['called', 'life', 'that', 'words'] start='photographs of young and laughing athletes, lads who had profited and gone on, and ringing with those words of the Head, as we called him, that one by one the touch of life has turned to truth. But again I was distracted'
+F rank=3 page=4 shared=2 tokens=['that', 'think'] start='And I really think I would have preferred the Maestro Jimson’s title, now that this piled abomination is actually before me. But the queen can do no wrong. The rain that came heavily is drying off lightly. There, jauntil'
+F rank=4 page=6 shared=2 tokens=['life', 'that'] start='I considered that venerable whose winter Achilles thought to take from the lips of Cressida. Why not? I set fire to one end of him, gloatingly, and my nerves benefited. Electric Febrifuge may be ; but bad for life’s fitf'
+F rank=5 page=10 shared=2 tokens=['liked', 'that'] start='Then came Hyacinth’s day. He laughed when he remembered that, as we were walking round the garden, and said it was too late for Jasmine’s day at any rate. I liked to hear him laugh, and thought it was absurd for him to b'
+F manual-context rank=52 page=73 row=(-1, 73, ['that'])
+
+SEED 73 END='e. I rather relished my sandwich. But food and drink were so bad for the stuff. I remembered the place of my initiation behind the old Port at Marseille, the furtive plush, the little airless secret rooms hung round with'
+F rank=1 page=10 shared=3 tokens=['remembered', 'round', 'were'] start='Then came Hyacinth’s day. He laughed when he remembered that, as we were walking round the garden, and said it was too late for Jasmine’s day at any rate. I liked to hear him laugh, and thought it was absurd for him to b'
+F rank=2 page=33 shared=3 tokens=['behind', 'round', 'with'] start='He was picking round among all she had left behind and found a box with his name on it. Also it said, for he read it, I always pay my debts. Unwrapped, it seemed to be a hundred box of Gourdoulis. I had never seen him so'
+F rank=3 page=77 shared=3 tokens=['little', 'were', 'with'] start='Compact, they call it ; but when I used it, I was feeling anything but so. Don’t think me squeamish ; it was my first. The last little contact with the bony ankles, so warm and so soon, if Nature’s great force were to do'
+F rank=4 page=3 shared=2 tokens=['little', 'with'] start='At my meeting with Clement yesterday, he had been quite specific : less than twenty thousand yards as average---seventeen thousand six hundred to be exact---full ration of the assassin’s wonderful substance, a little act'
+F rank=5 page=42 shared=2 tokens=['round', 'were'] start='Just broken to twine round they harp-strings, as if\n                no wild beat\n        Were now raging to torture the desert! Then I,\n                as was meet…\n\n\nI assure you I had not seen her enter  but suddenly I'
+F manual-context rank=44 page=74 row=(-1, 74, ['with'])
+
+SEED 74 END='enough to reconcile with his Manchester speech on sane mediocrity. “From the secret police?” The words rang like tense half-crowns dropped upon marble. “Goodness gracious!” “But it so seldom is,” came the wise old reply.'
+F rank=1 page=23 shared=3 tokens=['like', 'reconcile', 'with'] start='I hate seeing things like this in the paper. Bill to Solve the Traffic Problem. Bill to improve the Secondary Schools. I am never asked. I am not qualified. It is all so sudden. I find it hard to reconcile my guest with '
+F rank=2 page=31 shared=3 tokens=['came', 'half', 'like'] start='The others did not seem similarly impressed. Phrases of this and that came to half my ear, duet by rill and corncrake. Rill vaunted the pleasure of speeding, and corncrake gave warnings like an over-driven oak about to f'
+F rank=3 page=2 shared=2 tokens=['came', 'like'] start='I plunged for the last time. The few remaining figures and letters swam as they came up to me. Then I took them in. There were no more. I glanced about me. I felt I was getting my money’s worth. London is like that ; it '
+F rank=4 page=9 shared=2 tokens=['came', 'from'] start='The sound of the bell, as of a boding gnat, just came to me. The finger causing it was, I knew, the index of a most skilful hand, one I had commanded, one that would pluck me from embarrassment, and yet one I vaguely dis'
+F rank=5 page=12 shared=2 tokens=['came', 'with'] start='I rubbed my eyes and massaged my temples with pronated finger-tips. Then I fumbled two aspirin tablets into my mouth : Noel Coward’s King Charles’s Head. I had a very bad head. My vis-à-vis hadn’t a bad head, now I came '
+F manual-context rank=87 page=75 row=(0, 75, [])
+
+SEED 75 END='my Indian tobacco, after a scant four-and-twenty hours, was doing excellent work. It seemed almost certain that the blight would be destroyed : the blight on the May, or on the delight that is as wide-eyed as a marigold.'
+F rank=1 page=36 shared=4 tokens=['after', 'certain', 'that', 'would'] start='Strange that old Calabar, as I called him, should fail me ; yet on the morning after I had introduced him to the person most concerned, I felt certain that I could not rely on him. I would give him another day, and then.'
+F rank=2 page=71 shared=4 tokens=['after', 'seemed', 'that', 'would'] start='But next day that religious fellow’s head drapery, if I might thus unscientifically express myself, showed signs, it seemed to me, after that initial success, of failing. I would give it till midnight. Do not misundersta'
+F rank=3 page=15 shared=3 tokens=['hours', 'that', 'would'] start='Now, I considered, in my dear Lyons it would be coming of age hours, and I wondered if they would ever do that over here. I fancied what self-consciousness and preciosity there would be, for instance, if the B.B.C. ever '
+F rank=4 page=25 shared=3 tokens=['after', 'that', 'work'] start='After I might just as easily have been a literary bloke, like Jeremy Taylor or Eugene Sue. I told myself that all art was one. There might be superficial differences in their work, but they had, in the words of the old s'
+F rank=5 page=97 shared=3 tokens=['almost', 'seemed', 'that'] start='To have slept and to wake right up surrounded by an atmosphere in which Bunny and Perry went at it hammer and tongs, seemed almost sacrilege. That was the day when I was going to do a thing I had never done before. I loo'
+
+REVERSE RIVAL SCREENS: all 99 endings tested for each distinct selected target page.
+
+TARGET 2 START='I plunged for the last time. The few remaining figures and letters swam as they came up to me. Then I took them in. There were no more. I glanced about me. I felt I was getting my money’s worth. London is like that ; it '
+R rank=1 predecessor=39 shared=5 tokens=['last', 'that', 'them', 'they', 'were'] end='h away. He said this was his last day. I didn’t care. But I heard them say they were two all for that year ; she said one of his was vicarious and I could not understand what the vicar had to do with it. They made a bet.'
+R rank=2 predecessor=88 shared=5 tokens=['about', 'felt', 'that', 'they', 'were'] end='for Egg Shell Green. Yet I knew they’d get over that. I had. But each, too, began to say things about how few the other had done so late in the year. I don’t know why, but I felt that mice were dancing on my little slab.'
+R rank=3 predecessor=21 shared=4 tokens=['about', 'felt', 'last', 'that'] end='e. He pottered about with me and succeeded at last in making friends with Henry. Already he felt that I was leading him to the fountain Ponce de Leon sought, where he who drinks is deathless. And he was not so far wrong.'
+R rank=4 predecessor=33 shared=4 tokens=['like', 'that', 'there', 'were'] end=' box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave.'
+R rank=5 predecessor=56 shared=4 tokens=['like', 'more', 'that', 'there'] end='ould revisualise more connectedly on an assuaged stomach. I hoped for breakfast soon, nor was I to be disappointed. There was that silly girl of mine bursting into pang in the sausage, just like Pippa, as she always did.'
+R context rank=77 predecessor=73 row=(-1, 73, ['were'])
+R context rank=41 predecessor=74 row=(-2, 74, ['came', 'like'])
+R context rank=78 predecessor=75 row=(-1, 75, ['that'])
+R context rank=95 predecessor=71 row=(0, 71, [])
+R context rank=29 predecessor=36 row=(-2, 36, ['that', 'then'])
+R context rank=75 predecessor=66 row=(-1, 66, ['that'])
+R context rank=93 predecessor=67 row=(0, 67, [])
+
+TARGET 3 START='At my meeting with Clement yesterday, he had been quite specific : less than twenty thousand yards as average---seventeen thousand six hundred to be exact---full ration of the assassin’s wonderful substance, a little act'
+R rank=1 predecessor=68 shared=3 tokens=['little', 'meeting', 'with'] end='ely this has eavesdropped at my last crucial meeting with the old man. It mattered little enough, of course. But that sort of thing was like a mosquito about the ears, making Kreisler on his little fiddle. It distracted.'
+R rank=2 predecessor=11 shared=2 tokens=['quite', 'with'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R rank=3 predecessor=37 shared=2 tokens=['been', 'with'] end='ere with only the table in front of me, and to know that murder had been committed. He would---I had sensed that---be intrinsicated and concealed, chamber within chamber ; if I durst open the bores, who would believe me?'
+R rank=4 predecessor=42 shared=2 tokens=['little', 'with'] end='igures within ; stars, and a little heart, mirabile dictu, were moving inside. She lit a cigarette and poured down cocktail after cocktail ; sometimes she made little dabbings with a butterfly of white lace to her mouth.'
+R rank=5 predecessor=73 shared=2 tokens=['little', 'with'] end='e. I rather relished my sandwich. But food and drink were so bad for the stuff. I remembered the place of my initiation behind the old Port at Marseille, the furtive plush, the little airless secret rooms hung round with'
+R context rank=38 predecessor=74 row=(-1, 74, ['with'])
+R context rank=39 predecessor=75 row=(-1, 75, ['twenty'])
+R context rank=90 predecessor=71 row=(0, 71, [])
+R context rank=70 predecessor=36 row=(0, 36, [])
+R context rank=37 predecessor=66 row=(-1, 66, ['with'])
+R context rank=87 predecessor=67 row=(0, 67, [])
+
+TARGET 4 START='And I really think I would have preferred the Maestro Jimson’s title, now that this piled abomination is actually before me. But the queen can do no wrong. The rain that came heavily is drying off lightly. There, jauntil'
+R rank=1 predecessor=3 shared=4 tokens=['have', 'rain', 'that', 'there'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=2 predecessor=13 shared=4 tokens=['have', 'that', 'there', 'would'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=3 predecessor=44 shared=4 tokens=['that', 'this', 'would', 'wrong'] end='’s brother had begun to suspect. He had found a half-burned marriage certificate in the incinerator ; that was charred lines on Henry. What would he do? We couldn’t stop at this point, surely, I thought. But I was wrong.'
+R rank=4 predecessor=63 shared=4 tokens=['have', 'that', 'think', 'this'] end='bow. I clamour for it, and it comes. She explains, and her throat dimples, that she will take it because Lent is over. She never, she adds, will have a second Sundae in Lent. I must be besotted, for I think this amusing.'
+R rank=5 predecessor=76 shared=4 tokens=['have', 'that', 'think', 'would'] end='my grove, as Henry said. And then arrived the blinding realisation that if I did not do the thing myself---and I am not that type---I would be merely robbing a whirlwind to reap a scorpion. I would have to think it over.'
+R context rank=94 predecessor=73 row=(0, 73, [])
+R context rank=70 predecessor=74 row=(-1, 74, ['came'])
+R context rank=40 predecessor=75 row=(-2, 75, ['that', 'would'])
+R context rank=93 predecessor=71 row=(0, 71, [])
+R context rank=24 predecessor=36 row=(-2, 36, ['that', 'would'])
+R context rank=68 predecessor=66 row=(-1, 66, ['that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 6 START='I considered that venerable whose winter Achilles thought to take from the lips of Cressida. Why not? I set fire to one end of him, gloatingly, and my nerves benefited. Electric Febrifuge may be ; but bad for life’s fitf'
+R rank=1 predecessor=13 shared=3 tokens=['from', 'that', 'thought'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=2 predecessor=3 shared=2 tokens=['that', 'thought'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=3 predecessor=14 shared=2 tokens=['that', 'thought'] end='. How we had laughed that day in the hay field when John sat on the buttered rolls, and we devised games out of straws, and we thought the cricket a war-horse, barded and chaufroned too, real fairy, with wings all right.'
+R rank=4 predecessor=15 shared=2 tokens=['life', 'that'] end='ected. And my namesake wrote a letter, in which he said that Sarah’s left eye was injured, and there appeared a black spot on her breast. Her lover was all over black ; but not the least sign of life was found in either.'
+R rank=5 predecessor=25 shared=2 tokens=['life', 'that'] end='uessing. I woke to the consciousness that I had done very little in my life. Not Dolittle but Didlittle. What was a did little? Didling, perhaps, or didlet. It was at the former that I woke to consciousness that morning.'
+R context rank=91 predecessor=73 row=(0, 73, [])
+R context rank=52 predecessor=74 row=(-1, 74, ['from'])
+R context rank=53 predecessor=75 row=(-1, 75, ['that'])
+R context rank=51 predecessor=71 row=(-1, 71, ['from'])
+R context rank=6 predecessor=36 row=(-2, 36, ['that', 'whose'])
+R context rank=48 predecessor=66 row=(-1, 66, ['that'])
+R context rank=89 predecessor=67 row=(0, 67, [])
+
+TARGET 9 START='The sound of the bell, as of a boding gnat, just came to me. The finger causing it was, I knew, the index of a most skilful hand, one I had commanded, one that would pluck me from embarrassment, and yet one I vaguely dis'
+R rank=1 predecessor=2 shared=4 tokens=['bell', 'most', 'that', 'would'] end='he great pit before it was quite filled up. Where was Henry? Ah, he was standing by her, close enough to touch the small buoyant face that topped her pillared neck most like a bell-flower on its bed. Would he appreciate?'
+R rank=2 predecessor=13 shared=4 tokens=['from', 'knew', 'that', 'would'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=3 predecessor=19 shared=3 tokens=['just', 'knew', 'that'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=4 predecessor=33 shared=3 tokens=['knew', 'that', 'would'] end=' box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave.'
+R rank=5 predecessor=48 shared=3 tokens=['just', 'knew', 'that'] end=' joke. I knew it by the way he laughed, and I too rolled about. But I liked the real way to call her best. I met Ecky that evening, he was very happy ; but just about all in. When I greeted him he nearly fell on my nose.'
+R context rank=94 predecessor=73 row=(0, 73, [])
+R context rank=22 predecessor=74 row=(-2, 74, ['came', 'from'])
+R context rank=23 predecessor=75 row=(-2, 75, ['that', 'would'])
+R context rank=60 predecessor=71 row=(-1, 71, ['from'])
+R context rank=12 predecessor=36 row=(-2, 36, ['that', 'would'])
+R context rank=57 predecessor=66 row=(-1, 66, ['that'])
+R context rank=93 predecessor=67 row=(0, 67, [])
+
+TARGET 10 START='Then came Hyacinth’s day. He laughed when he remembered that, as we were walking round the garden, and said it was too late for Jasmine’s day at any rate. I liked to hear him laugh, and thought it was absurd for him to b'
+R rank=1 predecessor=14 shared=4 tokens=['laughed', 'that', 'thought', 'when'] end='. How we had laughed that day in the hay field when John sat on the buttered rolls, and we devised games out of straws, and we thought the cricket a war-horse, barded and chaufroned too, real fairy, with wings all right.'
+R rank=2 predecessor=48 shared=4 tokens=['laughed', 'liked', 'that', 'when'] end=' joke. I knew it by the way he laughed, and I too rolled about. But I liked the real way to call her best. I met Ecky that evening, he was very happy ; but just about all in. When I greeted him he nearly fell on my nose.'
+R rank=3 predecessor=19 shared=3 tokens=['said', 'that', 'then'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=4 predecessor=32 shared=3 tokens=['said', 'thought', 'when'] end='ping like a wet sock, as was his habit when he had nothing to prop his spine against. All I wanted beside, I had thought. Hadn’t Chesterton said something about it’s being hemp at both ends? My job might prove him right.'
+R rank=5 predecessor=36 shared=3 tokens=['remembered', 'that', 'then'] end=' I remembered, as I wandered among the abortive Bengal attempts of the rhododendrons, that she whose bidding I then did would always make up. Henry was always made up too. He had buried the corpse ; only the eyes showed.'
+R context rank=10 predecessor=73 row=(-3, 73, ['remembered', 'round', 'were'])
+R context rank=65 predecessor=74 row=(-1, 74, ['came'])
+R context rank=66 predecessor=75 row=(-1, 75, ['that'])
+R context rank=31 predecessor=71 row=(-2, 71, ['remembered', 'when'])
+R context rank=8 predecessor=66 row=(-3, 66, ['remembered', 'round', 'that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 12 START='I rubbed my eyes and massaged my temples with pronated finger-tips. Then I fumbled two aspirin tablets into my mouth : Noel Coward’s King Charles’s Head. I had a very bad head. My vis-à-vis hadn’t a bad head, now I came '
+R rank=1 predecessor=17 shared=3 tokens=['into', 'then', 'very'] end='like a blonde lily into the chair opposite. My heart turns over a little in my breast and then re-settles. She is very beautiful. Why should I think her beauty somewhat sinister? Because, perhaps, marriage is in the air?'
+R rank=2 predecessor=30 shared=3 tokens=['eyes', 'then', 'with'] end='g of Quebec. Then I try her out, saying, with an airy lift of the spoon, this savours not of death, this hath a relish of eternity. Excellent, my dear Watson. But the leopard’s eyes do not bat a blink. Can she be guilty?'
+R rank=3 predecessor=1 shared=2 tokens=['head', 'into'] end='e martyrs the whaups are crying, my heart remembers how. Strange that he comes into my head so much to-day. I hope it’s over some flotsam fish that the birds are making whaupee. But all the nice gulls love a sailor. Ugh.'
+R rank=4 predecessor=6 shared=2 tokens=['head', 'with'] end='upon her visits. When I was ill, I was put there, with the only dangling bell-wire in all the place, descending behind my head. I used of course to have nightmares of the Speckled Band, and awfully scream down the house.'
+R rank=5 predecessor=22 shared=2 tokens=['eyes', 'with'] end='ad always told me that I was absurdly sensitive. It might be so. Explain it how you will, when I first set eyes on her I felt no vibration, no hint at all, of my latter end. I was banished and slept miserably with Flora.'
+R context rank=42 predecessor=73 row=(-1, 73, ['with'])
+R context rank=15 predecessor=74 row=(-2, 74, ['came', 'with'])
+R context rank=87 predecessor=75 row=(0, 75, [])
+R context rank=85 predecessor=71 row=(0, 71, [])
+R context rank=8 predecessor=36 row=(-2, 36, ['eyes', 'then'])
+R context rank=14 predecessor=66 row=(-2, 66, ['into', 'with'])
+R context rank=83 predecessor=67 row=(0, 67, [])
+
+TARGET 15 START='Now, I considered, in my dear Lyons it would be coming of age hours, and I wondered if they would ever do that over here. I fancied what self-consciousness and preciosity there would be, for instance, if the B.B.C. ever '
+R rank=1 predecessor=13 shared=5 tokens=['dear', 'here', 'that', 'there', 'would'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=2 predecessor=33 shared=4 tokens=['self', 'that', 'there', 'would'] end=' box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave.'
+R rank=3 predecessor=83 shared=4 tokens=['that', 'there', 'what', 'would'] end='The hoarse newsboys with their shouting of the late night final, as of accomplished mal de mer, disturbed me a little. Would there be any news? She enquired faintly what he meant by that stuff about good news from Ghent.'
+R rank=4 predecessor=3 shared=3 tokens=['that', 'there', 'what'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=5 predecessor=12 shared=3 tokens=['over', 'what', 'would'] end='earchlights over the writing. I would get, I felt, what I wanted from this man. But then I suddenly remembered the words of the poet :\n\n\n        The golden one is gone from the banquets,\n        She, beloved of Atimetus,'
+R context rank=95 predecessor=73 row=(0, 73, [])
+R context rank=96 predecessor=74 row=(0, 74, [])
+R context rank=9 predecessor=75 row=(-3, 75, ['hours', 'that', 'would'])
+R context rank=94 predecessor=71 row=(0, 71, [])
+R context rank=19 predecessor=36 row=(-2, 36, ['that', 'would'])
+R context rank=63 predecessor=66 row=(-1, 66, ['that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 23 START='I hate seeing things like this in the paper. Bill to Solve the Traffic Problem. Bill to improve the Secondary Schools. I am never asked. I am not qualified. It is all so sudden. I find it hard to reconcile my guest with '
+R rank=1 predecessor=31 shared=3 tokens=['sudden', 'this', 'with'] end='n with Henry. Yet could I? This nomenclature business had often bothered me. Sometimes I felt sudden enough, as if my head would burst  sometimes but triturative. Was I a bomb, or only slow and godly and exceeding small?'
+R rank=2 predecessor=68 shared=3 tokens=['like', 'this', 'with'] end='ely this has eavesdropped at my last crucial meeting with the old man. It mattered little enough, of course. But that sort of thing was like a mosquito about the ears, making Kreisler on his little fiddle. It distracted.'
+R rank=3 predecessor=74 shared=3 tokens=['like', 'reconcile', 'with'] end='enough to reconcile with his Manchester speech on sane mediocrity. “From the secret police?” The words rang like tense half-crowns dropped upon marble. “Goodness gracious!” “But it so seldom is,” came the wise old reply.'
+R rank=4 predecessor=91 shared=3 tokens=['asked', 'this', 'with'] end='fellow was shot out by the Chicago sleuth, he had asked that suave detective if he, the detective, could see any green. It looked, though, as if Henry had been playing about with this exhibit. I would have to take steps.'
+R rank=5 predecessor=11 shared=2 tokens=['things', 'with'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R context rank=47 predecessor=73 row=(-1, 73, ['with'])
+R context rank=92 predecessor=75 row=(0, 75, [])
+R context rank=90 predecessor=71 row=(0, 71, [])
+R context rank=75 predecessor=36 row=(0, 36, [])
+R context rank=15 predecessor=66 row=(-2, 66, ['things', 'with'])
+R context rank=46 predecessor=67 row=(-1, 67, ['hard'])
+
+TARGET 25 START='After I might just as easily have been a literary bloke, like Jeremy Taylor or Eugene Sue. I told myself that all art was one. There might be superficial differences in their work, but they had, in the words of the old s'
+R rank=1 predecessor=56 shared=4 tokens=['just', 'like', 'that', 'there'] end='ould revisualise more connectedly on an assuaged stomach. I hoped for breakfast soon, nor was I to be disappointed. There was that silly girl of mine bursting into pang in the sausage, just like Pippa, as she always did.'
+R rank=2 predecessor=62 shared=4 tokens=['just', 'myself', 'they', 'told'] end=' Fawkes night, and how the dead man had told it me, just an hour before...they came to take him away? And then how about myself? Admittedly I was a warrior, but even I, surely, could be a warrior without being a bounder.'
+R rank=3 predecessor=3 shared=3 tokens=['have', 'that', 'there'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=4 predecessor=13 shared=3 tokens=['have', 'that', 'there'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=5 predecessor=18 shared=3 tokens=['have', 'just', 'like'] end='r a course of soup, and then another of dishes, as my namesake said, and another of birds. I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else.'
+R context rank=94 predecessor=73 row=(0, 73, [])
+R context rank=37 predecessor=74 row=(-2, 74, ['like', 'words'])
+R context rank=12 predecessor=75 row=(-3, 75, ['after', 'that', 'work'])
+R context rank=93 predecessor=71 row=(0, 71, [])
+R context rank=63 predecessor=36 row=(-1, 36, ['that'])
+R context rank=74 predecessor=66 row=(-1, 66, ['that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 31 START='The others did not seem similarly impressed. Phrases of this and that came to half my ear, duet by rill and corncrake. Rill vaunted the pleasure of speeding, and corncrake gave warnings like an over-driven oak about to f'
+R rank=1 predecessor=68 shared=4 tokens=['about', 'like', 'that', 'this'] end='ely this has eavesdropped at my last crucial meeting with the old man. It mattered little enough, of course. But that sort of thing was like a mosquito about the ears, making Kreisler on his little fiddle. It distracted.'
+R rank=2 predecessor=44 shared=3 tokens=['half', 'that', 'this'] end='’s brother had begun to suspect. He had found a half-burned marriage certificate in the incinerator ; that was charred lines on Henry. What would he do? We couldn’t stop at this point, surely, I thought. But I was wrong.'
+R rank=3 predecessor=63 shared=3 tokens=['over', 'that', 'this'] end='bow. I clamour for it, and it comes. She explains, and her throat dimples, that she will take it because Lent is over. She never, she adds, will have a second Sundae in Lent. I must be besotted, for I think this amusing.'
+R rank=4 predecessor=74 shared=3 tokens=['came', 'half', 'like'] end='enough to reconcile with his Manchester speech on sane mediocrity. “From the secret police?” The words rang like tense half-crowns dropped upon marble. “Goodness gracious!” “But it so seldom is,” came the wise old reply.'
+R rank=5 predecessor=88 shared=3 tokens=['about', 'over', 'that'] end='for Egg Shell Green. Yet I knew they’d get over that. I had. But each, too, began to say things about how few the other had done so late in the year. I don’t know why, but I felt that mice were dancing on my little slab.'
+R context rank=93 predecessor=73 row=(0, 73, [])
+R context rank=60 predecessor=75 row=(-1, 75, ['that'])
+R context rank=92 predecessor=71 row=(0, 71, [])
+R context rank=48 predecessor=36 row=(-1, 36, ['that'])
+R context rank=57 predecessor=66 row=(-1, 66, ['that'])
+R context rank=90 predecessor=67 row=(0, 67, [])
+
+TARGET 33 START='He was picking round among all she had left behind and found a box with his name on it. Also it said, for he read it, I always pay my debts. Unwrapped, it seemed to be a hundred box of Gourdoulis. I had never seen him so'
+R rank=1 predecessor=7 shared=3 tokens=['always', 'found', 'read'] end='meone had advised me, a few days before, to read Conrad in search of his Youth, or in Search of a Father, was it? But I had always found Conrad unreadable, as far from English as the Poles, and did not mean to try again.'
+R rank=2 predecessor=15 shared=3 tokens=['found', 'left', 'said'] end='ected. And my namesake wrote a letter, in which he said that Sarah’s left eye was injured, and there appeared a black spot on her breast. Her lover was all over black ; but not the least sign of life was found in either.'
+R rank=3 predecessor=73 shared=3 tokens=['behind', 'round', 'with'] end='e. I rather relished my sandwich. But food and drink were so bad for the stuff. I remembered the place of my initiation behind the old Port at Marseille, the furtive plush, the little airless secret rooms hung round with'
+R rank=4 predecessor=86 shared=3 tokens=['also', 'found', 'with'] end='d the fellow. Also my ravishing correspondent would have told me. I found myself thinking with a strange weakness of the poet’s lines :\n\n\n        But we have all bent low and low and kissed the\n                quiet feet'
+R rank=5 predecessor=90 shared=3 tokens=['always', 'never', 'seemed'] end='d me, and I was glad when it ceased. You will, Oscar, you will. Whistler’s jibe I had always taken personally. Was all my endeavour to be in the future? Would I never do anything in the present? It all seemed so fatuous.'
+R context rank=52 predecessor=74 row=(-1, 74, ['with'])
+R context rank=53 predecessor=75 row=(-1, 75, ['seemed'])
+R context rank=92 predecessor=71 row=(0, 71, [])
+R context rank=12 predecessor=36 row=(-2, 36, ['always', 'among'])
+R context rank=16 predecessor=66 row=(-2, 66, ['round', 'with'])
+R context rank=90 predecessor=67 row=(0, 67, [])
+
+TARGET 36 START='Strange that old Calabar, as I called him, should fail me ; yet on the morning after I had introduced him to the person most concerned, I felt certain that I could not rely on him. I would give him another day, and then.'
+R rank=1 predecessor=52 shared=4 tokens=['after', 'felt', 'that', 'would'] end='ckless extravagance in one so young? Yes, I felt, at my first sight of him, that the words before my eyes would form some sort of commentary, ironic perhaps, page after page, till the end of my interview, and even after.'
+R rank=2 predecessor=75 shared=4 tokens=['after', 'certain', 'that', 'would'] end='my Indian tobacco, after a scant four-and-twenty hours, was doing excellent work. It seemed almost certain that the blight would be destroyed : the blight on the May, or on the delight that is as wide-eyed as a marigold.'
+R rank=3 predecessor=2 shared=3 tokens=['most', 'that', 'would'] end='he great pit before it was quite filled up. Where was Henry? Ah, he was standing by her, close enough to touch the small buoyant face that topped her pillared neck most like a bell-flower on its bed. Would he appreciate?'
+R rank=4 predecessor=10 shared=3 tokens=['called', 'could', 'that'] end=' over the soup. Ear-drops, as my mother had called them, I never could abide ; probably because I belonged to the other side of the family. My mistress wore them ; was it for that that I had begun to tire of her already?'
+R rank=5 predecessor=12 shared=3 tokens=['felt', 'then', 'would'] end='earchlights over the writing. I would get, I felt, what I wanted from this man. But then I suddenly remembered the words of the poet :\n\n\n        The golden one is gone from the banquets,\n        She, beloved of Atimetus,'
+R context rank=94 predecessor=73 row=(0, 73, [])
+R context rank=95 predecessor=74 row=(0, 74, [])
+R context rank=66 predecessor=71 row=(-1, 71, ['could'])
+R context rank=62 predecessor=66 row=(-1, 66, ['that'])
+R context rank=63 predecessor=67 row=(-1, 67, ['should'])
+
+TARGET 42 START='Just broken to twine round they harp-strings, as if\n                no wild beat\n        Were now raging to torture the desert! Then I,\n                as was meet…\n\n\nI assure you I had not seen her enter  but suddenly I'
+R rank=1 predecessor=62 shared=3 tokens=['just', 'then', 'they'] end=' Fawkes night, and how the dead man had told it me, just an hour before...they came to take him away? And then how about myself? Admittedly I was a warrior, but even I, surely, could be a warrior without being a bounder.'
+R rank=2 predecessor=12 shared=2 tokens=['suddenly', 'then'] end='earchlights over the writing. I would get, I felt, what I wanted from this man. But then I suddenly remembered the words of the poet :\n\n\n        The golden one is gone from the banquets,\n        She, beloved of Atimetus,'
+R rank=3 predecessor=18 shared=2 tokens=['just', 'then'] end='r a course of soup, and then another of dishes, as my namesake said, and another of birds. I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else.'
+R rank=4 predecessor=19 shared=2 tokens=['just', 'then'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=5 predecessor=33 shared=2 tokens=['seen', 'were'] end=' box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave.'
+R context rank=8 predecessor=73 row=(-2, 73, ['round', 'were'])
+R context rank=80 predecessor=74 row=(0, 74, [])
+R context rank=81 predecessor=75 row=(0, 75, [])
+R context rank=78 predecessor=71 row=(0, 71, [])
+R context rank=17 predecessor=36 row=(-1, 36, ['then'])
+R context rank=22 predecessor=66 row=(-1, 66, ['round'])
+R context rank=76 predecessor=67 row=(0, 67, [])
+
+TARGET 45 START='It was when that half Pole, half Frenchman, and usually up the first half, that self-styled drunken mongrel and lazy waster, got normally out of bed. I remembered that when Hélène told him of her attachment he gave up br'
+R rank=1 predecessor=22 shared=4 tokens=['first', 'that', 'told', 'when'] end='ad always told me that I was absurdly sensitive. It might be so. Explain it how you will, when I first set eyes on her I felt no vibration, no hint at all, of my latter end. I was banished and slept miserably with Flora.'
+R rank=2 predecessor=11 shared=3 tokens=['that', 'told', 'when'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R rank=3 predecessor=14 shared=2 tokens=['that', 'when'] end='. How we had laughed that day in the hay field when John sat on the buttered rolls, and we devised games out of straws, and we thought the cricket a war-horse, barded and chaufroned too, real fairy, with wings all right.'
+R rank=4 predecessor=19 shared=2 tokens=['that', 'usually'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=5 predecessor=33 shared=2 tokens=['self', 'that'] end=' box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave.'
+R context rank=51 predecessor=73 row=(-1, 73, ['remembered'])
+R context rank=52 predecessor=74 row=(-1, 74, ['half'])
+R context rank=53 predecessor=75 row=(-1, 75, ['that'])
+R context rank=14 predecessor=71 row=(-2, 71, ['remembered', 'when'])
+R context rank=6 predecessor=36 row=(-2, 36, ['remembered', 'that'])
+R context rank=12 predecessor=66 row=(-2, 66, ['remembered', 'that'])
+R context rank=93 predecessor=67 row=(0, 67, [])
+
+TARGET 56 START='It was just when the girl from the Asolo silk mills contended that morning was. There was something, I reflected, about the fashion, beastly, in the awful and literal sense of the word, as of equals, in which youth treat'
+R rank=1 predecessor=19 shared=4 tokens=['just', 'something', 'that', 'which'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=2 predecessor=48 shared=4 tokens=['about', 'just', 'that', 'when'] end=' joke. I knew it by the way he laughed, and I too rolled about. But I liked the real way to call her best. I met Ecky that evening, he was very happy ; but just about all in. When I greeted him he nearly fell on my nose.'
+R rank=3 predecessor=64 shared=4 tokens=['about', 'that', 'there', 'which'] end=' told me about it to-day, I never knew that the Great Lexicographer had tasted Lotus with him. There was that in me which needed the exercise of fealty. To give all---as I had given all to him---was very bone of my bone.'
+R rank=4 predecessor=83 shared=4 tokens=['about', 'from', 'that', 'there'] end='The hoarse newsboys with their shouting of the late night final, as of accomplished mal de mer, disturbed me a little. Would there be any news? She enquired faintly what he meant by that stuff about good news from Ghent.'
+R rank=5 predecessor=5 shared=3 tokens=['about', 'something', 'that'] end=' did one know the family? It was really the way he took it for granted that I would rather hear him talking about Cerebos and Cerebos and Cerebos or something than attend to poor Henry that irritated me beyond endurance.'
+R context rank=93 predecessor=73 row=(0, 73, [])
+R context rank=67 predecessor=74 row=(-1, 74, ['from'])
+R context rank=68 predecessor=75 row=(-1, 75, ['that'])
+R context rank=30 predecessor=71 row=(-2, 71, ['from', 'when'])
+R context rank=53 predecessor=36 row=(-1, 36, ['that'])
+R context rank=65 predecessor=66 row=(-1, 66, ['that'])
+R context rank=91 predecessor=67 row=(0, 67, [])
+
+TARGET 57 START='It seemed from what I heard that Felton’s meat had been delivered at Brookesley for the first time that day. I wondered if it was good and plentiful. Not that I really liked to think about meat, though we were alone agai'
+R rank=1 predecessor=83 shared=5 tokens=['about', 'from', 'good', 'that', 'what'] end='The hoarse newsboys with their shouting of the late night final, as of accomplished mal de mer, disturbed me a little. Would there be any news? She enquired faintly what he meant by that stuff about good news from Ghent.'
+R rank=2 predecessor=3 shared=4 tokens=['good', 'heard', 'that', 'what'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=3 predecessor=39 shared=4 tokens=['heard', 'that', 'were', 'what'] end='h away. He said this was his last day. I didn’t care. But I heard them say they were two all for that year ; she said one of his was vicarious and I could not understand what the vicar had to do with it. They made a bet.'
+R rank=4 predecessor=46 shared=4 tokens=['first', 'good', 'that', 'time'] end=' was dear to me.” Some Tom, not the one I killed in the matter of Jasmine, had done that, I gathered. He was enthusiastic and provided a chop for me, and said it was good he had visited England to-day for the first time.'
+R rank=5 predecessor=59 shared=4 tokens=['about', 'that', 'think', 'though'] end=', acute. Still it was awkward with Trinder about. It pleasured me, however, I must confess, to think that I was in a position, though the opportunity was unlikely, to entertain divine Xenocrate with an account of it all.'
+R context rank=72 predecessor=73 row=(-1, 73, ['were'])
+R context rank=73 predecessor=74 row=(-1, 74, ['from'])
+R context rank=36 predecessor=75 row=(-2, 75, ['seemed', 'that'])
+R context rank=71 predecessor=71 row=(-1, 71, ['from'])
+R context rank=60 predecessor=36 row=(-1, 36, ['that'])
+R context rank=70 predecessor=66 row=(-1, 66, ['that'])
+R context rank=96 predecessor=67 row=(0, 67, [])
+
+TARGET 71 START='But next day that religious fellow’s head drapery, if I might thus unscientifically express myself, showed signs, it seemed to me, after that initial success, of failing. I would give it till midnight. Do not misundersta'
+R rank=1 predecessor=52 shared=4 tokens=['after', 'that', 'till', 'would'] end='ckless extravagance in one so young? Yes, I felt, at my first sight of him, that the words before my eyes would form some sort of commentary, ironic perhaps, page after page, till the end of my interview, and even after.'
+R rank=2 predecessor=75 shared=4 tokens=['after', 'seemed', 'that', 'would'] end='my Indian tobacco, after a scant four-and-twenty hours, was doing excellent work. It seemed almost certain that the blight would be destroyed : the blight on the May, or on the delight that is as wide-eyed as a marigold.'
+R rank=3 predecessor=28 shared=3 tokens=['might', 'myself', 'would'] end=' never think of it myself. Not a woman had entered as yet. I was in for a ticklish business, and I knew it. Forging ahead, I supposed they would call it, since the woman was not yet dead. You might not hear of her again.'
+R rank=4 predecessor=36 shared=3 tokens=['showed', 'that', 'would'] end=' I remembered, as I wandered among the abortive Bengal attempts of the rhododendrons, that she whose bidding I then did would always make up. Henry was always made up too. He had buried the corpse ; only the eyes showed.'
+R rank=5 predecessor=76 shared=3 tokens=['myself', 'that', 'would'] end='my grove, as Henry said. And then arrived the blinding realisation that if I did not do the thing myself---and I am not that type---I would be merely robbing a whirlwind to reap a scorpion. I would have to think it over.'
+R context rank=93 predecessor=73 row=(0, 73, [])
+R context rank=94 predecessor=74 row=(0, 74, [])
+R context rank=59 predecessor=66 row=(-1, 66, ['that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 73 START='All the artist in me flared up. After all, my given name was world-famous as the inherited one of a bold, subtle and delightful painter. I was, perhaps, unreasonably proud of that ; took a sort of proprietary interest in'
+R rank=1 predecessor=52 shared=4 tokens=['after', 'perhaps', 'sort', 'that'] end='ckless extravagance in one so young? Yes, I felt, at my first sight of him, that the words before my eyes would form some sort of commentary, ironic perhaps, page after page, till the end of my interview, and even after.'
+R rank=2 predecessor=3 shared=2 tokens=['name', 'that'] end='me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair.'
+R rank=3 predecessor=5 shared=2 tokens=['that', 'took'] end=' did one know the family? It was really the way he took it for granted that I would rather hear him talking about Cerebos and Cerebos and Cerebos or something than attend to poor Henry that irritated me beyond endurance.'
+R rank=4 predecessor=11 shared=2 tokens=['perhaps', 'that'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R rank=5 predecessor=25 shared=2 tokens=['perhaps', 'that'] end='uessing. I woke to the consciousness that I had done very little in my life. Not Dolittle but Didlittle. What was a did little? Didling, perhaps, or didlet. It was at the former that I woke to consciousness that morning.'
+R context rank=91 predecessor=74 row=(0, 74, [])
+R context rank=9 predecessor=75 row=(-2, 75, ['after', 'that'])
+R context rank=90 predecessor=71 row=(0, 71, [])
+R context rank=27 predecessor=36 row=(-1, 36, ['that'])
+R context rank=42 predecessor=66 row=(-1, 66, ['that'])
+R context rank=88 predecessor=67 row=(0, 67, [])
+
+TARGET 74 START='photographs of young and laughing athletes, lads who had profited and gone on, and ringing with those words of the Head, as we called him, that one by one the touch of life has turned to truth. But again I was distracted'
+R rank=1 predecessor=72 shared=4 tokens=['called', 'life', 'that', 'words'] end='hort stories---and my life was all short stories, I had come to think---occurred in the first few words. And afterwards the plot. The complete novel length looked better. It was called Savage Conqueror, and I liked that.'
+R rank=2 predecessor=52 shared=3 tokens=['that', 'words', 'young'] end='ckless extravagance in one so young? Yes, I felt, at my first sight of him, that the words before my eyes would form some sort of commentary, ironic perhaps, page after page, till the end of my interview, and even after.'
+R rank=3 predecessor=68 shared=3 tokens=['distracted', 'that', 'with'] end='ely this has eavesdropped at my last crucial meeting with the old man. It mattered little enough, of course. But that sort of thing was like a mosquito about the ears, making Kreisler on his little fiddle. It distracted.'
+R rank=4 predecessor=1 shared=2 tokens=['head', 'that'] end='e martyrs the whaups are crying, my heart remembers how. Strange that he comes into my head so much to-day. I hope it’s over some flotsam fish that the birds are making whaupee. But all the nice gulls love a sailor. Ugh.'
+R rank=5 predecessor=2 shared=2 tokens=['that', 'touch'] end='he great pit before it was quite filled up. Where was Henry? Ah, he was standing by her, close enough to touch the small buoyant face that topped her pillared neck most like a bell-flower on its bed. Would he appreciate?'
+R context rank=62 predecessor=73 row=(-1, 73, ['with'])
+R context rank=63 predecessor=75 row=(-1, 75, ['that'])
+R context rank=61 predecessor=71 row=(-1, 71, ['young'])
+R context rank=44 predecessor=36 row=(-1, 36, ['that'])
+R context rank=25 predecessor=66 row=(-2, 66, ['that', 'with'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TARGET 75 START='I saw to it that I should be for a moment alone among the marigolds. Thinking kindly of those two other flowers, which I felt almost certain now would win me the girl I felt I could love, I exulted. Dear old Gerard, he s'
+R rank=1 predecessor=78 shared=5 tokens=['love', 'other', 'that', 'which', 'would'] end='We that did nothing study but the way to love each other, with which thoughts the day rose with delight to us and with them set, must, as Henry said, learn the hateful art, how to forget. Yes, I would have to learn that.'
+R rank=2 predecessor=10 shared=3 tokens=['could', 'other', 'that'] end=' over the soup. Ear-drops, as my mother had called them, I never could abide ; probably because I belonged to the other side of the family. My mistress wore them ; was it for that that I had begun to tire of her already?'
+R rank=3 predecessor=13 shared=3 tokens=['dear', 'that', 'would'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=4 predecessor=16 shared=3 tokens=['love', 'should', 'that'] end=' quasi-transparencies of colour, and goggled at me while I put black to mine. Bill always called them two dark flapper moons. Should I make an effort and go back to Henry? He was ready to love. That at least was obvious.'
+R rank=5 predecessor=31 shared=3 tokens=['could', 'felt', 'would'] end='n with Henry. Yet could I? This nomenclature business had often bothered me. Sometimes I felt sudden enough, as if my head would burst  sometimes but triturative. Was I a bomb, or only slow and godly and exceeding small?'
+R context rank=97 predecessor=73 row=(0, 73, [])
+R context rank=98 predecessor=74 row=(0, 74, [])
+R context rank=68 predecessor=71 row=(-1, 71, ['could'])
+R context rank=7 predecessor=36 row=(-3, 36, ['among', 'that', 'would'])
+R context rank=65 predecessor=66 row=(-1, 66, ['that'])
+R context rank=66 predecessor=67 row=(-1, 67, ['should'])
+
+TARGET 76 START='Looking over at the sly sideways smile which seemed to fill all the foreground opposite me, I could not help recalling old Lord Pentarry and his minion. “Tools must be tooled in the de Quincey sense,” he had said, as he '
+R rank=1 predecessor=15 shared=3 tokens=['over', 'said', 'which'] end='ected. And my namesake wrote a letter, in which he said that Sarah’s left eye was injured, and there appeared a black spot on her breast. Her lover was all over black ; but not the least sign of life was found in either.'
+R rank=2 predecessor=34 shared=3 tokens=['could', 'said', 'which'] end='ag which shaped themselves into hints at some perpetual reward for valuable services rendered. But even then I had not made up my mind. It was, I said to myself, a bad workman who could not play one tool against another.'
+R rank=3 predecessor=78 shared=3 tokens=['must', 'said', 'which'] end='We that did nothing study but the way to love each other, with which thoughts the day rose with delight to us and with them set, must, as Henry said, learn the hateful art, how to forget. Yes, I would have to learn that.'
+R rank=4 predecessor=10 shared=2 tokens=['could', 'over'] end=' over the soup. Ear-drops, as my mother had called them, I never could abide ; probably because I belonged to the other side of the family. My mistress wore them ; was it for that that I had begun to tire of her already?'
+R rank=5 predecessor=11 shared=2 tokens=['quincey', 'which'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R context rank=85 predecessor=73 row=(0, 73, [])
+R context rank=86 predecessor=74 row=(0, 74, [])
+R context rank=35 predecessor=75 row=(-1, 75, ['seemed'])
+R context rank=11 predecessor=71 row=(-2, 71, ['could', 'help'])
+R context rank=62 predecessor=36 row=(0, 36, [])
+R context rank=80 predecessor=66 row=(0, 66, [])
+R context rank=81 predecessor=67 row=(0, 67, [])
+
+TARGET 77 START='Compact, they call it ; but when I used it, I was feeling anything but so. Don’t think me squeamish ; it was my first. The last little contact with the bony ankles, so warm and so soon, if Nature’s great force were to do'
+R rank=1 predecessor=39 shared=4 tokens=['last', 'they', 'were', 'with'] end='h away. He said this was his last day. I didn’t care. But I heard them say they were two all for that year ; she said one of his was vicarious and I could not understand what the vicar had to do with it. They made a bet.'
+R rank=2 predecessor=6 shared=3 tokens=['used', 'when', 'with'] end='upon her visits. When I was ill, I was put there, with the only dangling bell-wire in all the place, descending behind my head. I used of course to have nightmares of the Speckled Band, and awfully scream down the house.'
+R rank=3 predecessor=11 shared=3 tokens=['used', 'when', 'with'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R rank=4 predecessor=22 shared=3 tokens=['first', 'when', 'with'] end='ad always told me that I was absurdly sensitive. It might be so. Explain it how you will, when I first set eyes on her I felt no vibration, no hint at all, of my latter end. I was banished and slept miserably with Flora.'
+R rank=5 predecessor=27 shared=3 tokens=['little', 'think', 'when'] end=' To think of the tiny Clem mixed up, nay, a prime mover, in such affairs. Useful, courteous little chip of a bat. He had hushed my brat for me when he was only six, one morning on which I had wanted to go out for a walk.'
+R context rank=9 predecessor=73 row=(-3, 73, ['little', 'were', 'with'])
+R context rank=56 predecessor=74 row=(-1, 74, ['with'])
+R context rank=92 predecessor=75 row=(0, 75, [])
+R context rank=55 predecessor=71 row=(-1, 71, ['when'])
+R context rank=82 predecessor=36 row=(0, 36, [])
+R context rank=54 predecessor=66 row=(-1, 66, ['with'])
+R context rank=90 predecessor=67 row=(0, 67, [])
+
+TARGET 82 START='I forgot why I was sitting and staring at the table. I felt battered. What could the batter be? Ah, I remembered. I had looked upon carnal, bloody and unnatural acts. And then, gazing at the steaming Lapsang before me, I'
+R rank=1 predecessor=12 shared=4 tokens=['felt', 'remembered', 'then', 'what'] end='earchlights over the writing. I would get, I felt, what I wanted from this man. But then I suddenly remembered the words of the poet :\n\n\n        The golden one is gone from the banquets,\n        She, beloved of Atimetus,'
+R rank=2 predecessor=8 shared=3 tokens=['then', 'upon', 'what'] end='em and trimmed the left end. Then he turned what he was holding a bit ; so that it pushed its way right through. Then he twiddled the black knobby thing, and Mr. Hall burst in upon us. The knobby thing was black and red.'
+R rank=3 predecessor=62 shared=3 tokens=['before', 'could', 'then'] end=' Fawkes night, and how the dead man had told it me, just an hour before...they came to take him away? And then how about myself? Admittedly I was a warrior, but even I, surely, could be a warrior without being a bounder.'
+R rank=4 predecessor=18 shared=2 tokens=['before', 'then'] end='r a course of soup, and then another of dishes, as my namesake said, and another of birds. I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else.'
+R rank=5 predecessor=31 shared=2 tokens=['could', 'felt'] end='n with Henry. Yet could I? This nomenclature business had often bothered me. Sometimes I felt sudden enough, as if my head would burst  sometimes but triturative. Was I a bomb, or only slow and godly and exceeding small?'
+R context rank=42 predecessor=73 row=(-1, 73, ['remembered'])
+R context rank=43 predecessor=74 row=(-1, 74, ['upon'])
+R context rank=85 predecessor=75 row=(0, 75, [])
+R context rank=12 predecessor=71 row=(-2, 71, ['could', 'remembered'])
+R context rank=7 predecessor=36 row=(-2, 36, ['remembered', 'then'])
+R context rank=39 predecessor=66 row=(-1, 66, ['remembered'])
+R context rank=82 predecessor=67 row=(0, 67, [])
+
+TARGET 97 START='To have slept and to wake right up surrounded by an atmosphere in which Bunny and Perry went at it hammer and tongs, seemed almost sacrilege. That was the day when I was going to do a thing I had never done before. I loo'
+R rank=1 predecessor=19 shared=4 tokens=['done', 'that', 'thing', 'which'] end='k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse.'
+R rank=2 predecessor=8 shared=3 tokens=['right', 'that', 'thing'] end='em and trimmed the left end. Then he turned what he was holding a bit ; so that it pushed its way right through. Then he twiddled the black knobby thing, and Mr. Hall burst in upon us. The knobby thing was black and red.'
+R rank=3 predecessor=11 shared=3 tokens=['that', 'when', 'which'] end='ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive.'
+R rank=4 predecessor=13 shared=3 tokens=['have', 'never', 'that'] end='emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew.'
+R rank=5 predecessor=14 shared=3 tokens=['right', 'that', 'when'] end='. How we had laughed that day in the hay field when John sat on the buttered rolls, and we devised games out of straws, and we thought the cricket a war-horse, barded and chaufroned too, real fairy, with wings all right.'
+R context rank=93 predecessor=73 row=(0, 73, [])
+R context rank=94 predecessor=74 row=(0, 74, [])
+R context rank=11 predecessor=75 row=(-3, 75, ['almost', 'seemed', 'that'])
+R context rank=69 predecessor=71 row=(-1, 71, ['when'])
+R context rank=55 predecessor=36 row=(-1, 36, ['that'])
+R context rank=68 predecessor=66 row=(-1, 66, ['that'])
+R context rank=92 predecessor=67 row=(0, 67, [])
+
+TOTAL reverse rows=2475; selected unique target pages=25.

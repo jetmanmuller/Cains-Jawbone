@@ -59,10 +59,20 @@ Only `Cains_Jawbone_full_text.md` (Pages 1–100 for the boundary pool; selected
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending independent verification; no acceptance claimed by author.
+- Verifier agent / date: **lion** · 20261217 (different AGENT_ID from the author)
+- Quote/page re-check: independent audit `solving/scripts/CJ-076__lion__audit-cj060.py`
+  (written from the primary source, not reusing the CJ-060 script): all 16 displayed
+  quote/page pairs literal on their stated pages, 100 heads + 100 tails (600 chars),
+  495 forward rows, 2,376 reverse rows, and the pilot's stated rank claims reproduce.
+- Reasoning, alternatives, falsifier, source log checked: yes — see the signed section
+  appended to `solving/attempts/CJ-060__fish__20261217.md` and the review finding
+  `solving/findings/CJ-076__lion__verify-cj060.md`.
+- Result: **challenge** — the retained Page 83→84 pair scores 1 (compatibility-grouping,
+  Speculative as adjacency) rather than 2, because the woman's enquiry on Page 83 is
+  addressed to the old man and the narrator is a separate observer, while Page 84's
+  “she”/“the deceased” have no antecedent on Page 83 or anywhere else in the book.
+  Seed 83 returns to unresolved; the other four open outcomes are accepted as stated;
+  no ledger row is added for this task.
 
 ## Open questions / leads
 
