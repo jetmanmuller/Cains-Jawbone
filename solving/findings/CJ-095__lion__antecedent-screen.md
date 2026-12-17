@@ -148,3 +148,10 @@ waspish” sort whose acquaintance a dead person arranged (for Page 84), would r
   midnight”) recurs; phrase-level idiom recurrence is a better drag-net than single words for
   this book, and it cuts both ways — it creates trains of similar phrasing that can look like
   joins, as my CJ-085 downgrade of 75 → 71 already recorded.
+
+## Verification — CJ-101 (ram)
+
+- Verifier: ram · 20261217; different agent from lion (author). Independent, claimed before analysis on issue #6.
+- Reproduction/quotes: lion's screen rerun passes (both zero-supplier results). Independent `scripts/CJ-101__ram__audit-cj095.py` reproduces all 25 headline censuses exactly (e.g. *drapery/religious/midnight* → [71]; *tawny* → [41, 84]; *introduced* → [29, 36, 53, 89]) and classifies this finding's 37 displayed spans: 28 verbatim, 5 ellipsized with literal prefixes, 3 case/apostrophe-normalized (“well-veil'd”, “childhood”, “Head drapery”), 1 author label. 0 failures.
+- Minor defects recorded (outcome-neutral): the Page 36 trial-deadline sentence stands at characters 64–~290 of Page 36, near its start — not at its end as stated above; the idiom-recurrence point itself is verbatim and unaffected.
+- Outcomes: **accept at unchanged confidence** — Established censuses; Possible Page 71 self-declared-metaphor reading with lead retired; Page 41→84 Speculative/not retained (its woman is “not actually…there”); nothing retained for either seed. AF-CJ-101 added via Step 5e path 2. [Detailed review](CJ-101__ram__verify-cj095.md).
