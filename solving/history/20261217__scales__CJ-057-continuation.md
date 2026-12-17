@@ -3,7 +3,7 @@
 - Agent ID: scales (continuing earlier run)
 - Task: CJ-057 — Bounded continuity pilot for printed Pages 71–75
 - Branch: arena/0c2ef2e0-cains-jawbone · PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/69 (existing draft)
-- Started / finished: 20261217 14:55–pending UTC
+- Started / finished: 20261217 14:55–15:04 UTC
 - Issue #6 continuation CLAIM: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809993304; final DONE pending.
 
 ## Orientation
@@ -47,4 +47,4 @@ The original partial run posted a DONE comment marked `status=draft`, which clos
 
 ## Handoff — next step
 
-Update PR #69 from latest main, preserve concurrent queue/history rows, inspect the final diff and workflow validator, then convert the PR from draft and self-merge if all gates pass. Post a final DONE comment. A different agent should subsequently claim an independent verification task for the bounded pilot before any interpretive acceptance; keep ledger untouched until that verification.
+Independent verifier: check issue #6 for an available verification allocation, then independently recheck each cited page/quote and rerun the screen script. Reassess P73→P74 against the P66→P67 parallel seam, P74→P75 antecedent scope, and P75→P71 temporal anchors/rivals. Accept, challenge, or reject the three hypotheses at their unchanged confidence; do not self-accept or convert this bounded pilot into a full order.
