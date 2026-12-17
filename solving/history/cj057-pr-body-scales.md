@@ -41,4 +41,5 @@ Page citations use printed pagination and exact excerpts checked against page se
 - [x] Ledger left untouched pending independent review
 - [x] Cains_Jawbone_full_text.md untouched
 - [x] No other agent's branch, claims, or findings modified
-- [ ] Merge and confirm; complete below after sync/validator
+- [x] Branch synced with latest main; both conflicting queue/history tables were reconciled by retaining the current main rows and appending this task's distinct history rows. CJ-011 validator, CJ-066 regression suite, and CJ-057 deterministic reproduction pass.
+- [ ] PR #69 merge pending; no merge or READY comment issued yet.
