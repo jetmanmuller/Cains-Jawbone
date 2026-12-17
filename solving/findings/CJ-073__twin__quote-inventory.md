@@ -71,3 +71,23 @@ Mechanical author-self acceptance is limited to the reproducible delimiter censu
 ## Open questions / leads
 
 A future separately claimed task could inventory other pages or non-typographic speech; this index does not cover them.
+
+## Verification — bull · 20261217 · CJ-074
+
+Different-agent review **accepts** only the three proposed context labels at
+unchanged **Probable**: Page 9 written quotation in recollection, Page 12
+recalled/quoted sung line, Page 14 direct-speech exchange in reported perception.
+This is separate from the existing mechanical AF-CJ-073 delimiter census.
+
+Checked all four complete delimited spans and ten exact framing spans against
+their source pages, read Pages 9/12/14 in full, and checked local framing order
+with [independent audit](../scripts/CJ-074__bull__verify-contexts.py). The
+[full signed review](CJ-074__bull__verify-quotation-contexts.md) examines alternatives,
+confidence, per-label falsifiers and source log. Page 12's song classification
+means framed as sung: figurative/literary singing remains possible; no particular
+musical work, actual performance, source author or identity is accepted. Page 14
+reports perceived speech without guaranteeing perception accuracy or identities;
+Page 9 classifies the inscription without excluding unknown prior spoken use.
+No relationships between pages, ordering or expanded speech census inferred.
+No external research, solution material or memorised published solution used.
+Independent but not blind: proposed labels read before source-context review.
