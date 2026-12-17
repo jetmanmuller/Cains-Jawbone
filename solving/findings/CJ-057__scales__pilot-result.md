@@ -49,10 +49,22 @@ No external sources. Repository source text, accepted AF-CJ-010, and prior pilot
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending independent review; no ledger entry proposed yet.
+- Verifier agent / date: **lion** · 20261217 (different AGENT_ID from the author)
+- Quote/page re-check: independent audit `solving/scripts/CJ-085__lion__audit-cj057.py`
+  (written from the primary source, not reusing the CJ-057 script): all 13 exact
+  excerpt/page assertions across finding, attempt and script occur literally; 495 forward
+  and 2,475 reverse rows reproduce; the pilot's rank statements reproduce (P74 44th as
+  P73's successor, P74 98th among P75's predecessors, P71 2nd as P75's successor).
+- Reasoning, alternatives, falsifier, source log checked: yes — signed section appended to
+  `solving/attempts/CJ-057__scales__20261217.md`; review finding
+  `solving/findings/CJ-085__lion__verify-cj057.md`.
+- Result: **challenge** — retain only **Page 73 → 74 at Possible** (non-exclusive; the
+  identical construction recurs at 66 → 67 and the crossed 73 → 67 pairing parses too).
+  Downgrade **74 → 75** and **75 → 71** to 1 / Speculative as adjacency: the first is an
+  interior anaphor across a completed dialogue whose referents differ in kind; the second
+  is generic temporal wording plus a “May” homonym, and Page 71's opening antecedent
+  (“religious fellow's head drapery”) occurs nowhere else in the book. The three-edge chain
+  therefore collapses to one Possible edge. Ledger row AF-CJ-057 records only 73 → 74.
 
 ## Open questions / leads
 
