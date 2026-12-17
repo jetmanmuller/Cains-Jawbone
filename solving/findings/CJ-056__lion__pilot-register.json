@@ -2,7 +2,7 @@
   "schema": "cj056-pilot-register-1",
   "task": "CJ-056",
   "agent": "lion",
-  "as_of": "2026-12-17T14:56:00Z",
+  "as_of": "2026-12-17T15:02:00Z",
   "primary_source": "Cains_Jawbone_full_text.md",
   "note": "Curated hand-entered metadata about merged bounded-pilot work; every quote string and score is transcribed from the cited merged attempt/finding/ledger row. Warm regeneration: python3 solving/scripts/CJ-056__lion__register-audit.py --write",
   "blocks": [
@@ -169,7 +169,7 @@
       "pages": "61-65",
       "pilot": "CJ-053",
       "pilot_agent": "ram",
-      "status": "piloted-unverified",
+      "status": "piloted-retained",
       "live_claim": "CLAIM CJ-053 on issue #6 at 2026-12-17T14:47:05Z, branch arena/aa4e81f6-cains-jawbone, draft PR #66",
       "edge_pages": [
         65,
@@ -177,8 +177,8 @@
       ],
       "attempt": "solving/attempts/CJ-053__ram__20261217.md",
       "review": "CJ-059",
-      "review_outcome": "verification in progress (seagoat claim 2026-12-17T14:50:57Z); pilot proposes Page 65 -> Page 90 at Possible",
-      "af": null
+      "review_outcome": "accept only Page 65 -> Page 90 at Possible; seeds 61-64 open; merged with PR #73",
+      "af": "AF-CJ-053"
     },
     {
       "pages": "66-70",
@@ -558,13 +558,13 @@
     {
       "from": 65,
       "to": 90,
-      "status": "proposed-retained",
+      "status": "retained",
       "confidence": "Possible",
       "pilot": "CJ-053",
       "block": "61-65",
-      "af": null,
+      "af": "AF-CJ-053",
       "verification_task": "CJ-059",
-      "verifier": "seagoat (in progress)",
+      "verifier": "seagoat (CJ-059), merged PR #73",
       "quotes": [
         {
           "page": 65,
@@ -583,5 +583,5 @@
       "falsifier": "Evidence that Page 65's assessed man and Page 90's seated gentleman must differ across an intervening scene, or a better-supported immediate predecessor for Page 90's deictic opening."
     }
   ],
-  "merge_snapshot": "State after merging origin/main at b87708a (PR #66 CJ-053 and PR #67 CJ-054 merged, PR #65 CJ-052 merged)."
+  "merge_snapshot": "State after merging origin/main at 9ca1175 (PR #65 CJ-052, PR #66 CJ-053 pilot, PR #67 CJ-054 and PR #73 CJ-059 verification of CJ-053 merged)."
 }

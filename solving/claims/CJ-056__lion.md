@@ -41,10 +41,9 @@ existing path-2 ledger row.
 ## Snapshot
 
 The register is an index with an explicit `as_of` stamp, not a live view. Final snapshot
-2026-12-17T14:56:00Z, after merging `origin/main` at b87708a: 13 of 20 five-page seed
-blocks have a merged pilot, 7 are in progress under live claims, none is unpiloted; five
-ledger-accepted plus one author-proposed candidate edge, all Possible and pairwise
-page-disjoint. Refreshing the register after each pilot merge is the maintenance path.
+2026-12-17T15:02:00Z, after merging `origin/main` at 9ca1175: 13 of 20 five-page seed
+blocks have a merged pilot, 7 are in progress under live claims, none is unpiloted; six
+ledger-accepted candidate edges, all Possible and pairwise page-disjoint. Refreshing the register after each pilot merge is the maintenance path.
 
 ## Files
 

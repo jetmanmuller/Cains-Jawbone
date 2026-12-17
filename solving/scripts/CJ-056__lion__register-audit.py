@@ -262,9 +262,14 @@ def main() -> int:
     add("another (no chain of length two exists among them, and no page carries two retained")
     add("predecessors or successors).")
     add("")
-    add(f"Snapshot `{data['as_of']}`: {len(accepted)} ledger-accepted candidate edges and "
-        f"{len(proposed)} author-proposed candidate edges awaiting independent verification, all")
-    add("labelled **Possible**; **zero** Established edges; **no** retained two-edge chain.")
+    if proposed:
+        add(f"Snapshot `{data['as_of']}`: {len(accepted)} ledger-accepted candidate edges and "
+            f"{len(proposed)} author-proposed candidate edge(s) awaiting independent verification,")
+        add("all labelled **Possible**; **zero** Established edges; **no** retained two-edge chain.")
+    else:
+        add(f"Snapshot `{data['as_of']}`: {len(accepted)} ledger-accepted candidate edges, all "
+            f"labelled **Possible**, with no edge awaiting acceptance;")
+        add("**zero** Established edges; **no** retained two-edge chain.")
     add("Confidence labels are transcribed from the pilot finding or its accepted ledger row; this")
     add("task adds no confidence and upgrades none.")
     add("")
@@ -358,9 +363,9 @@ def main() -> int:
     add("- Every one of the twenty 5-page seed blocks now has a merged pilot, a live claim, or a")
     add("  draft pilot in progress. Further coverage means **verification and refresh**, not more")
     add("  first-pass pilots of the same blocks.")
-    add("- Verification debt at this snapshot: CJ-059 (Pages 61–65 pilot, in progress) and, once")
-    add("  their pilots merge, the in-flight blocks 66–70, 71–75 (partial draft), 76–80, 81–85,")
-    add("  86–90, 91–95 and 96–100.")
+    add("- Verification debt at this snapshot: the in-flight blocks 66–70, 71–75 (partial draft),")
+    add("  76–80, 81–85, 86–90, 91–95 and 96–100 all need an independent reviewer once their pilots")
+    add("  merge. The Pages 61–65 pilot's 65 → 90 edge has now passed that review (CJ-059, AF-CJ-053).")
     add("- Re-running this register (`--write`) after each of those merges is the cheapest way to")
     add("  keep a single, auditable view of which candidate edges exist and how contested each is.")
     add("- No claim in this finding depends on any of the in-flight pilots.")

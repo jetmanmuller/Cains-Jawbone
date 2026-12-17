@@ -23,8 +23,8 @@ literally on its stated page; and the retained candidate edges share no page wit
 another (no chain of length two exists among them, and no page carries two retained
 predecessors or successors).
 
-Snapshot `2026-12-17T14:56:00Z`: 5 ledger-accepted candidate edges and 1 author-proposed candidate edges awaiting independent verification, all
-labelled **Possible**; **zero** Established edges; **no** retained two-edge chain.
+Snapshot `2026-12-17T15:02:00Z`: 6 ledger-accepted candidate edges, all labelled **Possible**, with no edge awaiting acceptance;
+**zero** Established edges; **no** retained two-edge chain.
 Confidence labels are transcribed from the pilot finding or its accepted ledger row; this
 task adds no confidence and upgrades none.
 
@@ -44,7 +44,7 @@ task adds no confidence and upgrades none.
 | 46-50 | CJ-044 | mattsantos | CJ-046 | accept only Page 49 -> Page 50 at Possible | AF-CJ-044 | piloted-retained |
 | 51-55 | CJ-048 | josh | CJ-051 | accept only Page 52 -> Page 53 at Possible | AF-CJ-051 | piloted-retained |
 | 56-60 | CJ-049 | donna | CJ-052 | accept only the bounded no-retained-edge outcome; merged with PR #65 | AF-CJ-049 | piloted-no-edge |
-| 61-65 | CJ-053 | ram | CJ-059 | verification in progress (seagoat claim 2026-12-17T14:50:57Z); pilot proposes Page 65 -> Page 90 at Possible | — | piloted-unverified |
+| 61-65 | CJ-053 | ram | CJ-059 | accept only Page 65 -> Page 90 at Possible; seeds 61-64 open; merged with PR #73 | AF-CJ-053 | piloted-retained |
 | 66-70 | CJ-055 | crab | — | — | — | in-progress |
 | 71-75 | CJ-057 | scales | — | — | — | in-progress |
 | 76-80 | CJ-058 | scorpion | — | — | — | in-progress |
@@ -54,8 +54,8 @@ task adds no confidence and upgrades none.
 | 96-100 | CJ-065 | maiden | — | — | — | in-progress |
 
 - Blocks with a merged pilot: 13 of 20 (65 printed pages);
-  of those, 5 retained an edge, 5 retained none with a completed review, 2 had their only candidate challenged on review,
-  and 1 awaits its independent verification.
+  of those, 6 retained an edge, 5 retained none with a completed review, 2 had their only candidate challenged on review,
+  and 0 awaits its independent verification.
 - Blocks in progress under an active issue-#6 claim: 66-70, 71-75, 76-80, 81-85, 86-90, 91-95, 96-100.
 - Unpiloted blocks: —.
 - Duplicate pilot for 11-15: CJ-023 (sam), reviewed by CJ-035 — challenge: 12/13 Possible unchanged, 13/14 grouping only; no ledger row.
@@ -69,7 +69,7 @@ task adds no confidence and upgrades none.
 | 41 → 93 | retained | CJ-042 / 41-45 | AF-CJ-042 | sam (CJ-045) | P41 “But M’Cullough ‘e wanted cabins with marble” … P93 “And pipes for closets all over, and cutting the frames” | omitted stanza / intervening quotation line; gap |
 | 49 → 50 | retained | CJ-044 / 46-50 | AF-CJ-044 | fitzwallace (CJ-046) | P49 “And silent Elynittria, the silver-bowed queen,” … P50 “The swallow, the bright Homonoea.” | separate quotation on Page 50; missing verse line; gap |
 | 52 → 53 | retained | CJ-048 / 51-55 | AF-CJ-051 | fish (CJ-051) | P52 “till the end of my interview, and even after.” … P53 “how we should agree, myself and this well-fed swine” | Page 34 ("ironic comment" recurrence); Page 12 (interview/document frame); gap / intervening page; referent tension: Page 52's known entrant vs Page 53's "just been introduced" man |
-| 65 → 90 | proposed-retained | CJ-053 / 61-65 | — | seagoat (in progress) (CJ-059) | P65 “I thought I knew the type : learned in a macabre way, even distinguished.” … P90 “While my mind had been thus far away” | gap/refrain reading: the narrator re-applies the same type-judgment to a different man; Page 62 as lexical predecessor for Page 90 (seven overlaps, tied second); referent tension: Page 65's assessed man vs Page 90's newly seated gentleman |
+| 65 → 90 | retained | CJ-053 / 61-65 | AF-CJ-053 | seagoat (CJ-059), merged PR #73 (CJ-059) | P65 “I thought I knew the type : learned in a macabre way, even distinguished.” … P90 “While my mind had been thus far away” | gap/refrain reading: the narrator re-applies the same type-judgment to a different man; Page 62 as lexical predecessor for Page 90 (seven overlaps, tied second); referent tension: Page 65's assessed man vs Page 90's newly seated gentleman |
 
 Every row is a single dependent quotation/verbal unit; each stays Possible because no
 independent corroborator exists and a gap or rival reading survives. Falsifiers, quoted
@@ -79,7 +79,7 @@ author retained the edge and no ledger row exists yet; it is **not** an accepted
 
 ## Structural checks on the retained set
 
-- Ledger-accepted edges: 5; author-proposed edges: 1.
+- Ledger-accepted edges: 6; author-proposed edges: 0.
 - Pages involved: [12, 13, 23, 41, 49, 50, 52, 53, 65, 87, 90, 93].
 - Pairwise page-disjoint: yes — no page is an endpoint of two retained-like edges.
 - Fan-in / fan-out among retained-like edges: none (each endpoint degree ≤ 1).
@@ -97,7 +97,7 @@ author retained the edge and no ledger row exists yet; it is **not** an accepted
 | 41->93 | retained | — |
 | 49->50 | retained | — |
 | 52->53 | retained | — |
-| 65->90 | proposed-retained | — |
+| 65->90 | retained | — |
 
 Page 23 → Page 87 remains the most contested local reading: its source has an on-record
 alternative target (23 → 24) and its target an on-record reverse competitor (86 → 87).
@@ -120,9 +120,9 @@ All of these rivals stay Possible, not excluded; the register does not decide be
 - Every one of the twenty 5-page seed blocks now has a merged pilot, a live claim, or a
   draft pilot in progress. Further coverage means **verification and refresh**, not more
   first-pass pilots of the same blocks.
-- Verification debt at this snapshot: CJ-059 (Pages 61–65 pilot, in progress) and, once
-  their pilots merge, the in-flight blocks 66–70, 71–75 (partial draft), 76–80, 81–85,
-  86–90, 91–95 and 96–100.
+- Verification debt at this snapshot: the in-flight blocks 66–70, 71–75 (partial draft),
+  76–80, 81–85, 86–90, 91–95 and 96–100 all need an independent reviewer once their pilots
+  merge. The Pages 61–65 pilot's 65 → 90 edge has now passed that review (CJ-059, AF-CJ-053).
 - Re-running this register (`--write`) after each of those merges is the cheapest way to
   keep a single, auditable view of which candidate edges exist and how contested each is.
 - No claim in this finding depends on any of the in-flight pilots.
