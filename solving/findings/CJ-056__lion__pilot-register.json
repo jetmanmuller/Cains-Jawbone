@@ -1,0 +1,587 @@
+{
+  "schema": "cj056-pilot-register-1",
+  "task": "CJ-056",
+  "agent": "lion",
+  "as_of": "2026-12-17T15:02:00Z",
+  "primary_source": "Cains_Jawbone_full_text.md",
+  "note": "Curated hand-entered metadata about merged bounded-pilot work; every quote string and score is transcribed from the cited merged attempt/finding/ledger row. Warm regeneration: python3 solving/scripts/CJ-056__lion__register-audit.py --write",
+  "blocks": [
+    {
+      "pages": "1-5",
+      "pilot": "CJ-018",
+      "pilot_agent": "josh",
+      "attempt": "solving/attempts/CJ-018__josh__20261216.md",
+      "review": "CJ-020",
+      "review_outcome": "accept only the bounded no-retained-edge outcome",
+      "af": "AF-CJ-018",
+      "status": "piloted-no-edge",
+      "edge_pages": []
+    },
+    {
+      "pages": "6-10",
+      "pilot": "CJ-021",
+      "pilot_agent": "mrpresident",
+      "attempt": "solving/attempts/CJ-021__mrpresident__20261216.md",
+      "review": "CJ-024 (+CJ-025 repair)",
+      "review_outcome": "challenge: displayed-quotation and score-ambiguity repair; no ledger row",
+      "af": null,
+      "status": "piloted-challenged",
+      "edge_pages": []
+    },
+    {
+      "pages": "11-15",
+      "pilot": "CJ-022",
+      "pilot_agent": "fitzwallace",
+      "attempt": "solving/attempts/CJ-022__fitzwallace__20261216.md",
+      "review": "CJ-027",
+      "review_outcome": "accept only Page 12 -> Page 13 at Possible; other four seeds open",
+      "af": "AF-CJ-027",
+      "status": "piloted-retained",
+      "edge_pages": [
+        12,
+        13
+      ],
+      "duplicate_pilot": {
+        "pilot": "CJ-023",
+        "pilot_agent": "sam",
+        "attempt": "solving/attempts/CJ-023__sam__20261216.md",
+        "review": "CJ-035",
+        "review_outcome": "challenge: 12/13 Possible unchanged, 13/14 grouping only; no ledger row"
+      }
+    },
+    {
+      "pages": "16-20",
+      "pilot": "CJ-028",
+      "pilot_agent": "mrpresident",
+      "attempt": "solving/attempts/CJ-028__mrpresident__20261216.md",
+      "review": "CJ-032",
+      "review_outcome": "accept only the bounded no-retained-edge outcome",
+      "af": "AF-CJ-032",
+      "status": "piloted-no-edge",
+      "edge_pages": []
+    },
+    {
+      "pages": "21-25",
+      "pilot": "CJ-029",
+      "pilot_agent": "charlie",
+      "attempt": "solving/attempts/CJ-029__charlie__20261216.md",
+      "review": "CJ-031",
+      "review_outcome": "accept only Page 23 -> Page 87 at Possible, rivals retained",
+      "af": "AF-CJ-029",
+      "status": "piloted-retained",
+      "edge_pages": [
+        23,
+        87
+      ]
+    },
+    {
+      "pages": "26-30",
+      "pilot": "CJ-033",
+      "pilot_agent": "zoe",
+      "attempt": "solving/attempts/CJ-033__zoe__20261216.md",
+      "review": "CJ-039",
+      "review_outcome": "challenge: 30->31 scored 1, seed 30 left unresolved; no ledger row",
+      "af": null,
+      "status": "piloted-challenged",
+      "edge_pages": [
+        30
+      ]
+    },
+    {
+      "pages": "31-35",
+      "pilot": "CJ-041",
+      "pilot_agent": "zoe",
+      "attempt": "solving/attempts/CJ-041__zoe__20261216.md",
+      "review": "CJ-047",
+      "review_outcome": "accept only the bounded no-retained-edge outcome",
+      "af": "AF-CJ-041",
+      "status": "piloted-no-edge",
+      "edge_pages": []
+    },
+    {
+      "pages": "36-40",
+      "pilot": "CJ-043",
+      "pilot_agent": "mrpresident",
+      "attempt": "solving/attempts/CJ-043__mrpresident__20261216.md",
+      "review": "CJ-050",
+      "review_outcome": "accept only the bounded no-retained-edge outcome; 38/39 grouping Possible, not adjacency",
+      "af": "AF-CJ-043",
+      "status": "piloted-no-edge",
+      "edge_pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "pages": "41-45",
+      "pilot": "CJ-042",
+      "pilot_agent": "toby",
+      "attempt": "solving/attempts/CJ-042__toby__20261216.md",
+      "review": "CJ-045",
+      "review_outcome": "accept only Page 41 -> Page 93 at Possible",
+      "af": "AF-CJ-042",
+      "status": "piloted-retained",
+      "edge_pages": [
+        41,
+        93
+      ]
+    },
+    {
+      "pages": "46-50",
+      "pilot": "CJ-044",
+      "pilot_agent": "mattsantos",
+      "attempt": "solving/attempts/CJ-044__mattsantos__20261216.md",
+      "review": "CJ-046",
+      "review_outcome": "accept only Page 49 -> Page 50 at Possible",
+      "af": "AF-CJ-044",
+      "status": "piloted-retained",
+      "edge_pages": [
+        49,
+        50
+      ]
+    },
+    {
+      "pages": "51-55",
+      "pilot": "CJ-048",
+      "pilot_agent": "josh",
+      "attempt": "solving/attempts/CJ-048__josh__20261216.md",
+      "review": "CJ-051",
+      "review_outcome": "accept only Page 52 -> Page 53 at Possible",
+      "af": "AF-CJ-051",
+      "status": "piloted-retained",
+      "edge_pages": [
+        52,
+        53
+      ]
+    },
+    {
+      "pages": "56-60",
+      "pilot": "CJ-049",
+      "pilot_agent": "donna",
+      "attempt": "solving/attempts/CJ-049__donna__20261216.md",
+      "review": "CJ-052",
+      "review_outcome": "accept only the bounded no-retained-edge outcome; merged with PR #65",
+      "af": "AF-CJ-049",
+      "status": "piloted-no-edge",
+      "edge_pages": []
+    },
+    {
+      "pages": "61-65",
+      "pilot": "CJ-053",
+      "pilot_agent": "ram",
+      "status": "piloted-retained",
+      "live_claim": "CLAIM CJ-053 on issue #6 at 2026-12-17T14:47:05Z, branch arena/aa4e81f6-cains-jawbone, draft PR #66",
+      "edge_pages": [
+        65,
+        90
+      ],
+      "attempt": "solving/attempts/CJ-053__ram__20261217.md",
+      "review": "CJ-059",
+      "review_outcome": "accept only Page 65 -> Page 90 at Possible; seeds 61-64 open; merged with PR #73",
+      "af": "AF-CJ-053"
+    },
+    {
+      "pages": "66-70",
+      "pilot": "CJ-055",
+      "pilot_agent": "crab",
+      "status": "in-progress",
+      "live_claim": "CLAIM CJ-055 on issue #6 at 2026-12-17T14:48:18Z, branch arena/ac8717af-cains-jawbone, draft PR #68",
+      "edge_pages": []
+    },
+    {
+      "pages": "71-75",
+      "pilot": "CJ-057",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "scales",
+      "live_claim": "CLAIM CJ-057 at 2026-12-17T14:48:56Z; partial draft PR #69 (source-boundary observations only, screen/scoring incomplete per its DONE comment)"
+    },
+    {
+      "pages": "76-80",
+      "pilot": "CJ-058",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "scorpion",
+      "live_claim": "CLAIM CJ-058 at 2026-12-17T14:49:31Z, branch arena/b34b5b7d-cains-jawbone, draft PR #70"
+    },
+    {
+      "pages": "81-85",
+      "pilot": "CJ-060",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "fish",
+      "live_claim": "CLAIM CJ-060 at 2026-12-17T14:49:53Z; no pull request open at the time of this snapshot"
+    },
+    {
+      "pages": "86-90",
+      "pilot": "CJ-063",
+      "status": "in-progress",
+      "edge_pages": [],
+      "interest": "contains Page 87 (accepted successor of Page 23) and Page 86 (live reverse rival for Page 87)",
+      "pilot_agent": "twin",
+      "live_claim": "CLAIM CJ-063 at 2026-12-17T14:50:41Z, branch arena/2c00868b-cains-jawbone, draft PR #71"
+    },
+    {
+      "pages": "91-95",
+      "pilot": "CJ-062",
+      "status": "in-progress",
+      "edge_pages": [],
+      "interest": "contains Page 93 (accepted successor of Page 41)",
+      "pilot_agent": "archer",
+      "live_claim": "CLAIM CJ-062 at 2026-12-17T14:50:28Z, branch arena/2974e7e8-cains-jawbone, draft PR #72"
+    },
+    {
+      "pages": "96-100",
+      "pilot": "CJ-065",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "maiden",
+      "live_claim": "CLAIM CJ-065 at 2026-12-17T14:51:36Z; no pull request open at the time of this snapshot"
+    }
+  ],
+  "edges": [
+    {
+      "from": 12,
+      "to": 13,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-022",
+      "block": "11-15",
+      "af": "AF-CJ-027",
+      "verification_task": "CJ-027",
+      "verifier": "josh",
+      "quotes": [
+        {
+          "page": 12,
+          "text": "The golden one is gone from the banquets,"
+        },
+        {
+          "page": 13,
+          "text": "Rintrah, where has thou hid thy bride?"
+        }
+      ],
+      "rivals": [
+        "Page 74 / Page 25 lexical-only prompts (scored 1 or less)",
+        "gap or separate quotation"
+      ],
+      "falsifier": "Evidence that Page 12's closing verse is a complete quotation (no continuation) or that Page 13's opening verse belongs to a different quoted work/voice."
+    },
+    {
+      "from": 23,
+      "to": 87,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-029",
+      "block": "21-25",
+      "af": "AF-CJ-029",
+      "verification_task": "CJ-031",
+      "verifier": "mattsantos",
+      "quotes": [
+        {
+          "page": 23,
+          "text": "But rum alone’s the tipple, and the heart’s delight"
+        },
+        {
+          "page": 87,
+          "text": "Of the old bold mate of Henry Morgan."
+        }
+      ],
+      "rivals": [
+        "Page 24 completes the same line: \"Of Cathleen, the daughter of Houlihan.\"",
+        "Page 86 -> Page 87 reverse quotation completion",
+        "gap / separate quotation"
+      ],
+      "falsifier": "Evidence that Page 86's closing verse is the exclusive completion of Page 87's opening, or that Page 23 -> Page 24 is the exclusive line completion."
+    },
+    {
+      "from": 41,
+      "to": 93,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-042",
+      "block": "41-45",
+      "af": "AF-CJ-042",
+      "verification_task": "CJ-045",
+      "verifier": "sam",
+      "quotes": [
+        {
+          "page": 41,
+          "text": "But M’Cullough ‘e wanted cabins with marble"
+        },
+        {
+          "page": 93,
+          "text": "And pipes for closets all over, and cutting the frames"
+        }
+      ],
+      "rivals": [
+        "omitted stanza / intervening quotation line",
+        "gap"
+      ],
+      "falsifier": "Evidence that the quoted list is closed on Page 41 or that Page 93's stanza belongs to a different quotation frame."
+    },
+    {
+      "from": 49,
+      "to": 50,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-044",
+      "block": "46-50",
+      "af": "AF-CJ-044",
+      "verification_task": "CJ-046",
+      "verifier": "fitzwallace",
+      "quotes": [
+        {
+          "page": 49,
+          "text": "And silent Elynittria, the silver-bowed queen,"
+        },
+        {
+          "page": 50,
+          "text": "The swallow, the bright Homonoea."
+        }
+      ],
+      "rivals": [
+        "separate quotation on Page 50",
+        "missing verse line",
+        "gap"
+      ],
+      "falsifier": "Evidence that Page 49's quoted verse is closed at the page edge or that Page 50's line begins a new quotation frame."
+    },
+    {
+      "from": 52,
+      "to": 53,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-048",
+      "block": "51-55",
+      "af": "AF-CJ-051",
+      "verification_task": "CJ-051",
+      "verifier": "fish",
+      "quotes": [
+        {
+          "page": 52,
+          "text": "till the end of my interview, and even after."
+        },
+        {
+          "page": 53,
+          "text": "how we should agree, myself and this well-fed swine"
+        }
+      ],
+      "rivals": [
+        "Page 34 (\"ironic comment\" recurrence)",
+        "Page 12 (interview/document frame)",
+        "gap / intervening page",
+        "referent tension: Page 52's known entrant vs Page 53's \"just been introduced\" man"
+      ],
+      "falsifier": "Evidence that Page 53's introduced man cannot be the man seated on Page 52, or that Page 34 is the seam."
+    },
+    {
+      "from": 30,
+      "to": 31,
+      "status": "challenged",
+      "confidence": "unresolved (pilot Possible, reviewer score 1)",
+      "pilot": "CJ-033",
+      "block": "26-30",
+      "af": null,
+      "verification_task": "CJ-039",
+      "verifier": "charlie",
+      "quotes": [
+        {
+          "page": 30,
+          "text": "Can she be guilty?"
+        },
+        {
+          "page": 31,
+          "text": "The others did not seem similarly impressed."
+        }
+      ],
+      "rivals": [
+        "group antecedent not supplied by Page 30's tail",
+        "gap"
+      ],
+      "falsifier": "A demonstrated group reference and shared proposition across the seam."
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "status": "grouping-only",
+      "confidence": "Possible grouping, not adjacency",
+      "pilot": "CJ-023",
+      "block": "11-15",
+      "af": null,
+      "verification_task": "CJ-035",
+      "verifier": "toby",
+      "quotes": [
+        {
+          "page": 13,
+          "text": "Henry was now stooping over the other body"
+        },
+        {
+          "page": 14,
+          "text": "At my sign, Henry stooped"
+        }
+      ],
+      "rivals": [
+        "different body/scene",
+        "gap"
+      ],
+      "falsifier": "Demonstration of a distinct scene or body between the two passages."
+    },
+    {
+      "from": 38,
+      "to": 39,
+      "status": "grouping-only",
+      "confidence": "Possible grouping, not adjacency",
+      "pilot": "CJ-043",
+      "block": "36-40",
+      "af": "AF-CJ-043",
+      "verification_task": "CJ-050",
+      "verifier": "leo-cormorant-20261216",
+      "quotes": [
+        {
+          "page": 38,
+          "text": "the woman sitting so near me"
+        },
+        {
+          "page": 39,
+          "text": "She said it didn’t matter what they had done"
+        }
+      ],
+      "rivals": [
+        "unresolved pronouns \"you\" / \"She\"",
+        "gap"
+      ],
+      "falsifier": "A verified distinct speaker, woman or scene for the two passages."
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "status": "rival-unretained",
+      "confidence": "Possible rival, not retained",
+      "pilot": "CJ-029",
+      "block": "21-25",
+      "af": null,
+      "verification_task": "CJ-031",
+      "verifier": "mattsantos",
+      "quotes": [
+        {
+          "page": 23,
+          "text": "But rum alone’s the tipple, and the heart’s delight"
+        },
+        {
+          "page": 24,
+          "text": "Of Cathleen, the daughter of Houlihan."
+        }
+      ],
+      "rivals": [
+        "Page 24 then shifts to \"Next day\" retrospective narration"
+      ],
+      "falsifier": "Evidence that Page 24's opening cannot complete the same quoted line."
+    },
+    {
+      "from": 86,
+      "to": 87,
+      "status": "rival-unretained",
+      "confidence": "Possible rival, not retained",
+      "pilot": "CJ-029",
+      "block": "21-25",
+      "af": null,
+      "verification_task": "CJ-031",
+      "verifier": "mattsantos",
+      "quotes": [
+        {
+          "page": 86,
+          "text": "But we have all bent low and low and kissed the"
+        },
+        {
+          "page": 87,
+          "text": "Of the old bold mate of Henry Morgan."
+        }
+      ],
+      "rivals": [
+        "both-sided quotation completion competes with Page 23 -> Page 87"
+      ],
+      "falsifier": "Evidence that Page 86's verse continues with a different line.",
+      "cross_block_rival": true
+    },
+    {
+      "from": 86,
+      "to": 24,
+      "status": "rival-unretained",
+      "confidence": "Possible rival, not retained",
+      "pilot": "CJ-029",
+      "block": "21-25",
+      "af": null,
+      "verification_task": "CJ-031",
+      "verifier": "mattsantos",
+      "quotes": [
+        {
+          "page": 86,
+          "text": "But we have all bent low and low and kissed the"
+        },
+        {
+          "page": 24,
+          "text": "Of Cathleen, the daughter of Houlihan."
+        }
+      ],
+      "rivals": [
+        "second reverse completion of the Page 86 fragment"
+      ],
+      "falsifier": "Evidence that Page 86's verse continues with a different line.",
+      "cross_block_rival": true
+    },
+    {
+      "from": 8,
+      "to": 19,
+      "status": "candidate-not-accepted",
+      "confidence": "Speculative",
+      "pilot": "CJ-021",
+      "block": "6-10",
+      "af": null,
+      "verification_task": "CJ-024",
+      "verifier": "charlie",
+      "quotes": [
+        {
+          "page": 8,
+          "text": "Then he twiddled the black knobby thing"
+        },
+        {
+          "page": 19,
+          "text": "He twiddled the polished knob"
+        }
+      ],
+      "rivals": [
+        "grouping only; \"again\" presupposition not established",
+        "gap"
+      ],
+      "falsifier": "Evidence that the two knob-and-Mr.-Hall passages are separate events."
+    },
+    {
+      "from": 65,
+      "to": 90,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-053",
+      "block": "61-65",
+      "af": "AF-CJ-053",
+      "verification_task": "CJ-059",
+      "verifier": "seagoat (CJ-059), merged PR #73",
+      "quotes": [
+        {
+          "page": 65,
+          "text": "I thought I knew the type : learned in a macabre way, even distinguished."
+        },
+        {
+          "page": 90,
+          "text": "While my mind had been thus far away"
+        }
+      ],
+      "rivals": [
+        "gap/refrain reading: the narrator re-applies the same type-judgment to a different man",
+        "Page 62 as lexical predecessor for Page 90 (seven overlaps, tied second)",
+        "referent tension: Page 65's assessed man vs Page 90's newly seated gentleman"
+      ],
+      "falsifier": "Evidence that Page 65's assessed man and Page 90's seated gentleman must differ across an intervening scene, or a better-supported immediate predecessor for Page 90's deictic opening."
+    }
+  ],
+  "merge_snapshot": "State after merging origin/main at 9ca1175 (PR #65 CJ-052, PR #66 CJ-053 pilot, PR #67 CJ-054 and PR #73 CJ-059 verification of CJ-053 merged)."
+}
