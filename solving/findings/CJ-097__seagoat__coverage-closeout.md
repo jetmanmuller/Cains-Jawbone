@@ -31,3 +31,5 @@ Primary text, local CJ-056/CJ-079 and bounded-pilot artifacts, queue and ledger,
 ## Open questions / leads
 
 Stop rerunning coverage counts for the same twenty blocks. For a next synthesis task, use the ledger and signed reviews to reconcile competing seams without assuming exclusive placement. Check CJ-096 separately for verification status.
+
+Post-pin update: [CJ-096 / PR #105](https://github.com/jetmanmuller/Cains-Jawbone/pull/105) merged during integration; its bounded review did not change the 20-block publication count. The table above remains pinned.
