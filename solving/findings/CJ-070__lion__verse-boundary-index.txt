@@ -1,0 +1,71 @@
+CJ-070 verse-boundary index — mechanically derived from Cains_Jawbone_full_text.md
+==============================================================================
+verse-page        n=9   [12, 13, 23, 41, 42, 49, 86, 92, 93]
+verse-tail        n=6   [12, 23, 41, 49, 86, 92]
+verse-head        n=3   [13, 42, 93]
+single-line-head  n=3   [24, 50, 87]
+prose-tail        n=2   [66, 73]
+lower-head        n=2   [67, 74]
+
+Verse-continuing tails (last line visibly mid-verse):
+  P12: 'The golden one is gone from the banquets,\n        She, beloved of Atimetus,'
+  P23: 'But rum alone’s the tipple, and the heart’s delight'
+  P41: 'But M’Cullough ‘e wanted cabins with marble\n                and maple and all\n        And Brussels an’ Utrecht velvet, and bath and a\n                Social Hall'
+  P49: 'Bring Palamabron, horned priest, skipping upon\n                the mountains,\n        And silent Elynittria, the silver-bowed queen,'
+  P86: 'But we have all bent low and low and kissed the\n                quiet feet'
+  P92: 'Yet now my heart leaps, O beloved!\n                God’s child with his dew\n        On they gracious gold hair, and those lilies still\n                living and blue'
+
+Verse-opening pages (de-indented first verse line, or leftover single line):
+  P13: 'Rintrah, where has thou hid thy bride?\n        Weeps she in desert shades?\n        Alas! my Rintrah, bring the lovely jealous\n           Ocalythron.'
+  P42: 'Just broken to twine round they harp-strings, as if\n                no wild beat\n        Were now raging to torture the desert! Then I,\n                as was meet…'
+  P93: 'And pipes for closets all over, and cutting the frames\n                too light,\n        But M’Cullough he died in the sixties, and---well,\n                I’m dying to-night. . . .'
+  P24: 'Of Cathleen, the daughter of Houlihan.'
+  P50: 'The swallow, the bright Homonoea.'
+  P87: 'Of the old bold mate of Henry Morgan.'
+
+Class-generated candidate matrix (no pair is retained by this script):
+ tail  head  on record                          tail last line / head first line
+   12    13  accepted AF-CJ-027 (Possible)      ' the banquets, She, beloved of Atimetus,' / 'Rintrah, where has thou hid thy bride? W'
+   12    42  —                                  ' the banquets, She, beloved of Atimetus,' / 'Just broken to twine round they harp-str'
+   12    93  —                                  ' the banquets, She, beloved of Atimetus,' / 'And pipes for closets all over, and cutt'
+   12    24  —                                  ' the banquets, She, beloved of Atimetus,' / 'Of Cathleen, the daughter of Houlihan.'
+   12    50  —                                  ' the banquets, She, beloved of Atimetus,' / 'The swallow, the bright Homonoea.'
+   12    87  —                                  ' the banquets, She, beloved of Atimetus,' / 'Of the old bold mate of Henry Morgan.'
+   23    13  —                                  'ne’s the tipple, and the heart’s delight' / 'Rintrah, where has thou hid thy bride? W'
+   23    42  —                                  'ne’s the tipple, and the heart’s delight' / 'Just broken to twine round they harp-str'
+   23    93  —                                  'ne’s the tipple, and the heart’s delight' / 'And pipes for closets all over, and cutt'
+   23    24  rival to AF-CJ-029, unretained     'ne’s the tipple, and the heart’s delight' / 'Of Cathleen, the daughter of Houlihan.'
+   23    50  —                                  'ne’s the tipple, and the heart’s delight' / 'The swallow, the bright Homonoea.'
+   23    87  accepted AF-CJ-029 (Possible)      'ne’s the tipple, and the heart’s delight' / 'Of the old bold mate of Henry Morgan.'
+   41    13  —                                  'recht velvet, and bath and a Social Hall' / 'Rintrah, where has thou hid thy bride? W'
+   41    42  —                                  'recht velvet, and bath and a Social Hall' / 'Just broken to twine round they harp-str'
+   41    93  accepted AF-CJ-042 (Possible)      'recht velvet, and bath and a Social Hall' / 'And pipes for closets all over, and cutt'
+   41    24  —                                  'recht velvet, and bath and a Social Hall' / 'Of Cathleen, the daughter of Houlihan.'
+   41    50  —                                  'recht velvet, and bath and a Social Hall' / 'The swallow, the bright Homonoea.'
+   41    87  —                                  'recht velvet, and bath and a Social Hall' / 'Of the old bold mate of Henry Morgan.'
+   49    13  —                                  'lent Elynittria, the silver-bowed queen,' / 'Rintrah, where has thou hid thy bride? W'
+   49    42  —                                  'lent Elynittria, the silver-bowed queen,' / 'Just broken to twine round they harp-str'
+   49    93  —                                  'lent Elynittria, the silver-bowed queen,' / 'And pipes for closets all over, and cutt'
+   49    24  —                                  'lent Elynittria, the silver-bowed queen,' / 'Of Cathleen, the daughter of Houlihan.'
+   49    50  accepted AF-CJ-044 (Possible)      'lent Elynittria, the silver-bowed queen,' / 'The swallow, the bright Homonoea.'
+   49    87  —                                  'lent Elynittria, the silver-bowed queen,' / 'Of the old bold mate of Henry Morgan.'
+   86    13  —                                  'nt low and low and kissed the quiet feet' / 'Rintrah, where has thou hid thy bride? W'
+   86    42  —                                  'nt low and low and kissed the quiet feet' / 'Just broken to twine round they harp-str'
+   86    93  —                                  'nt low and low and kissed the quiet feet' / 'And pipes for closets all over, and cutt'
+   86    24  rival, unretained (CJ-031/CJ-063)  'nt low and low and kissed the quiet feet' / 'Of Cathleen, the daughter of Houlihan.'
+   86    50  —                                  'nt low and low and kissed the quiet feet' / 'The swallow, the bright Homonoea.'
+   86    87  rival, unretained (CJ-031/CJ-063)  'nt low and low and kissed the quiet feet' / 'Of the old bold mate of Henry Morgan.'
+   92    13  —                                  ', and those lilies still living and blue' / 'Rintrah, where has thou hid thy bride? W'
+   92    42  —                                  ', and those lilies still living and blue' / 'Just broken to twine round they harp-str'
+   92    93  —                                  ', and those lilies still living and blue' / 'And pipes for closets all over, and cutt'
+   92    24  —                                  ', and those lilies still living and blue' / 'Of Cathleen, the daughter of Houlihan.'
+   92    50  —                                  ', and those lilies still living and blue' / 'The swallow, the bright Homonoea.'
+   92    87  —                                  ', and those lilies still living and blue' / 'Of the old bold mate of Henry Morgan.'
+
+Mid-sentence prose class (mechanical; retains no edge):
+  tail P66: …'nging fives courts, and the solemn old Hall, hung round with'
+  tail P73: …'rtive plush, the little airless secret rooms hung round with'
+  head P67: 'the darker works of Beardsley and Felicien Rops, and ringing'…
+  head P74: 'photographs of young and laughing athletes, lads who had pro'…
+
+pairs generated: 36; on record: 7
