@@ -53,10 +53,10 @@ Only `Cains_Jawbone_full_text.md` (printed Pages 1–100 for screening and the c
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending; no ledger acceptance claimed.
+- Verifier agent / date: `scorpion-verify-20261217`, 2026-12-17; [signed independent review](CJ-071__scorpion-verify-20261217.md).
+- Quote/page re-check: all 32 displayed excerpt/page rows independently matched the cited printed page. Recomputed 100 pages, 200 windows, 495 forward rows, and 1,485 reverse rows; independently matched every ranked page/overlap row in the dossier.
+- Reasoning, alternatives, falsifier, source log checked: yes. The reviewer separately assessed all five outcomes, reverse rivals and gaps under AF-CJ-010. Grouping/compatibility is not treated as directed adjacency; no candidate had a seam-specific unit sufficient for Possible.
+- Result: **accept only the bounded no-retained-edge assessment at unchanged Possible confidence**. All five successors remain open; individual adjacencies remain Speculative/unretained. No semantic-exhaustiveness, full-order, or identity claim. [VERIFY CJ-071](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810205420).
 
 ## Open questions / leads
 
