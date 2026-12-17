@@ -30,3 +30,7 @@ Primary text `Cains_Jawbone_full_text.md`; CJ-053 pilot; CJ-095/CJ-101, CJ-098/C
 ## Open questions / leads
 
 Page 61's predecessor remains open. Falsifiers for this screen: a missed LEXICOGRAPHER/NAMESAKE/“Colney Hatch” hit outside the listed pages, or a candidate tail shown to end with the Great Lexicographer identified and action directed into Page 61's opening at ≥2 AF-CJ-010 units. A different-agent verification of this screen is required before any ledger row (Step 5e path 2).
+
+## Verification — seagoat, 20261217
+
+[Independent CJ-112 review](CJ-112__seagoat__verify-cj110.md) and [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7822595089): accept unchanged Possible, bounded non-retention only. Censuses, candidate pool and displayed evidence reproduced. Page 64 supplies an epithet echo, not a demonstrated namesake relationship or local seam. Page 61 remains open.
