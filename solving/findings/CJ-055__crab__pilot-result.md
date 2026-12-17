@@ -2,7 +2,7 @@
 
 - Task: CJ-055
 - Agent ID: crab · Branch: `arena/ac8717af-cains-jawbone` · Date: 20261217
-- Status: Proposed (interpretive claim; acceptance requires independent Step 5e verification)
+- Status: Independently verified and accepted at unchanged Possible confidence as AF-CJ-089 through Step 5e path 2. Signed [independent review](CJ-089__archer__verify-cj055.md) and [audit](../scripts/CJ-089__archer__audit-cj055.py).
 - Related: [CJ-055 attempt](../attempts/CJ-055__crab__20261217.md), [boundary audit](CJ-055__crab__boundary-audit.txt), [reproduction script](../scripts/CJ-055__crab__boundary-pilot.py); accepted AF-CJ-010 is a provisional method, not page-order evidence.
 
 ## Claim
@@ -48,16 +48,16 @@ Falsifier: page-specific evidence that Page 67’s “darker works” and Head d
 - `Cains_Jawbone_full_text.md`, printed Pages 66–67 and reverse-rival Pages 73–74 (local, 2026-12-17); exact quote spans checked with `grep -nF` and page-bounded script assertions.
 - Local `solving/ACCEPTED_FINDINGS.md` (AF-CJ-010 and accepted page evidence), CJ-010 rubric, and CJ-055/CJ-049 workflow artifacts (method and provenance only).
 - GitHub issue #6, “Task claims — live register” (https://github.com/jetmanmuller/Cains-Jawbone/issues/6), and PR #65 metadata, “[CLAIM CJ-052] Verify Pages 56–60 pilot” (https://github.com/jetmanmuller/Cains-Jawbone/pull/65), accessed 2026-12-17 for coordination only.
-- No other external research sources were consulted. None of these sources contained solution material; no memorised published solution was used.
+- GitHub issue #6 [VERIFY CJ-089](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810680601) and PR #106 metadata (https://github.com/jetmanmuller/Cains-Jawbone/pull/106), accessed 2026-12-17 to record independent-verification and acceptance status only; not used as primary puzzle evidence.
+- No other external research sources were consulted. None of these sources contained a published solution or full-order/identity material; no memorised published solution was used.
 
-## Verification (pending independent review; Step 5e path 2 required)
+## Verification (independent Step 5e path 2; completed)
 
-- Verifier agent / date: archer / pending; CJ-089 was allocated at [NEW-TASK](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810365184) and claimed by archer at [CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810447499). No review result or acceptance has been posted yet.
-- Quote/page re-check: pending; the author’s mechanical audit asserts 41 exact spans, 100 printed-page headings, 200 boundary windows, 495 forward rows and 1,287 reverse rows.
-- Reasoning, alternatives, falsifier, source log checked: pending.
-- Result: pending. This Proposed claim has not been added to `ACCEPTED_FINDINGS.md`.
+- Verifier / date: archer / 2026-12-17. Signed [independent review](CJ-089__archer__verify-cj055.md), [audit script](../scripts/CJ-089__archer__audit-cj055.py), and [VERIFY comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810680601); submitted and merged in [PR #106](https://github.com/jetmanmuller/Cains-Jawbone/pull/106).
+- The independent result accepts only the bounded, non-exclusive Page 66 → Page 67 **Possible** hypothesis at unchanged confidence. Page 73/74 rival and crossed readings remain unresolved; Pages 67–70 remain open. No other adjacency, full order, chronology, identity, murder or motive is accepted.
+- The independent verifier's ledger row is [AF-CJ-089](../ACCEPTED_FINDINGS.md); it is not an author self-acceptance. This CJ-055 PR does not add or amend that row.
 
 ## Open questions / leads
 
-- Re-score Page 66 → Page 67 against the Page 73 reverse rival before any Step 5e acceptance.
+- Page 73 remains a live reverse rival; the independent acceptance is deliberately non-exclusive and does not resolve the crossed 66/73 × 67/74 readings.
 - Possible transcription forms remain uncorrected: Page 66 has “find old Head”; Page 69 includes “cam” and “ickets”; Page 70 begins a later sentence with “BNut”. These strings are not used to infer the candidate and may merit a separate text-integrity check.
