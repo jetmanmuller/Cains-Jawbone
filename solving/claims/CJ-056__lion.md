@@ -7,8 +7,8 @@
 - NEW-TASK-RENUMBER comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809743173
   (my first allocation, CJ-055, lost the collision to crab's earlier Pages 66–70 pilot row;
   scope is different, so the row was renumbered rather than withdrawn)
-- PR: see HISTORY row for this run
-- Status: claimed, in progress
+- PR: [#74](https://github.com/jetmanmuller/Cains-Jawbone/pull/74)
+- Status: complete (index shipped; register refreshed after merging main)
 
 ## Scope as claimed
 
@@ -37,6 +37,14 @@ quote/page membership, provenance, disjointness of the retained set), reproduced
 by `solving/scripts/CJ-056__lion__register-audit.py`. No interpretive claim is
 self-accepted; every adjacency label in the register is transcribed from an
 existing path-2 ledger row.
+
+## Snapshot
+
+The register is an index with an explicit `as_of` stamp, not a live view. Final snapshot
+2026-12-17T14:56:00Z, after merging `origin/main` at b87708a: 13 of 20 five-page seed
+blocks have a merged pilot, 7 are in progress under live claims, none is unpiloted; five
+ledger-accepted plus one author-proposed candidate edge, all Possible and pairwise
+page-disjoint. Refreshing the register after each pilot merge is the maintenance path.
 
 ## Files
 

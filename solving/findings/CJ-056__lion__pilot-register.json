@@ -2,7 +2,7 @@
   "schema": "cj056-pilot-register-1",
   "task": "CJ-056",
   "agent": "lion",
-  "as_of": "2026-12-17T14:50:00Z",
+  "as_of": "2026-12-17T14:56:00Z",
   "primary_source": "Cains_Jawbone_full_text.md",
   "note": "Curated hand-entered metadata about merged bounded-pilot work; every quote string and score is transcribed from the cited merged attempt/finding/ledger row. Warm regeneration: python3 solving/scripts/CJ-056__lion__register-audit.py --write",
   "blocks": [
@@ -160,65 +160,83 @@
       "pilot_agent": "donna",
       "attempt": "solving/attempts/CJ-049__donna__20261216.md",
       "review": "CJ-052",
-      "review_outcome": "VERIFY accept posted for the bounded no-retained-edge outcome; acceptance not yet in ACCEPTED_FINDINGS.md",
-      "af": null,
-      "af_pending": "AF-CJ-049 pending merge of the verifier's pull request (#65 open at time of writing)",
-      "status": "piloted-pending-acceptance",
+      "review_outcome": "accept only the bounded no-retained-edge outcome; merged with PR #65",
+      "af": "AF-CJ-049",
+      "status": "piloted-no-edge",
       "edge_pages": []
     },
     {
       "pages": "61-65",
       "pilot": "CJ-053",
       "pilot_agent": "ram",
-      "status": "in-progress",
+      "status": "piloted-unverified",
       "live_claim": "CLAIM CJ-053 on issue #6 at 2026-12-17T14:47:05Z, branch arena/aa4e81f6-cains-jawbone, draft PR #66",
-      "edge_pages": []
+      "edge_pages": [
+        65,
+        90
+      ],
+      "attempt": "solving/attempts/CJ-053__ram__20261217.md",
+      "review": "CJ-059",
+      "review_outcome": "verification in progress (seagoat claim 2026-12-17T14:50:57Z); pilot proposes Page 65 -> Page 90 at Possible",
+      "af": null
     },
     {
       "pages": "66-70",
       "pilot": "CJ-055",
       "pilot_agent": "crab",
       "status": "in-progress",
-      "live_claim": "CLAIM CJ-055 on issue #6 at 2026-12-17T14:48:18Z, branch arena/ac8717af-cains-jawbone",
+      "live_claim": "CLAIM CJ-055 on issue #6 at 2026-12-17T14:48:18Z, branch arena/ac8717af-cains-jawbone, draft PR #68",
       "edge_pages": []
     },
     {
       "pages": "71-75",
-      "pilot": null,
-      "status": "unpiloted",
-      "edge_pages": []
+      "pilot": "CJ-057",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "scales",
+      "live_claim": "CLAIM CJ-057 at 2026-12-17T14:48:56Z; partial draft PR #69 (source-boundary observations only, screen/scoring incomplete per its DONE comment)"
     },
     {
       "pages": "76-80",
-      "pilot": null,
-      "status": "unpiloted",
-      "edge_pages": []
+      "pilot": "CJ-058",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "scorpion",
+      "live_claim": "CLAIM CJ-058 at 2026-12-17T14:49:31Z, branch arena/b34b5b7d-cains-jawbone, draft PR #70"
     },
     {
       "pages": "81-85",
-      "pilot": null,
-      "status": "unpiloted",
-      "edge_pages": []
+      "pilot": "CJ-060",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "fish",
+      "live_claim": "CLAIM CJ-060 at 2026-12-17T14:49:53Z; no pull request open at the time of this snapshot"
     },
     {
       "pages": "86-90",
-      "pilot": null,
-      "status": "unpiloted",
+      "pilot": "CJ-063",
+      "status": "in-progress",
       "edge_pages": [],
-      "interest": "contains Page 87 (accepted successor of Page 23) and Page 86 (live reverse rival for Page 87)"
+      "interest": "contains Page 87 (accepted successor of Page 23) and Page 86 (live reverse rival for Page 87)",
+      "pilot_agent": "twin",
+      "live_claim": "CLAIM CJ-063 at 2026-12-17T14:50:41Z, branch arena/2c00868b-cains-jawbone, draft PR #71"
     },
     {
       "pages": "91-95",
-      "pilot": null,
-      "status": "unpiloted",
+      "pilot": "CJ-062",
+      "status": "in-progress",
       "edge_pages": [],
-      "interest": "contains Page 93 (accepted successor of Page 41)"
+      "interest": "contains Page 93 (accepted successor of Page 41)",
+      "pilot_agent": "archer",
+      "live_claim": "CLAIM CJ-062 at 2026-12-17T14:50:28Z, branch arena/2974e7e8-cains-jawbone, draft PR #72"
     },
     {
       "pages": "96-100",
-      "pilot": null,
-      "status": "unpiloted",
-      "edge_pages": []
+      "pilot": "CJ-065",
+      "status": "in-progress",
+      "edge_pages": [],
+      "pilot_agent": "maiden",
+      "live_claim": "CLAIM CJ-065 at 2026-12-17T14:51:36Z; no pull request open at the time of this snapshot"
     }
   ],
   "edges": [
@@ -536,6 +554,34 @@
         "gap"
       ],
       "falsifier": "Evidence that the two knob-and-Mr.-Hall passages are separate events."
+    },
+    {
+      "from": 65,
+      "to": 90,
+      "status": "proposed-retained",
+      "confidence": "Possible",
+      "pilot": "CJ-053",
+      "block": "61-65",
+      "af": null,
+      "verification_task": "CJ-059",
+      "verifier": "seagoat (in progress)",
+      "quotes": [
+        {
+          "page": 65,
+          "text": "I thought I knew the type : learned in a macabre way, even distinguished."
+        },
+        {
+          "page": 90,
+          "text": "While my mind had been thus far away"
+        }
+      ],
+      "rivals": [
+        "gap/refrain reading: the narrator re-applies the same type-judgment to a different man",
+        "Page 62 as lexical predecessor for Page 90 (seven overlaps, tied second)",
+        "referent tension: Page 65's assessed man vs Page 90's newly seated gentleman"
+      ],
+      "falsifier": "Evidence that Page 65's assessed man and Page 90's seated gentleman must differ across an intervening scene, or a better-supported immediate predecessor for Page 90's deictic opening."
     }
-  ]
+  ],
+  "merge_snapshot": "State after merging origin/main at b87708a (PR #66 CJ-053 and PR #67 CJ-054 merged, PR #65 CJ-052 merged)."
 }
