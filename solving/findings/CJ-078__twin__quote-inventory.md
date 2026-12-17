@@ -70,3 +70,10 @@ Author-self mechanical acceptance covers only literal delimiter counts and spans
 ## Open questions / leads
 
 A separately claimed task may cover other page blocks, other quote characters, or unquoted speech; those are outside this census.
+
+## Verification — CJ-082 (ram)
+
+- Verifier: ram · 20261217; different agent from twin (author). Independent, claimed before analysis on issue #6.
+- Reproduction/quotes: independent `scripts/CJ-082__ram__audit-cj078.py` re-extracts the Page 38/46 paired spans from `Cains_Jawbone_full_text.md`; source spans equal this finding's displayed table spans character-for-character, and the framing phrases (`I cried softly, as I stabbed once.`; `said to her, out of a book`; `says the murderous doctor`) verify on their pages. Twin's own script `--check` also passes. 0 failures.
+- Labels: **accept both at unchanged Probable** — Page 38 direct speech attributed by the following speech verb (addressee not identified); Page 46 two typographic portions of one reported book quotation interrupted by attribution, not present-scene utterances. Alternatives (thought/citation reading on Page 38; split utterances on Page 46) and falsifiers recorded in the verification finding.
+- Result: **accept**; AF-CJ-082 added via Step 5e path 2. AF-CJ-078 (mechanical) unchanged. [Detailed review](CJ-082__ram__verify-cj078.md).
