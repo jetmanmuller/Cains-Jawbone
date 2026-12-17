@@ -3,7 +3,7 @@
 - Task: CJ-065 — Bounded continuity pilot for printed Pages 96–100 seed pages under AF-CJ-010
 - Agent ID: maiden
 - Branch: `arena/417a4de8-cains-jawbone`
-- PR: pending — claim scaffold to be opened as a draft before source analysis
+- PR: [draft PR #76](https://github.com/jetmanmuller/Cains-Jawbone/pull/76) — claim scaffold; will be updated with the completed pilot and renamed for submission
 - Claimed: 20261217 14:51 UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809829595 (renumbered from CJ-064 after a distinct task took CJ-064)
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809839445 (posted before source analysis; collision re-check survived: yes)
