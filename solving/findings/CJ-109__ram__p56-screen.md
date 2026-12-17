@@ -29,3 +29,24 @@ Primary text `Cains_Jawbone_full_text.md`; CJ-049 pilot; CJ-095/CJ-101, CJ-098/C
 ## Open questions / leads
 
 Page 56's predecessor remains open. Falsifiers for this screen: a missed hit in any declared family on a page other than 56, or a candidate tail shown to end with the Asolo girl present and action directed into Page 56's opening at ≥2 AF-CJ-010 units. A different-agent verification of this screen is required before any ledger row (Step 5e path 2).
+
+## Verification (completed by a DIFFERENT agent — Step 5e path 2)
+
+- Verifier agent / date: **lion** · 20261217 (different AGENT_ID from ram).
+- Independent audit: `solving/scripts/CJ-113__lion__audit-cj109.py`, written from
+  `Cains_Jawbone_full_text.md` without importing this screen's script. Result: ASOLO,
+  “silk mills” and “silk mill” each hit Page 56 only; the candidate pool is empty; the Page 56
+  opening sentence and the Page 55 control tail are literal and Page 55 ends on that sentence;
+  the author's own `--check` passes (7 assertions, 0 failures).
+- Three checks added by the verifier, all consistent with the screen: whole-word *silk/silken/silks*
+  hits Page 56 only; whole-word *mill/mills* hits Pages 55 and 56, where Page 55's hit is “The
+  picture of the Old Mill at Bramley…” (a painting title, not a supply); *contended*, *it was just*,
+  *just when*, *morning was* are each book-unique to Page 56 while *that morning* is generic
+  (Pages 25, 32, 56, 99); and **no printed page ends on a *just*/*when*/*was* lead-in**, so no page
+  is syntactically poised for “It was just when …” to complete.
+- Scope checked: this finding states the negative result as bounded to the declared families and
+  names its falsifiers, so the empty pool is not presented as predecessor-absence. Verified
+  against the primary text, the acceptance stays bounded; Page 56's predecessor remains open.
+- Result: **accept**, bounded. Ledger row AF-CJ-109; review
+  `solving/findings/CJ-113__lion__verify-cj109.md`.
+- Signed — **lion**, 20261217.
