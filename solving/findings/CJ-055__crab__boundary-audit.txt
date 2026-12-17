@@ -1,0 +1,2042 @@
+# CJ-055 bounded boundary audit
+Source: Cains_Jawbone_full_text.md; printed pages=100; window=220 UTF-8 characters after strip
+Retrieval tokens: unique lowercase ASCII words of at least four letters; ties by page number.
+This lexical screen is not a semantic-completeness claim or an adjacency score.
+Seed pages: 66,67,68,69,70; reverse-target pages: 1,9,27,37,63,67,68,69,70,74,81,97,100
+
+## Exact quote/page assertions
+PASS Page 1: "I sit down alone at the appointed table and take up my pen"
+PASS Page 1: "to give all whom it may concern an exact account of what may happen."
+PASS Page 9: "The sound of the bell, as of a boding gnat"
+PASS Page 9: "The bell again, and then a far sensation of feet."
+PASS Page 27: "I had seen, day after day, every sunlit or night obscured detail of the funny old house I had visited so many years ago."
+PASS Page 27: "Through it, handsome, cadaverous and so quiet, had walked Death himself"
+PASS Page 37: "Death’s clumsy fingered, that was the really frightful thing"
+PASS Page 37: "I had seen them, beneath a debonair smile"
+PASS Page 63: "I cannot help, even with this supreme distraction"
+PASS Page 63: "My dear guest accepts a Rainbow."
+PASS Page 66: "the solemn old Hall, hung round with"
+PASS Page 66: "old Head, as we called him"
+PASS Page 66: "the find old Head"
+PASS Page 67: "the darker works of Beardsley and Felicien Rops"
+PASS Page 67: "the gloat curses of the Head, as we called him"
+PASS Page 67: "In the end I carried on as usual."
+PASS Page 68: "Out cascaded the darling young."
+PASS Page 68: "an untidy fellow, a myopic-looking creature, who clumsily stepped on my foot and touched a chord of memory at the same time."
+PASS Page 68: "who clumsily stepped on my foot"
+PASS Page 68: "It distracted."
+PASS Page 68: "like a mosquito about the ears, making Kreisler on his little fiddle"
+PASS Page 74: "But again I was distracted."
+PASS Page 69: "I came out of my waking dream with temples moist and tongue most damnably dry."
+PASS Page 69: "I cam to myself"
+PASS Page 69: "whole ickets also"
+PASS Page 69: "I had seen every minute of it."
+PASS Page 69: "I had seen a poor old man done slowly to death before my eyes."
+PASS Page 70: "It flashed through my mind"
+PASS Page 70: "The girl would find it in the morning, franked, and all ready to go upon its way."
+PASS Page 70: "I had told all I knew, and felt very tired."
+PASS Page 70: "Or would he simply try to do me in?"
+PASS Page 70: "BNut after all I was not going."
+PASS Page 73: "the little airless secret rooms hung round with"
+PASS Page 81: "The victim, for that I must now reluctantly call him"
+PASS Page 81: "blocked all the sweet air from the window"
+PASS Page 81: "He put out his hand and asked if death were so unlike sleep caught this way."
+PASS Page 81: "but from water---feel."
+PASS Page 97: "To have slept and to wake right up surrounded by an atmosphere"
+PASS Page 100: "I dimly guess why the old dead so wanted this."
+PASS Page 74: "photographs of young and laughing athletes"
+PASS Page 74: "and ringing with those words of the Head, as we called him"
+
+## All 100 boundary windows (first/last 220 characters)
+Page 01 START "I sit down alone at the appointed table and take up my pen to give all whom it may concern an exact account of what may happen. Call me nervous, call me fey, if you will ; at least this little pen, this mottled black and"
+Page 01 END   "e martyrs the whaups are crying, my heart remembers how. Strange that he comes into my head so much to-day. I hope it’s over some flotsam fish that the birds are making whaupee. But all the nice gulls love a sailor. Ugh."
+Page 02 START "I plunged for the last time. The few remaining figures and letters swam as they came up to me. Then I took them in. There were no more. I glanced about me. I felt I was getting my money’s worth. London is like that ; it "
+Page 02 END   "he great pit before it was quite filled up. Where was Henry? Ah, he was standing by her, close enough to touch the small buoyant face that topped her pillared neck most like a bell-flower on its bed. Would he appreciate?"
+Page 03 START "At my meeting with Clement yesterday, he had been quite specific : less than twenty thousand yards as average---seventeen thousand six hundred to be exact---full ration of the assassin’s wonderful substance, a little act"
+Page 03 END   "me nor was heard of there again. I thought it a pity that Hodder was not there : what a sweet name for a village! My signs are a rain-proof coat, good shoes. No friend of mine takes his ease in my chair. I have no chair."
+Page 04 START "And I really think I would have preferred the Maestro Jimson’s title, now that this piled abomination is actually before me. But the queen can do no wrong. The rain that came heavily is drying off lightly. There, jauntil"
+Page 04 END   "the sea. Perhaps he has already tumbled in. In the snowy cumulus above the orange there seems to be now a hole. She tells me to mash all with a spoon. If she had said a mashie. But she is so beautiful. Can I suspect her?"
+Page 05 START "I hated my eye for being caught by what didn’t concern me : the powerful grip of the new young man. But it was parading a couple of letters for all to see. Thomas Hardy had been, and my doctor uncle in the war had been j"
+Page 05 END   " did one know the family? It was really the way he took it for granted that I would rather hear him talking about Cerebos and Cerebos and Cerebos or something than attend to poor Henry that irritated me beyond endurance."
+Page 06 START "I considered that venerable whose winter Achilles thought to take from the lips of Cressida. Why not? I set fire to one end of him, gloatingly, and my nerves benefited. Electric Febrifuge may be ; but bad for life’s fitf"
+Page 06 END   "upon her visits. When I was ill, I was put there, with the only dangling bell-wire in all the place, descending behind my head. I used of course to have nightmares of the Speckled Band, and awfully scream down the house."
+Page 07 START "I had gone to sleep the night before after rereading Typhoon. It had always struck me as a remarkable work. Now was the hour when Charles Victor Hugo Renard-Beinsky had risen untimely for the sake of the investigating ju"
+Page 07 END   "meone had advised me, a few days before, to read Conrad in search of his Youth, or in Search of a Father, was it? But I had always found Conrad unreadable, as far from English as the Poles, and did not mean to try again."
+Page 08 START "Could I be developing a green-eyed streak? I investigated the body before me with the aid of a powerful glass. At least I always thought of it as powerful, because I never could quite understand how it worked. I knew I o"
+Page 08 END   "em and trimmed the left end. Then he turned what he was holding a bit ; so that it pushed its way right through. Then he twiddled the black knobby thing, and Mr. Hall burst in upon us. The knobby thing was black and red."
+Page 09 START "The sound of the bell, as of a boding gnat, just came to me. The finger causing it was, I knew, the index of a most skilful hand, one I had commanded, one that would pluck me from embarrassment, and yet one I vaguely dis"
+Page 09 END   " assistant Charles Day had deputised for me in my lectures on mineralogy at Peebles University, a tactless hand had left on the blackboard : “Let us work while it is yet Day ; for the Knight cometh when no man can work.”"
+Page 10 START "Then came Hyacinth’s day. He laughed when he remembered that, as we were walking round the garden, and said it was too late for Jasmine’s day at any rate. I liked to hear him laugh, and thought it was absurd for him to b"
+Page 10 END   " over the soup. Ear-drops, as my mother had called them, I never could abide ; probably because I belonged to the other side of the family. My mistress wore them ; was it for that that I had begun to tire of her already?"
+Page 11 START "If Henry had been there he could have told me what to do. His great voice, tuned and broken at the capstan bar, would have breezily put me right. Tears came to my eyes. I was, I supposed, an emotional old fool. So I came"
+Page 11 END   "ng off in Ireland. I did not quite agree with de Quincey that murders in Ireland did not count. But perhaps it was an optimistic memory which told me that such things used not to happen when the queer old Dean was alive."
+Page 12 START "I rubbed my eyes and massaged my temples with pronated finger-tips. Then I fumbled two aspirin tablets into my mouth : Noel Coward’s King Charles’s Head. I had a very bad head. My vis-à-vis hadn’t a bad head, now I came "
+Page 12 END   "earchlights over the writing. I would get, I felt, what I wanted from this man. But then I suddenly remembered the words of the poet :\n\n\n        The golden one is gone from the banquets,\n        She, beloved of Atimetus,"
+Page 13 START "Rintrah, where has thou hid thy bride?\n        Weeps she in desert shades?\n        Alas! my Rintrah, bring the lovely jealous\n           Ocalythron.\n\n\nThen against a possible invasion of my privacy, I touched my white ch"
+Page 13 END   "emembered, of course, that there was a conduit dating from 1597 standing here in the market place. But that was of little use to me. On the whole, I thought I would have as much nerve as my dear hero. But one never knew."
+Page 14 START "My ears were becoming attuned, and for the first time I heard clearly what the woman was saying : “Are you going to leave everything to me?” she asked, and I could have sworn her companion started. Then seeing, or thinki"
+Page 14 END   ". How we had laughed that day in the hay field when John sat on the buttered rolls, and we devised games out of straws, and we thought the cricket a war-horse, barded and chaufroned too, real fairy, with wings all right."
+Page 15 START "Now, I considered, in my dear Lyons it would be coming of age hours, and I wondered if they would ever do that over here. I fancied what self-consciousness and preciosity there would be, for instance, if the B.B.C. ever "
+Page 15 END   "ected. And my namesake wrote a letter, in which he said that Sarah’s left eye was injured, and there appeared a black spot on her breast. Her lover was all over black ; but not the least sign of life was found in either."
+Page 16 START "One’s eyebrows were one’s own, I always thought. Though I did remember a case---Aunt Mary’s, to be precise---when it was not so. She had met him after the explosion, of course ; and when it became a question of dinner an"
+Page 16 END   " quasi-transparencies of colour, and goggled at me while I put black to mine. Bill always called them two dark flapper moons. Should I make an effort and go back to Henry? He was ready to love. That at least was obvious."
+Page 17 START "I am conveniently situated, with the Moon on the one hand and the Dawn on the other. Conveniently situated for some things, that is. Here’s young Sawnie, for instance, parking his Fordor with a perfectly grey face. I’m s"
+Page 17 END   "like a blonde lily into the chair opposite. My heart turns over a little in my breast and then re-settles. She is very beautiful. Why should I think her beauty somewhat sinister? Because, perhaps, marriage is in the air?"
+Page 18 START "I discussed certain passages with the man, and he was too guardedly ignorant in his contributions to our discussion. The chapter on the fall of the rupee you may omit. It is somewhat too sensational. Even these metallic "
+Page 18 END   "r a course of soup, and then another of dishes, as my namesake said, and another of birds. I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else."
+Page 19 START "Yesterday he got in another of his own kind, who agreed she’d done it all herself. He twiddled the polished knob and Mr. Hall came into the room again. I heard him muttering that it was appropriate the Human Comedy could"
+Page 19 END   "k it was, and that she had only just come to Falkland. I made a low noise and at once knew I had done the wrong thing. Usually he just said William Sydney Porter, which I offended ; but then he said something much worse."
+Page 20 START "The best I had done seemed to me blank and suspicious, my great thoughts as I supposed them, were they not in reality meagre? Next day I would have to pay for all I had had of solace, and for all I would have later. It w"
+Page 20 END   "nd there was the oldest brass in England, saying : SIRE : IOHAN : DAUBERNOUN : CHIVALER : GIST : ICY : DEV : DE : SA : ALME : EYT : MERCY. Good enough. We have circled and circled till we have arrived home again, we two."
+Page 21 START "To reckon with Henry! That was never easy. Just beyond the laurels, I turned sharply and there he was, bending over the body of his latest victim. There was blood all about. I called to him sharply and he seemed dazed. A"
+Page 21 END   "e. He pottered about with me and succeeded at last in making friends with Henry. Already he felt that I was leading him to the fountain Ponce de Leon sought, where he who drinks is deathless. And he was not so far wrong."
+Page 22 START "He always talked to me about murder, when we were alone together. And that day he told me it was the birthday of a good one in prison. John and Cornelius, the Dort people ; I can’t say I understood very much. But I liked"
+Page 22 END   "ad always told me that I was absurdly sensitive. It might be so. Explain it how you will, when I first set eyes on her I felt no vibration, no hint at all, of my latter end. I was banished and slept miserably with Flora."
+Page 23 START "I hate seeing things like this in the paper. Bill to Solve the Traffic Problem. Bill to improve the Secondary Schools. I am never asked. I am not qualified. It is all so sudden. I find it hard to reconcile my guest with "
+Page 23 END   "hes me, makes my heart beat differently. I must say I envy Alexander having his first, and perhaps his second, in there. I think wistfully of the poet’s lines:\n\n        But rum alone’s the tipple, and the heart’s delight"
+Page 24 START "Of Cathleen, the daughter of Houlihan.\n\n\nNext day I saw that my suspicions of Caroline had been well-founded. This was an infernal nuisance ; a Chinese confrère of mine might even have called it a hellebore. It was annoy"
+Page 24 END   "es automatically reminded me of my aunt Cynthia who had, before there was any constraint between them, asked the poor old Ahkoond of Swat to share a dream next with her heart among these decorative but vestigial flowers."
+Page 25 START "After I might just as easily have been a literary bloke, like Jeremy Taylor or Eugene Sue. I told myself that all art was one. There might be superficial differences in their work, but they had, in the words of the old s"
+Page 25 END   "uessing. I woke to the consciousness that I had done very little in my life. Not Dolittle but Didlittle. What was a did little? Didling, perhaps, or didlet. It was at the former that I woke to consciousness that morning."
+Page 26 START "The girl had left Henry by this time, thank God. She was an obvious whey-face. She didn’t seem capable for a moment of understanding those first two killings of his. He was being a dear. He had sent the rector’s aunt awa"
+Page 26 END   "atched his left whisker. I supposed it would be different to suddenly develop a wen for someone. Different and messier. He asked me about Ben Wade, hitherto merely mutely unemployed, and of course I said the right thing."
+Page 27 START "I had seen, day after day, every sunlit or night obscured detail of the funny old house I had visited so many years ago. Through it, handsome, cadaverous and so quiet, had walked Death himself, tapping unnoticed at the v"
+Page 27 END   " To think of the tiny Clem mixed up, nay, a prime mover, in such affairs. Useful, courteous little chip of a bat. He had hushed my brat for me when he was only six, one morning on which I had wanted to go out for a walk."
+Page 28 START "I found myself by that one of the windows which overlooked the stone broach spire---a rarity in Kent---of Pluckley church, and the light would strike my book from over my right shoulder. I drew a volume from my pocket ; "
+Page 28 END   " never think of it myself. Not a woman had entered as yet. I was in for a ticklish business, and I knew it. Forging ahead, I supposed they would call it, since the woman was not yet dead. You might not hear of her again."
+Page 29 START "It had always been my habit to rise with the lark, if there was one going up at about nine. A confirmed botulist, I first arranged with Flora that there should be seven of the long stout shapes rosily bursting from the e"
+Page 29 END   " may be permitted the expression, and introduced him to my lobelia and to my pretty lords and ladies. I wanted to see how the combination would suit him. I felt I ought to be drawing towards a close ; but one never knew."
+Page 30 START "I see that old dandy has purchased Cape Jasmine. Your gardenia is difficult at a distance to determine. It may be florida flore-pleno, double white. Why should I care? I am a very sick fellow. Gardenias! And there are al"
+Page 30 END   "g of Quebec. Then I try her out, saying, with an airy lift of the spoon, this savours not of death, this hath a relish of eternity. Excellent, my dear Watson. But the leopard’s eyes do not bat a blink. Can she be guilty?"
+Page 31 START "The others did not seem similarly impressed. Phrases of this and that came to half my ear, duet by rill and corncrake. Rill vaunted the pleasure of speeding, and corncrake gave warnings like an over-driven oak about to f"
+Page 31 END   "n with Henry. Yet could I? This nomenclature business had often bothered me. Sometimes I felt sudden enough, as if my head would burst  sometimes but triturative. Was I a bomb, or only slow and godly and exceeding small?"
+Page 32 START "I was a little consoled for the weeping weather by the fact that Gainsborough had gone out to-day. And, now I came to think of it, Henry had also gone to-day ; poor Henry, who had stayed uncomfortably after his meeting w"
+Page 32 END   "ping like a wet sock, as was his habit when he had nothing to prop his spine against. All I wanted beside, I had thought. Hadn’t Chesterton said something about it’s being hemp at both ends? My job might prove him right."
+Page 33 START "He was picking round among all she had left behind and found a box with his name on it. Also it said, for he read it, I always pay my debts. Unwrapped, it seemed to be a hundred box of Gourdoulis. I had never seen him so"
+Page 33 END   " box. I had never seen him so moved. There were little bits of stuff like black pineapple on the carpet. I knew he could never be his old collected self again, and that my gray hairs would go down in sorrow to the grave."
+Page 34 START "It was a petty employ for one of my reputation ; you would not hear, I felt, much more of it. I hope you have not been leading a double life, pretending to be wicked and being really good all the time. That would be hypo"
+Page 34 END   "ag which shaped themselves into hints at some perpetual reward for valuable services rendered. But even then I had not made up my mind. It was, I said to myself, a bad workman who could not play one tool against another."
+Page 35 START "For this time being, Henry was drawing towards a close. I was not sorry. The police were after him in no uncertain manner, and it seemed impossible for him to ultimately escape them. While the flying squad had surrounded"
+Page 35 END   "hed here at all, which is historically more than doubtful (alas, poor Richard! Alas, poor Thomas!) it was certainly not in such ease or such good time as I. I collected myself and mine, and went out to sniff the new air."
+Page 36 START "Strange that old Calabar, as I called him, should fail me ; yet on the morning after I had introduced him to the person most concerned, I felt certain that I could not rely on him. I would give him another day, and then."
+Page 36 END   " I remembered, as I wandered among the abortive Bengal attempts of the rhododendrons, that she whose bidding I then did would always make up. Henry was always made up too. He had buried the corpse ; only the eyes showed."
+Page 37 START "Death’s clumsy fingered, that was the really frightful thing : I had seen them, beneath a debonair smile, fumbling so long about their business. I realised that I would have to do something. This time, of course, the mal"
+Page 37 END   "ere with only the table in front of me, and to know that murder had been committed. He would---I had sensed that---be intrinsicated and concealed, chamber within chamber ; if I durst open the bores, who would believe me?"
+Page 38 START "I was feeling better already, and was glad that a memory, true though dim, had led me to the place. Video meliora proboque ; but I could not, for all my covert glances, see the modelling of the fossettes of the elbows of"
+Page 38 END   "ht of skinny old Marat in his slipper bath, the nightcap about his forehead, the dim light of the candle, the shadow at the door, the stealthy tread of Charlotte Brontë with the undulled blade. There was something wrong."
+Page 39 START "She said it didn’t matter what they had done, because she was still an M.D., and she’d got another one. That was he. She showed us some delicate undercoats, all raw liver colour, very lovely, and proved it. But she had, "
+Page 39 END   "h away. He said this was his last day. I didn’t care. But I heard them say they were two all for that year ; she said one of his was vicarious and I could not understand what the vicar had to do with it. They made a bet."
+Page 40 START "What chemistry! That the winds are really not infectious. Now that I was approaching journey’s end, I began to ask myself disconcerting questions. It would be terrible if she turned out to be Flecker’s one. And some to F"
+Page 40 END   "he potato’s dark green leaves. Thames Ditton’s sister, as Eric Parker calls her---and one remembered the Irishman’s malapropism in the same tale---had soon passed. Long she was ; but I did not linger to pay court to her."
+Page 41 START "And then with horrid clearness I had seen a woman---not actually, if I could trust myself, there ; but aiming, directing, inspiring : slim, tawny, petulant, self-willed : wanton, but too calculated to be more than mistre"
+Page 41 END   " Then I remembered Henry’s favourite quotation :\n\n\n        But M’Cullough ‘e wanted cabins with marble\n                and maple and all\n        And Brussels an’ Utrecht velvet, and bath and a\n                Social Hall"
+Page 42 START "Just broken to twine round they harp-strings, as if\n                no wild beat\n        Were now raging to torture the desert! Then I,\n                as was meet…\n\n\nI assure you I had not seen her enter  but suddenly I"
+Page 42 END   "igures within ; stars, and a little heart, mirabile dictu, were moving inside. She lit a cigarette and poured down cocktail after cocktail ; sometimes she made little dabbings with a butterfly of white lace to her mouth."
+Page 43 START "This is good. She accepts Lover’s Delight from me. She has spoken very little ; but she urges me to make trial of a Banana Split. Is there some esoteric meaning behind the titles? Now Ecky passes over to the Dawn. Alexan"
+Page 43 END   " a plane, when she talks of him---an honest station between King’s Cross and Edinburgh for---what is it?---being’s drone pipe, whose nostril turns to blight the strivelled stars and thicks the lusty breathing of the sun."
+Page 44 START "I sometimes wish, and I wished then, that I had the gift of telling, or at least of following, a story vividly. Hodge, in the luxury of his first St. Bruno, kept on exacerbating the corner of my eye by fingering his seba"
+Page 44 END   "’s brother had begun to suspect. He had found a half-burned marriage certificate in the incinerator ; that was charred lines on Henry. What would he do? We couldn’t stop at this point, surely, I thought. But I was wrong."
+Page 45 START "It was when that half Pole, half Frenchman, and usually up the first half, that self-styled drunken mongrel and lazy waster, got normally out of bed. I remembered that when Hélène told him of her attachment he gave up br"
+Page 45 END   "x Achard, levered into me with Peter Barleys and washed down and out, foul thought, with Villacabras. But one was so helpless alone in a great building of many flats : I was glad I had not given up stealing at the doors."
+Page 46 START "In one way, of course, I was glad they were married. I had always been rather a stickler for purity in family life. That scandalous rumour of a Maltese landing on our island and seducing an ancestress of mine---or was it"
+Page 46 END   " was dear to me.” Some Tom, not the one I killed in the matter of Jasmine, had done that, I gathered. He was enthusiastic and provided a chop for me, and said it was good he had visited England to-day for the first time."
+Page 47 START "Babs now moves across the vision, crowned with two straight downfalls, as it were, of copper upon her head. The uncurling flow is to right and left, as if a river, reflecting a thunder sunset, had split in terror into tw"
+Page 47 END   "e, that is a terrible conjunction of two little words ; Henry does not like it at all. But as a proof that what I say is true, she is strong enough to wean me from my thoughts of Orange Pekoe to a Special Orange Supreme."
+Page 48 START "I had always thought that Tate essentially meant sugar. This I liked almost next to anything, though mostly not at once, but under the gas fire and pulled out when there was nobody else. But he said to her, as in the gam"
+Page 48 END   " joke. I knew it by the way he laughed, and I too rolled about. But I liked the real way to call her best. I met Ecky that evening, he was very happy ; but just about all in. When I greeted him he nearly fell on my nose."
+Page 49 START "I always feel a bit dazed on these occasions, and was so then. But it was pleasant to collect oneself, and count one’s burdens---above and beneath, and to one’s hand as it were. I did so. Yet I felt dazed. As I have said"
+Page 49 END   "ardly expect otherwise in the circumstances. I echoed the words of the poet :\n\n\n        Bring Palamabron, horned priest, skipping upon\n                the mountains,\n        And silent Elynittria, the silver-bowed queen,"
+Page 50 START "The swallow, the bright Homonoea.\n\n\nI wondered if I should succeed in hurting the girl. But think of her no more. The will was there all right. And the wonderful hands at the opposite side of the table were at work with "
+Page 50 END   "h Revolution. The man had certainly got into his stride at last. The fellow seemed absorbed. It is a marvellous gift, I always think. He could undoubtedly have written, if he’d had a mind, like a Chesterton or a Camoens."
+Page 51 START "As I was not staying, but only passing through, I raised my hat to the eleven that played All England for a thousand guineas, and beat them twenty-nine times in ten years. I paid respect also to a couple of exceptionally"
+Page 51 END   "ach beat, I saw, puffed out of my breast like purple smoke from an exhaust. I dance with the dancers and drink with the drinkers. The echoes ring with our indecent calls, I pick out some low person for my dearest friend."
+Page 52 START "The cardinal was acquitted to-day of all complicity in the affair of the Queen’s diamond necklace. How quickly the quicksands of crime got hold of the mind’s feet. At that moment it seemed incredible that I had ever been"
+Page 52 END   "ckless extravagance in one so young? Yes, I felt, at my first sight of him, that the words before my eyes would form some sort of commentary, ironic perhaps, page after page, till the end of my interview, and even after."
+Page 53 START "So far the mind had been ambling, if I may dare the expression ; moving forward ungainly, as if by one hemisphere at a time. But now I keenly wondered how we should agree, myself and this well-fed swine that had just bee"
+Page 53 END   "mistook not, some sort of chartered lecturer at obscure seats, one might almost call them stools, of learning. Such a man, it might be argued, was no one’s enemy but his own ; but, oh, what a bitter enmity that could be."
+Page 54 START "I was feeling about as good as man could feel that day. Everything horticultural, in the awful and literal sense of the word, was lovely. Green blood, as I considered before breakfast, I delighted to conserve. I received"
+Page 54 END   "nice thing to ask of a comparative stranger. It would have to be scanned. Poor old man ; but everyone must bump up against his Waterloo, and to-day was the day of the meeting at La Belle Alliance. It was not appropriate."
+Page 55 START "The picture of the Old Mill at Bramley, with its medlar tree overhanging the water, its octagonal brick dovecot, and its sweet water grape vine, had not detained me the day before. I had groped for my first cigarette of "
+Page 55 END   "dot, that bit one ear gently and the other hard---or did I mean loud and tenuous?---a monotone save for this variation : once it had been hard, gentle, hard, hard, gentle, gentle, gentle hard. It had been a pretty smell."
+Page 56 START "It was just when the girl from the Asolo silk mills contended that morning was. There was something, I reflected, about the fashion, beastly, in the awful and literal sense of the word, as of equals, in which youth treat"
+Page 56 END   "ould revisualise more connectedly on an assuaged stomach. I hoped for breakfast soon, nor was I to be disappointed. There was that silly girl of mine bursting into pang in the sausage, just like Pippa, as she always did."
+Page 57 START "It seemed from what I heard that Felton’s meat had been delivered at Brookesley for the first time that day. I wondered if it was good and plentiful. Not that I really liked to think about meat, though we were alone agai"
+Page 57 END   "day. It seemed a pity to me ; so unnecessary, just then. I knew nothing at all about boats. Some of my people had known the old Armadale Castle well enough, doubtless ; but that wasn’t the boat that went to South Africa."
+Page 58 START "Considering it was my name month, I wasn’t having too much luck. Henry, though a bit on the spectacular side---to fly the viscera of his third, of the old family lawyer, at his small flagstaff, a little argued the exhibi"
+Page 58 END   "sh intruding charlady---when there came a horribly official knock at the little blue door. (Was it Inspector Barraclough, or only some stolid-witted local?) But little the latter cared. He went on talking about Browning."
+Page 59 START "What was it I held in my fingers? Looked at in one way it could just be a kea. I would give the bird a phoenix chance. I lit a match, and the consequences soothed me. Who was afraid of the big bad wolf? No one, it seemed"
+Page 59 END   ", acute. Still it was awkward with Trinder about. It pleasured me, however, I must confess, to think that I was in a position, though the opportunity was unlikely, to entertain divine Xenocrate with an account of it all."
+Page 60 START "I had sufficient knowledge to realise that I had succeeded. I ordered Charles to spare no expense in confecting that Sundae known as Lover’s Delight for my companion. I believed in letting a man have a bit in. A couple o"
+Page 60 END   "tigator, to pursue the matter further. I climbed down from the short flight of folding steps upon which I had secured my inevitable heliographic record of success. No more by thee my steps shall be for ever and for ever."
+Page 61 START "I had always been proud of my namesake, the Great Lexicographer, as we, not unnaturally, called him in the family. But I wondered if part of my life would not rather horribly reverse his. After all he had been born at Co"
+Page 61 END   "s, dear old Bill, he was no mean psychologist ; he had a razor. There I saw a hen and two sheep. It was a pity about Dickens’ insane jealousy of chickens, and one could really almost weep at his morbid mistrust of sheep."
+Page 62 START "What should such a man need with such a companion, I asked myself. And then I thought of Jim’s uncle, Darius Brockley, and of the flimsy excuse the Vicar’s niece had given when she returned. Yes, I began to understand. A"
+Page 62 END   " Fawkes night, and how the dead man had told it me, just an hour before...they came to take him away? And then how about myself? Admittedly I was a warrior, but even I, surely, could be a warrior without being a bounder."
+Page 63 START "I cannot help, even with this supreme distraction, thinking of my Babbie’s---dare I say my Babbie’s---hair as I last saw it, tiger-coloured, and all like the little springs of a fairy’s sofa. O toison, moutonnant jusque "
+Page 63 END   "bow. I clamour for it, and it comes. She explains, and her throat dimples, that she will take it because Lent is over. She never, she adds, will have a second Sundae in Lent. I must be besotted, for I think this amusing."
+Page 64 START "Needless to say I didn’t know that that was the last day. Afterwards I found it terrible to look back, and realise that I hadn’t made the most of it, or rather of all the little things that went to compose it, and the th"
+Page 64 END   " told me about it to-day, I never knew that the Great Lexicographer had tasted Lotus with him. There was that in me which needed the exercise of fealty. To give all---as I had given all to him---was very bone of my bone."
+Page 65 START "I started to read Hardy’s exquisite production, and every muscle of my brain was enthralled until I came to the end. Just such another must have been the Monk Arnulphus when he uncorked his ink. His palette gleamed with "
+Page 65 END   "ow, I wondered, did I strike him? I knew I should like to. His was obviously a slow methodical brain, used to pigeon-holing by type. In that case, I thought I knew the type : learned in a macabre way, even distinguished."
+Page 66 START "It was neither the sheerest hell nor uttermost heaven thus to affront the dead ; it was rather, surely, joy’s crown of sorrow, or sorrow’s crown of joy. Could it be thought morbid of me, I wondered, to sentimentalise a l"
+Page 66 END   "ce in front of me, and fed my brain on cleaner things. I remembered the place of my initiation into so much that was glowing and splendid ; I remembered the clanging fives courts, and the solemn old Hall, hung round with"
+Page 67 START "the darker works of Beardsley and Felicien Rops, and ringing with the gloat curses of the Head, as we called him, lubriciously gasping in the grip of ether. I took the first blink of the light at the place of the Whymper"
+Page 67 END   " herb of grace, and sheerly rejoice, or should I merely weep? Helen and crooning? Poe and Prohibition? Canvas-backed clams and the prejudicial Menkin? The balance was too hard to strike. In the end I carried on as usual."
+Page 68 START "Out cascaded the darling young. It was no tragedy ; that was, no tragedy comparable with the fire here in the Latham Chapel in 1906. Yet, I supposed, to wantonly look back like that buttered no parsnips. Just like revert"
+Page 68 END   "ely this has eavesdropped at my last crucial meeting with the old man. It mattered little enough, of course. But that sort of thing was like a mosquito about the ears, making Kreisler on his little fiddle. It distracted."
+Page 69 START "I came out of my waking dream with temples moist and tongue most damnably dry. I had to believe myself, for I had never previously deceived myself. Yes, I cam to myself, if you must know, when yon same star, that’s westw"
+Page 69 END   "whole ickets also. The answer was plain enough. I must---oh, final and most difficult hobby!---collect myself. It was ghastly. I had seen every minute of it. I had seen a poor old man done slowly to death before my eyes."
+Page 70 START "It flashed through my mind that the place between Eros and the Queen’s Hall had horribly changed since Orpen painted it in 1912, also that even if I took the warnings of the Ming and got there instantaneously, my modest "
+Page 70 END   "old association, when he had babbled at me knee, the arthritic one, that surely the cabbage butterflies were fragments of a poem God had written and, as being too good for us, torn up? Or would he simply try to do me in?"
+Page 71 START "But next day that religious fellow’s head drapery, if I might thus unscientifically express myself, showed signs, it seemed to me, after that initial success, of failing. I would give it till midnight. Do not misundersta"
+Page 71 END   " eye, and I remembered, I could not help remembering, Elsie’s difficulty when the young coastguard had tried to prove to her his direct descent from Herebald the Drake. “I will,” she quoted, “express my duty in his eye.”"
+Page 72 START "Of course I was sorry to say good-bye to old Medehamstede ; but it was pleasant to sit down and to really find myself alone at last. Those emotional times were trying to us all. I felt that my lips were paler than I like"
+Page 72 END   "hort stories---and my life was all short stories, I had come to think---occurred in the first few words. And afterwards the plot. The complete novel length looked better. It was called Savage Conqueror, and I liked that."
+Page 73 START "All the artist in me flared up. After all, my given name was world-famous as the inherited one of a bold, subtle and delightful painter. I was, perhaps, unreasonably proud of that ; took a sort of proprietary interest in"
+Page 73 END   "e. I rather relished my sandwich. But food and drink were so bad for the stuff. I remembered the place of my initiation behind the old Port at Marseille, the furtive plush, the little airless secret rooms hung round with"
+Page 74 START "photographs of young and laughing athletes, lads who had profited and gone on, and ringing with those words of the Head, as we called him, that one by one the touch of life has turned to truth. But again I was distracted"
+Page 74 END   "enough to reconcile with his Manchester speech on sane mediocrity. “From the secret police?” The words rang like tense half-crowns dropped upon marble. “Goodness gracious!” “But it so seldom is,” came the wise old reply."
+Page 75 START "I saw to it that I should be for a moment alone among the marigolds. Thinking kindly of those two other flowers, which I felt almost certain now would win me the girl I felt I could love, I exulted. Dear old Gerard, he s"
+Page 75 END   "my Indian tobacco, after a scant four-and-twenty hours, was doing excellent work. It seemed almost certain that the blight would be destroyed : the blight on the May, or on the delight that is as wide-eyed as a marigold."
+Page 76 START "Looking over at the sly sideways smile which seemed to fill all the foreground opposite me, I could not help recalling old Lord Pentarry and his minion. “Tools must be tooled in the de Quincey sense,” he had said, as he "
+Page 76 END   "my grove, as Henry said. And then arrived the blinding realisation that if I did not do the thing myself---and I am not that type---I would be merely robbing a whirlwind to reap a scorpion. I would have to think it over."
+Page 77 START "Compact, they call it ; but when I used it, I was feeling anything but so. Don’t think me squeamish ; it was my first. The last little contact with the bony ankles, so warm and so soon, if Nature’s great force were to do"
+Page 77 END   "ngs. That day’s killing of Perceval, and in so public a place, seemed to me unwarrantable. But I had never been strong on politics. For the other, my own, though it was understandable, there was perhaps no utter warrant."
+Page 78 START "Then there disappeared the last rose flivers of the Prussian beast. He had died to stay this mimic artistry, and had not had an inkling of it. The lips were wiped clean. He handed me the new instrument, and stood half in"
+Page 78 END   "We that did nothing study but the way to love each other, with which thoughts the day rose with delight to us and with them set, must, as Henry said, learn the hateful art, how to forget. Yes, I would have to learn that."
+Page 79 START "It was that day my friend Sandy told me he was sure he wouldn’t sleep all night. There was, of course, a difference between us. I couldn’t get all worked up like that. You see, next day he would be allowed to fetch back "
+Page 79 END   " her ; she kept colouring up. I understood why he had once said to me about something being as flush as May. Also she wore her hair in a cluster of little sly curls, a thing which in our family emphatically was not done."
+Page 80 START "Hospitality, when I came to consider it, was indeed a funny thing. I wanted to do my best for this hopeful newcomer. My cellar, my library, my curious collection of bottled worms ; all should be at his disposition. He wa"
+Page 80 END   "im to take a preliminary glass of sherry. Fleming’s tincture might, and indeed has been, mistaken for this. He drank my health. He tasted love with half his mind, nor ever drank the inviolate spring where nighest heaven."
+Page 81 START "The victim, for that I must now reluctantly call him, blocked all the sweet air from the window. He put out his hand and asked if death were so unlike sleep caught this way. Sed he. Death’s to fear from flame or steel, I"
+Page 81 END   "th any luck, was dead. What had he said as he finally left me? It sounded like Quails and Arty and Fakes. Fakes, Quails and Arty. Band, Speckled. No, I could make nothing of that. But, thank goodness, I was no detective."
+Page 82 START "I forgot why I was sitting and staring at the table. I felt battered. What could the batter be? Ah, I remembered. I had looked upon carnal, bloody and unnatural acts. And then, gazing at the steaming Lapsang before me, I"
+Page 82 END   "stake or one o’ the brand o’ Cain, as the Poet Laureate says---and he served in both capacities---he knew his job. I felt as if great asses of mice were pressing down on my head, with all the cold weight of my certainty."
+Page 83 START "A flower-seller, fed ruddily, it seemed, on hope, broke in and would have made a round of all of us. But she hurried away perforce without gaining her point, leaving me with an inexpensive memory of countryside flowers. "
+Page 83 END   "The hoarse newsboys with their shouting of the late night final, as of accomplished mal de mer, disturbed me a little. Would there be any news? She enquired faintly what he meant by that stuff about good news from Ghent."
+Page 84 START "I wish she would tell me more. I wish she would give me some hint as to why the deceased wished us to know each other. Sitting here, stung by those wild gold waspish eyes, I wonder terribly. I wonder dreadfully. I do thi"
+Page 84 END   " or leave it, at me. What would I do now, if the other leaned across and said what the blind sailor said? But wiseacres contend that it was Kismet. Off went his arm to-day. Yes, what would I feel like? She is delightful."
+Page 85 START "I was true to time. I had, it occurred to me, been something of an automaton. But wasn’t I thrusting my head, when bent on such a business in this street, into the twin mouths of two lions, of Mycroft’s brother and of th"
+Page 85 END   "leep. A nice old thing. I put Henry’s keenness a few inches below the withered salt-cellar. I drove Henry home, and left him. A dog barked and mourned from the next room, but I could have all the stuff I wanted for ever."
+Page 86 START "Next day I let Caroline Jasmine---what a name!---do her very damnedest for my guest. But I was doubtful of her influence all the while. What a man! Henry, I supposed, was about his business and concern, such as it was. W"
+Page 86 END   "d the fellow. Also my ravishing correspondent would have told me. I found myself thinking with a strange weakness of the poet’s lines :\n\n\n        But we have all bent low and low and kissed the\n                quiet feet"
+Page 87 START "Of the old bold mate of Henry Morgan.\n\n\nMy guest has, I think, a Byzantine beauty, as of a golden snake. Is she, or is she not, a little pale about the Gills? Sanders comes into view again, seemingly improved by his luna"
+Page 87 END   "an’s letter. It is funny, it is rather fearful, to feel a wet skeleton hand putting hers into mine. Why, I wonder? Not that it can really be skeleton yet ; it must be---worse : a loathsome mass of detestable putrescence."
+Page 88 START "I always liked to listen to him. It was St. Wigbert’s day, I was told, and Augustus, I remembered, was a chubby lad. I was getting quite clever in that way. He said his stepson had been misunderstood for a long time, and"
+Page 88 END   "for Egg Shell Green. Yet I knew they’d get over that. I had. But each, too, began to say things about how few the other had done so late in the year. I don’t know why, but I felt that mice were dancing on my little slab."
+Page 89 START "The ancient had then sat down among the heather to a great dish of brown and swimming collops. Personally, as far as my stomach went, I could not love the deer so much, loved I not on a moor, with concomitant Spey Royal "
+Page 89 END   "g cleared out of the light ; the remaining silver was, how shall I say?, unsatisfactory. I also had flaunted the panache---it lay at that moment beneath my lips---to the public without ever having been satisfied with it."
+Page 90 START "While my mind had been thus far away, a grotesque looking old gentleman had fluttered like a bat to the seat between us, and now deposited, with the bitter sang-froid of the unworldly, a dilapidated deer-stalker of pinki"
+Page 90 END   "d me, and I was glad when it ceased. You will, Oscar, you will. Whistler’s jibe I had always taken personally. Was all my endeavour to be in the future? Would I never do anything in the present? It all seemed so fatuous."
+Page 91 START "In my youth I had been worried that I bore the same name as Newbolt’s admiral and Shakespeare’s sergeant, and it had irked me when, in my student days, I had been known as the Smiler with the Knife. Afterwards I found it"
+Page 91 END   "fellow was shot out by the Chicago sleuth, he had asked that suave detective if he, the detective, could see any green. It looked, though, as if Henry had been playing about with this exhibit. I would have to take steps."
+Page 92 START "My earlier days had been so different. There hadn’t been the comfort, the sense of indulgence, or of adventure, that there was now. I bit into the last of the oysters and someone carried away the shells. It had been, as "
+Page 92 END   "ardiac revelation, or revaluation at least.\n\n\n        Yet now my heart leaps, O beloved!\n                God’s child with his dew\n        On they gracious gold hair, and those lilies still\n                living and blue"
+Page 93 START "And pipes for closets all over, and cutting the frames\n                too light,\n        But M’Cullough he died in the sixties, and---well,\n                I’m dying to-night. . . .\n\n\nHad not the author of Wails of a Ta"
+Page 93 END   "twhile cleanser of my old headgear, I had merely a thistledown of semi-conviction against the other. That his thought process, when I tapped its wire, had been calling her a Cambridge week, helped me, surely, not at all."
+Page 94 START "Naturally I looked up. And I tell you I found it awe-inspiring enough to actually see my own name through the window, printed there in great letters for the gaze of all and sundry. With a blush I concentrated again on He"
+Page 94 END   "im. Really I didn’t like the children. A little he and she bounced in, half settling on my side like sparrows, and devirginating a bag of gum prunes as they bounced. How could I concentrate? And Henry was waiting for me."
+Page 95 START "I knew, of course, that if I got there in five minutes I would have double the time for my by no means suburban hops at the Café Royal, without insulting it and myself with John Montagu’s arrangement for an uninterrupted"
+Page 95 END   "d, seeing that the ink was sufficient, plunged in. In clear terse phrase, utterly neglecting my contact with his infancy, I told him all, hour by hour, day by day, from the inception to the culmination of the horrid act."
+Page 96 START "Now I think I will try a cup of what they insolently call Golden Tips, a find young Tippy Tea. And then they say specifically No Tips. It is very disheartening. While I am waiting for it, and for the possible her, I stud"
+Page 96 END   "w vividly, whenever I adventure on stew now, I remember the stew we had that night. How it all comes back. The whole circumstances of this meeting are so mysterious. It gars me grue, if I may be permitted the expression."
+Page 97 START "To have slept and to wake right up surrounded by an atmosphere in which Bunny and Perry went at it hammer and tongs, seemed almost sacrilege. That was the day when I was going to do a thing I had never done before. I loo"
+Page 97 END   "y sort a healer. I had, infact, never heard of John Ayrton then. Oeuvre ton ame et ton oreille au son de ma mandoline : pour toi j’ai fait, pour toi, cette chanson cruelle et caline. But I wasn’t thinking of John Ayrton."
+Page 98 START "He stood and looked down at me ; but I was not to be hurried. The money changed hands slowly ; for I wished to be able to describe him. He seems to have had a great confidence in the opinion of his physicians. I am glad,"
+Page 98 END   "n devoutly to be wished, but yet to be compassed. Whom should I trust with that? I thought of May. May be. May be not. Sunset was already reddish-purple above the Quarry hills, like a bruise on the breast of the evening."
+Page 99 START "And she wore a mauve love-knot on her breast, and the ends were unequal. He said he’d put that right, but he couldn't find the silly old jossers, as Jasmine might so easily have called them. I was old enough to remember "
+Page 99 END   "red, especially on the old chest. Rather a waste of time, though, as it turned out. Of course I ought to have been more careful of such a trifle. Suddenly I felt that I had put my foot in it. Still I had three more left."
+Page 100 START "I dimly guess why the old dead so wanted this. I had worked for him, Henry had worked for him. If I could get up, as, believe me, I cannot, I would have a thing to say to her. She lolls over at me gloating, her mouth blo"
+Page 100 END   " world, man’s congregation shun. O beastly woman. You know not how ill’s all here, about my heart ; but I know. Henry, I feel it, is for the first and last time getting out of hand. Good-bye, Henry. He drops awa. . . . ."
+
+## Forward retrieval: each seed tail against all 99 other starts
+F seed=66 rank=01 target=10 overlap=3 shared=remembered,round,that
+F seed=66 rank=02 target=17 overlap=3 shared=that,things,with
+F seed=66 rank=03 target=19 overlap=3 shared=hall,into,that
+F seed=66 rank=04 target=70 overlap=3 shared=hall,place,that
+F seed=66 rank=05 target=12 overlap=2 shared=into,with
+F seed=66 rank=06 target=21 overlap=2 shared=that,with
+F seed=66 rank=07 target=22 overlap=2 shared=much,that
+F seed=66 rank=08 target=23 overlap=2 shared=things,with
+F seed=66 rank=09 target=29 overlap=2 shared=that,with
+F seed=66 rank=10 target=33 overlap=2 shared=round,with
+F seed=66 rank=11 target=34 overlap=2 shared=much,that
+F seed=66 rank=12 target=38 overlap=2 shared=place,that
+F seed=66 rank=13 target=45 overlap=2 shared=remembered,that
+F seed=66 rank=14 target=47 overlap=2 shared=into,with
+F seed=66 rank=15 target=64 overlap=2 shared=that,things
+F seed=66 rank=16 target=65 overlap=2 shared=brain,with
+F seed=66 rank=17 target=67 overlap=2 shared=place,with
+F seed=66 rank=18 target=68 overlap=2 shared=that,with
+F seed=66 rank=19 target=69 overlap=2 shared=that,with
+F seed=66 rank=20 target=74 overlap=2 shared=that,with
+F seed=66 rank=21 target=83 overlap=2 shared=round,with
+F seed=66 rank=22 target=88 overlap=2 shared=remembered,that
+F seed=66 rank=23 target=89 overlap=2 shared=much,with
+F seed=66 rank=24 target=91 overlap=2 shared=that,with
+F seed=66 rank=25 target=92 overlap=2 shared=into,that
+F seed=66 rank=26 target=95 overlap=2 shared=that,with
+F seed=66 rank=27 target=02 overlap=1 shared=that
+F seed=66 rank=28 target=03 overlap=1 shared=with
+F seed=66 rank=29 target=04 overlap=1 shared=that
+F seed=66 rank=30 target=06 overlap=1 shared=that
+F seed=66 rank=31 target=08 overlap=1 shared=with
+F seed=66 rank=32 target=09 overlap=1 shared=that
+F seed=66 rank=33 target=15 overlap=1 shared=that
+F seed=66 rank=34 target=18 overlap=1 shared=with
+F seed=66 rank=35 target=24 overlap=1 shared=that
+F seed=66 rank=36 target=25 overlap=1 shared=that
+F seed=66 rank=37 target=28 overlap=1 shared=that
+F seed=66 rank=38 target=30 overlap=1 shared=that
+F seed=66 rank=39 target=31 overlap=1 shared=that
+F seed=66 rank=40 target=32 overlap=1 shared=that
+F seed=66 rank=41 target=36 overlap=1 shared=that
+F seed=66 rank=42 target=37 overlap=1 shared=that
+F seed=66 rank=43 target=39 overlap=1 shared=that
+F seed=66 rank=44 target=40 overlap=1 shared=that
+F seed=66 rank=45 target=41 overlap=1 shared=with
+F seed=66 rank=46 target=42 overlap=1 shared=round
+F seed=66 rank=47 target=44 overlap=1 shared=that
+F seed=66 rank=48 target=46 overlap=1 shared=that
+F seed=66 rank=49 target=48 overlap=1 shared=that
+F seed=66 rank=50 target=50 overlap=1 shared=with
+F seed=66 rank=51 target=51 overlap=1 shared=that
+F seed=66 rank=52 target=52 overlap=1 shared=that
+F seed=66 rank=53 target=53 overlap=1 shared=that
+F seed=66 rank=54 target=54 overlap=1 shared=that
+F seed=66 rank=55 target=55 overlap=1 shared=with
+F seed=66 rank=56 target=56 overlap=1 shared=that
+F seed=66 rank=57 target=57 overlap=1 shared=that
+F seed=66 rank=58 target=58 overlap=1 shared=much
+F seed=66 rank=59 target=60 overlap=1 shared=that
+F seed=66 rank=60 target=62 overlap=1 shared=with
+F seed=66 rank=61 target=63 overlap=1 shared=with
+F seed=66 rank=62 target=71 overlap=1 shared=that
+F seed=66 rank=63 target=72 overlap=1 shared=that
+F seed=66 rank=64 target=73 overlap=1 shared=that
+F seed=66 rank=65 target=75 overlap=1 shared=that
+F seed=66 rank=66 target=77 overlap=1 shared=with
+F seed=66 rank=67 target=79 overlap=1 shared=that
+F seed=66 rank=68 target=81 overlap=1 shared=that
+F seed=66 rank=69 target=82 overlap=1 shared=remembered
+F seed=66 rank=70 target=85 overlap=1 shared=into
+F seed=66 rank=71 target=87 overlap=1 shared=into
+F seed=66 rank=72 target=90 overlap=1 shared=with
+F seed=66 rank=73 target=94 overlap=1 shared=with
+F seed=66 rank=74 target=97 overlap=1 shared=that
+F seed=66 rank=75 target=99 overlap=1 shared=that
+F seed=66 rank=76 target=01 overlap=0 shared=-
+F seed=66 rank=77 target=05 overlap=0 shared=-
+F seed=66 rank=78 target=07 overlap=0 shared=-
+F seed=66 rank=79 target=11 overlap=0 shared=-
+F seed=66 rank=80 target=13 overlap=0 shared=-
+F seed=66 rank=81 target=14 overlap=0 shared=-
+F seed=66 rank=82 target=16 overlap=0 shared=-
+F seed=66 rank=83 target=20 overlap=0 shared=-
+F seed=66 rank=84 target=26 overlap=0 shared=-
+F seed=66 rank=85 target=27 overlap=0 shared=-
+F seed=66 rank=86 target=35 overlap=0 shared=-
+F seed=66 rank=87 target=43 overlap=0 shared=-
+F seed=66 rank=88 target=49 overlap=0 shared=-
+F seed=66 rank=89 target=59 overlap=0 shared=-
+F seed=66 rank=90 target=61 overlap=0 shared=-
+F seed=66 rank=91 target=76 overlap=0 shared=-
+F seed=66 rank=92 target=78 overlap=0 shared=-
+F seed=66 rank=93 target=80 overlap=0 shared=-
+F seed=66 rank=94 target=84 overlap=0 shared=-
+F seed=66 rank=95 target=86 overlap=0 shared=-
+F seed=66 rank=96 target=93 overlap=0 shared=-
+F seed=66 rank=97 target=96 overlap=0 shared=-
+F seed=66 rank=98 target=98 overlap=0 shared=-
+F seed=66 rank=99 target=100 overlap=0 shared=-
+F seed=67 rank=01 target=23 overlap=1 shared=hard
+F seed=67 rank=02 target=28 overlap=1 shared=strike
+F seed=67 rank=03 target=29 overlap=1 shared=should
+F seed=67 rank=04 target=30 overlap=1 shared=should
+F seed=67 rank=05 target=36 overlap=1 shared=should
+F seed=67 rank=06 target=50 overlap=1 shared=should
+F seed=67 rank=07 target=53 overlap=1 shared=should
+F seed=67 rank=08 target=62 overlap=1 shared=should
+F seed=67 rank=09 target=75 overlap=1 shared=should
+F seed=67 rank=10 target=80 overlap=1 shared=should
+F seed=67 rank=11 target=92 overlap=1 shared=carried
+F seed=67 rank=12 target=01 overlap=0 shared=-
+F seed=67 rank=13 target=02 overlap=0 shared=-
+F seed=67 rank=14 target=03 overlap=0 shared=-
+F seed=67 rank=15 target=04 overlap=0 shared=-
+F seed=67 rank=16 target=05 overlap=0 shared=-
+F seed=67 rank=17 target=06 overlap=0 shared=-
+F seed=67 rank=18 target=07 overlap=0 shared=-
+F seed=67 rank=19 target=08 overlap=0 shared=-
+F seed=67 rank=20 target=09 overlap=0 shared=-
+F seed=67 rank=21 target=10 overlap=0 shared=-
+F seed=67 rank=22 target=11 overlap=0 shared=-
+F seed=67 rank=23 target=12 overlap=0 shared=-
+F seed=67 rank=24 target=13 overlap=0 shared=-
+F seed=67 rank=25 target=14 overlap=0 shared=-
+F seed=67 rank=26 target=15 overlap=0 shared=-
+F seed=67 rank=27 target=16 overlap=0 shared=-
+F seed=67 rank=28 target=17 overlap=0 shared=-
+F seed=67 rank=29 target=18 overlap=0 shared=-
+F seed=67 rank=30 target=19 overlap=0 shared=-
+F seed=67 rank=31 target=20 overlap=0 shared=-
+F seed=67 rank=32 target=21 overlap=0 shared=-
+F seed=67 rank=33 target=22 overlap=0 shared=-
+F seed=67 rank=34 target=24 overlap=0 shared=-
+F seed=67 rank=35 target=25 overlap=0 shared=-
+F seed=67 rank=36 target=26 overlap=0 shared=-
+F seed=67 rank=37 target=27 overlap=0 shared=-
+F seed=67 rank=38 target=31 overlap=0 shared=-
+F seed=67 rank=39 target=32 overlap=0 shared=-
+F seed=67 rank=40 target=33 overlap=0 shared=-
+F seed=67 rank=41 target=34 overlap=0 shared=-
+F seed=67 rank=42 target=35 overlap=0 shared=-
+F seed=67 rank=43 target=37 overlap=0 shared=-
+F seed=67 rank=44 target=38 overlap=0 shared=-
+F seed=67 rank=45 target=39 overlap=0 shared=-
+F seed=67 rank=46 target=40 overlap=0 shared=-
+F seed=67 rank=47 target=41 overlap=0 shared=-
+F seed=67 rank=48 target=42 overlap=0 shared=-
+F seed=67 rank=49 target=43 overlap=0 shared=-
+F seed=67 rank=50 target=44 overlap=0 shared=-
+F seed=67 rank=51 target=45 overlap=0 shared=-
+F seed=67 rank=52 target=46 overlap=0 shared=-
+F seed=67 rank=53 target=47 overlap=0 shared=-
+F seed=67 rank=54 target=48 overlap=0 shared=-
+F seed=67 rank=55 target=49 overlap=0 shared=-
+F seed=67 rank=56 target=51 overlap=0 shared=-
+F seed=67 rank=57 target=52 overlap=0 shared=-
+F seed=67 rank=58 target=54 overlap=0 shared=-
+F seed=67 rank=59 target=55 overlap=0 shared=-
+F seed=67 rank=60 target=56 overlap=0 shared=-
+F seed=67 rank=61 target=57 overlap=0 shared=-
+F seed=67 rank=62 target=58 overlap=0 shared=-
+F seed=67 rank=63 target=59 overlap=0 shared=-
+F seed=67 rank=64 target=60 overlap=0 shared=-
+F seed=67 rank=65 target=61 overlap=0 shared=-
+F seed=67 rank=66 target=63 overlap=0 shared=-
+F seed=67 rank=67 target=64 overlap=0 shared=-
+F seed=67 rank=68 target=65 overlap=0 shared=-
+F seed=67 rank=69 target=66 overlap=0 shared=-
+F seed=67 rank=70 target=68 overlap=0 shared=-
+F seed=67 rank=71 target=69 overlap=0 shared=-
+F seed=67 rank=72 target=70 overlap=0 shared=-
+F seed=67 rank=73 target=71 overlap=0 shared=-
+F seed=67 rank=74 target=72 overlap=0 shared=-
+F seed=67 rank=75 target=73 overlap=0 shared=-
+F seed=67 rank=76 target=74 overlap=0 shared=-
+F seed=67 rank=77 target=76 overlap=0 shared=-
+F seed=67 rank=78 target=77 overlap=0 shared=-
+F seed=67 rank=79 target=78 overlap=0 shared=-
+F seed=67 rank=80 target=79 overlap=0 shared=-
+F seed=67 rank=81 target=81 overlap=0 shared=-
+F seed=67 rank=82 target=82 overlap=0 shared=-
+F seed=67 rank=83 target=83 overlap=0 shared=-
+F seed=67 rank=84 target=84 overlap=0 shared=-
+F seed=67 rank=85 target=85 overlap=0 shared=-
+F seed=67 rank=86 target=86 overlap=0 shared=-
+F seed=67 rank=87 target=87 overlap=0 shared=-
+F seed=67 rank=88 target=88 overlap=0 shared=-
+F seed=67 rank=89 target=89 overlap=0 shared=-
+F seed=67 rank=90 target=90 overlap=0 shared=-
+F seed=67 rank=91 target=91 overlap=0 shared=-
+F seed=67 rank=92 target=93 overlap=0 shared=-
+F seed=67 rank=93 target=94 overlap=0 shared=-
+F seed=67 rank=94 target=95 overlap=0 shared=-
+F seed=67 rank=95 target=96 overlap=0 shared=-
+F seed=67 rank=96 target=97 overlap=0 shared=-
+F seed=67 rank=97 target=98 overlap=0 shared=-
+F seed=67 rank=98 target=99 overlap=0 shared=-
+F seed=67 rank=99 target=100 overlap=0 shared=-
+F seed=68 rank=01 target=37 overlap=5 shared=about,course,that,thing,this
+F seed=68 rank=02 target=63 overlap=5 shared=last,like,little,this,with
+F seed=68 rank=03 target=02 overlap=4 shared=about,last,like,that
+F seed=68 rank=04 target=31 overlap=4 shared=about,like,that,this
+F seed=68 rank=05 target=72 overlap=4 shared=course,last,like,that
+F seed=68 rank=06 target=03 overlap=3 shared=little,meeting,with
+F seed=68 rank=07 target=21 overlap=3 shared=about,that,with
+F seed=68 rank=08 target=23 overlap=3 shared=like,this,with
+F seed=68 rank=09 target=29 overlap=3 shared=about,that,with
+F seed=68 rank=10 target=32 overlap=3 shared=little,meeting,that
+F seed=68 rank=11 target=64 overlap=3 shared=last,little,that
+F seed=68 rank=12 target=74 overlap=3 shared=distracted,that,with
+F seed=68 rank=13 target=77 overlap=3 shared=last,little,with
+F seed=68 rank=14 target=79 overlap=3 shared=course,like,that
+F seed=68 rank=15 target=95 overlap=3 shared=course,that,with
+F seed=68 rank=16 target=01 overlap=2 shared=little,this
+F seed=68 rank=17 target=04 overlap=2 shared=that,this
+F seed=68 rank=18 target=17 overlap=2 shared=that,with
+F seed=68 rank=19 target=22 overlap=2 shared=about,that
+F seed=68 rank=20 target=24 overlap=2 shared=that,this
+F seed=68 rank=21 target=25 overlap=2 shared=like,that
+F seed=68 rank=22 target=43 overlap=2 shared=little,this
+F seed=68 rank=23 target=46 overlap=2 shared=course,that
+F seed=68 rank=24 target=48 overlap=2 shared=that,this
+F seed=68 rank=25 target=53 overlap=2 shared=that,this
+F seed=68 rank=26 target=54 overlap=2 shared=about,that
+F seed=68 rank=27 target=56 overlap=2 shared=about,that
+F seed=68 rank=28 target=57 overlap=2 shared=about,that
+F seed=68 rank=29 target=69 overlap=2 shared=that,with
+F seed=68 rank=30 target=73 overlap=2 shared=sort,that
+F seed=68 rank=31 target=78 overlap=2 shared=last,this
+F seed=68 rank=32 target=80 overlap=2 shared=thing,this
+F seed=68 rank=33 target=81 overlap=2 shared=that,this
+F seed=68 rank=34 target=87 overlap=2 shared=about,little
+F seed=68 rank=35 target=90 overlap=2 shared=like,with
+F seed=68 rank=36 target=91 overlap=2 shared=that,with
+F seed=68 rank=37 target=92 overlap=2 shared=last,that
+F seed=68 rank=38 target=94 overlap=2 shared=enough,with
+F seed=68 rank=39 target=97 overlap=2 shared=that,thing
+F seed=68 rank=40 target=99 overlap=2 shared=enough,that
+F seed=68 rank=41 target=100 overlap=2 shared=thing,this
+F seed=68 rank=42 target=06 overlap=1 shared=that
+F seed=68 rank=43 target=08 overlap=1 shared=with
+F seed=68 rank=44 target=09 overlap=1 shared=that
+F seed=68 rank=45 target=10 overlap=1 shared=that
+F seed=68 rank=46 target=12 overlap=1 shared=with
+F seed=68 rank=47 target=14 overlap=1 shared=ears
+F seed=68 rank=48 target=15 overlap=1 shared=that
+F seed=68 rank=49 target=16 overlap=1 shared=course
+F seed=68 rank=50 target=18 overlap=1 shared=with
+F seed=68 rank=51 target=19 overlap=1 shared=that
+F seed=68 rank=52 target=26 overlap=1 shared=this
+F seed=68 rank=53 target=28 overlap=1 shared=that
+F seed=68 rank=54 target=30 overlap=1 shared=that
+F seed=68 rank=55 target=33 overlap=1 shared=with
+F seed=68 rank=56 target=34 overlap=1 shared=that
+F seed=68 rank=57 target=35 overlap=1 shared=this
+F seed=68 rank=58 target=36 overlap=1 shared=that
+F seed=68 rank=59 target=38 overlap=1 shared=that
+F seed=68 rank=60 target=39 overlap=1 shared=that
+F seed=68 rank=61 target=40 overlap=1 shared=that
+F seed=68 rank=62 target=41 overlap=1 shared=with
+F seed=68 rank=63 target=44 overlap=1 shared=that
+F seed=68 rank=64 target=45 overlap=1 shared=that
+F seed=68 rank=65 target=47 overlap=1 shared=with
+F seed=68 rank=66 target=50 overlap=1 shared=with
+F seed=68 rank=67 target=51 overlap=1 shared=that
+F seed=68 rank=68 target=52 overlap=1 shared=that
+F seed=68 rank=69 target=55 overlap=1 shared=with
+F seed=68 rank=70 target=58 overlap=1 shared=little
+F seed=68 rank=71 target=60 overlap=1 shared=that
+F seed=68 rank=72 target=62 overlap=1 shared=with
+F seed=68 rank=73 target=65 overlap=1 shared=with
+F seed=68 rank=74 target=67 overlap=1 shared=with
+F seed=68 rank=75 target=70 overlap=1 shared=that
+F seed=68 rank=76 target=71 overlap=1 shared=that
+F seed=68 rank=77 target=75 overlap=1 shared=that
+F seed=68 rank=78 target=83 overlap=1 shared=with
+F seed=68 rank=79 target=85 overlap=1 shared=this
+F seed=68 rank=80 target=86 overlap=1 shared=about
+F seed=68 rank=81 target=88 overlap=1 shared=that
+F seed=68 rank=82 target=89 overlap=1 shared=with
+F seed=68 rank=83 target=05 overlap=0 shared=-
+F seed=68 rank=84 target=07 overlap=0 shared=-
+F seed=68 rank=85 target=11 overlap=0 shared=-
+F seed=68 rank=86 target=13 overlap=0 shared=-
+F seed=68 rank=87 target=20 overlap=0 shared=-
+F seed=68 rank=88 target=27 overlap=0 shared=-
+F seed=68 rank=89 target=42 overlap=0 shared=-
+F seed=68 rank=90 target=49 overlap=0 shared=-
+F seed=68 rank=91 target=59 overlap=0 shared=-
+F seed=68 rank=92 target=61 overlap=0 shared=-
+F seed=68 rank=93 target=66 overlap=0 shared=-
+F seed=68 rank=94 target=76 overlap=0 shared=-
+F seed=68 rank=95 target=82 overlap=0 shared=-
+F seed=68 rank=96 target=84 overlap=0 shared=-
+F seed=68 rank=97 target=93 overlap=0 shared=-
+F seed=68 rank=98 target=96 overlap=0 shared=-
+F seed=68 rank=99 target=98 overlap=0 shared=-
+F seed=69 rank=01 target=27 overlap=3 shared=death,every,seen
+F seed=69 rank=02 target=32 overlap=2 shared=also,poor
+F seed=69 rank=03 target=33 overlap=2 shared=also,seen
+F seed=69 rank=04 target=37 overlap=2 shared=death,seen
+F seed=69 rank=05 target=41 overlap=2 shared=myself,seen
+F seed=69 rank=06 target=65 overlap=2 shared=every,must
+F seed=69 rank=07 target=81 overlap=2 shared=death,must
+F seed=69 rank=08 target=97 overlap=2 shared=before,done
+F seed=69 rank=09 target=04 overlap=1 shared=before
+F seed=69 rank=10 target=07 overlap=1 shared=before
+F seed=69 rank=11 target=08 overlap=1 shared=before
+F seed=69 rank=12 target=09 overlap=1 shared=most
+F seed=69 rank=13 target=11 overlap=1 shared=eyes
+F seed=69 rank=14 target=12 overlap=1 shared=eyes
+F seed=69 rank=15 target=19 overlap=1 shared=done
+F seed=69 rank=16 target=20 overlap=1 shared=done
+F seed=69 rank=17 target=25 overlap=1 shared=myself
+F seed=69 rank=18 target=28 overlap=1 shared=myself
+F seed=69 rank=19 target=30 overlap=1 shared=difficult
+F seed=69 rank=20 target=36 overlap=1 shared=most
+F seed=69 rank=21 target=39 overlap=1 shared=done
+F seed=69 rank=22 target=40 overlap=1 shared=myself
+F seed=69 rank=23 target=42 overlap=1 shared=seen
+F seed=69 rank=24 target=49 overlap=1 shared=collect
+F seed=69 rank=25 target=51 overlap=1 shared=also
+F seed=69 rank=26 target=53 overlap=1 shared=myself
+F seed=69 rank=27 target=54 overlap=1 shared=before
+F seed=69 rank=28 target=55 overlap=1 shared=before
+F seed=69 rank=29 target=62 overlap=1 shared=myself
+F seed=69 rank=30 target=64 overlap=1 shared=most
+F seed=69 rank=31 target=70 overlap=1 shared=also
+F seed=69 rank=32 target=71 overlap=1 shared=myself
+F seed=69 rank=33 target=72 overlap=1 shared=myself
+F seed=69 rank=34 target=76 overlap=1 shared=must
+F seed=69 rank=35 target=82 overlap=1 shared=before
+F seed=69 rank=36 target=84 overlap=1 shared=eyes
+F seed=69 rank=37 target=94 overlap=1 shared=enough
+F seed=69 rank=38 target=95 overlap=1 shared=myself
+F seed=69 rank=39 target=98 overlap=1 shared=slowly
+F seed=69 rank=40 target=99 overlap=1 shared=enough
+F seed=69 rank=41 target=01 overlap=0 shared=-
+F seed=69 rank=42 target=02 overlap=0 shared=-
+F seed=69 rank=43 target=03 overlap=0 shared=-
+F seed=69 rank=44 target=05 overlap=0 shared=-
+F seed=69 rank=45 target=06 overlap=0 shared=-
+F seed=69 rank=46 target=10 overlap=0 shared=-
+F seed=69 rank=47 target=13 overlap=0 shared=-
+F seed=69 rank=48 target=14 overlap=0 shared=-
+F seed=69 rank=49 target=15 overlap=0 shared=-
+F seed=69 rank=50 target=16 overlap=0 shared=-
+F seed=69 rank=51 target=17 overlap=0 shared=-
+F seed=69 rank=52 target=18 overlap=0 shared=-
+F seed=69 rank=53 target=21 overlap=0 shared=-
+F seed=69 rank=54 target=22 overlap=0 shared=-
+F seed=69 rank=55 target=23 overlap=0 shared=-
+F seed=69 rank=56 target=24 overlap=0 shared=-
+F seed=69 rank=57 target=26 overlap=0 shared=-
+F seed=69 rank=58 target=29 overlap=0 shared=-
+F seed=69 rank=59 target=31 overlap=0 shared=-
+F seed=69 rank=60 target=34 overlap=0 shared=-
+F seed=69 rank=61 target=35 overlap=0 shared=-
+F seed=69 rank=62 target=38 overlap=0 shared=-
+F seed=69 rank=63 target=43 overlap=0 shared=-
+F seed=69 rank=64 target=44 overlap=0 shared=-
+F seed=69 rank=65 target=45 overlap=0 shared=-
+F seed=69 rank=66 target=46 overlap=0 shared=-
+F seed=69 rank=67 target=47 overlap=0 shared=-
+F seed=69 rank=68 target=48 overlap=0 shared=-
+F seed=69 rank=69 target=50 overlap=0 shared=-
+F seed=69 rank=70 target=52 overlap=0 shared=-
+F seed=69 rank=71 target=56 overlap=0 shared=-
+F seed=69 rank=72 target=57 overlap=0 shared=-
+F seed=69 rank=73 target=58 overlap=0 shared=-
+F seed=69 rank=74 target=59 overlap=0 shared=-
+F seed=69 rank=75 target=60 overlap=0 shared=-
+F seed=69 rank=76 target=61 overlap=0 shared=-
+F seed=69 rank=77 target=63 overlap=0 shared=-
+F seed=69 rank=78 target=66 overlap=0 shared=-
+F seed=69 rank=79 target=67 overlap=0 shared=-
+F seed=69 rank=80 target=68 overlap=0 shared=-
+F seed=69 rank=81 target=73 overlap=0 shared=-
+F seed=69 rank=82 target=74 overlap=0 shared=-
+F seed=69 rank=83 target=75 overlap=0 shared=-
+F seed=69 rank=84 target=77 overlap=0 shared=-
+F seed=69 rank=85 target=78 overlap=0 shared=-
+F seed=69 rank=86 target=79 overlap=0 shared=-
+F seed=69 rank=87 target=80 overlap=0 shared=-
+F seed=69 rank=88 target=83 overlap=0 shared=-
+F seed=69 rank=89 target=85 overlap=0 shared=-
+F seed=69 rank=90 target=86 overlap=0 shared=-
+F seed=69 rank=91 target=87 overlap=0 shared=-
+F seed=69 rank=92 target=88 overlap=0 shared=-
+F seed=69 rank=93 target=89 overlap=0 shared=-
+F seed=69 rank=94 target=90 overlap=0 shared=-
+F seed=69 rank=95 target=91 overlap=0 shared=-
+F seed=69 rank=96 target=92 overlap=0 shared=-
+F seed=69 rank=97 target=93 overlap=0 shared=-
+F seed=69 rank=98 target=96 overlap=0 shared=-
+F seed=69 rank=99 target=100 overlap=0 shared=-
+F seed=70 rank=01 target=22 overlap=4 shared=good,that,were,when
+F seed=70 rank=02 target=34 overlap=4 shared=being,good,that,would
+F seed=70 rank=03 target=10 overlap=3 shared=that,were,when
+F seed=70 rank=04 target=57 overlap=3 shared=good,that,were
+F seed=70 rank=05 target=72 overlap=3 shared=good,that,were
+F seed=70 rank=06 target=02 overlap=2 shared=that,were
+F seed=70 rank=07 target=04 overlap=2 shared=that,would
+F seed=70 rank=08 target=09 overlap=2 shared=that,would
+F seed=70 rank=09 target=15 overlap=2 shared=that,would
+F seed=70 rank=10 target=16 overlap=2 shared=were,when
+F seed=70 rank=11 target=20 overlap=2 shared=were,would
+F seed=70 rank=12 target=28 overlap=2 shared=that,would
+F seed=70 rank=13 target=35 overlap=2 shared=being,were
+F seed=70 rank=14 target=36 overlap=2 shared=that,would
+F seed=70 rank=15 target=37 overlap=2 shared=that,would
+F seed=70 rank=16 target=40 overlap=2 shared=that,would
+F seed=70 rank=17 target=45 overlap=2 shared=that,when
+F seed=70 rank=18 target=46 overlap=2 shared=that,were
+F seed=70 rank=19 target=48 overlap=2 shared=that,when
+F seed=70 rank=20 target=54 overlap=2 shared=good,that
+F seed=70 rank=21 target=56 overlap=2 shared=that,when
+F seed=70 rank=22 target=69 overlap=2 shared=that,when
+F seed=70 rank=23 target=71 overlap=2 shared=that,would
+F seed=70 rank=24 target=75 overlap=2 shared=that,would
+F seed=70 rank=25 target=77 overlap=2 shared=were,when
+F seed=70 rank=26 target=79 overlap=2 shared=that,would
+F seed=70 rank=27 target=81 overlap=2 shared=that,were
+F seed=70 rank=28 target=91 overlap=2 shared=that,when
+F seed=70 rank=29 target=95 overlap=2 shared=that,would
+F seed=70 rank=30 target=97 overlap=2 shared=that,when
+F seed=70 rank=31 target=99 overlap=2 shared=that,were
+F seed=70 rank=32 target=05 overlap=1 shared=being
+F seed=70 rank=33 target=06 overlap=1 shared=that
+F seed=70 rank=34 target=07 overlap=1 shared=when
+F seed=70 rank=35 target=11 overlap=1 shared=would
+F seed=70 rank=36 target=14 overlap=1 shared=were
+F seed=70 rank=37 target=17 overlap=1 shared=that
+F seed=70 rank=38 target=19 overlap=1 shared=that
+F seed=70 rank=39 target=21 overlap=1 shared=that
+F seed=70 rank=40 target=24 overlap=1 shared=that
+F seed=70 rank=41 target=25 overlap=1 shared=that
+F seed=70 rank=42 target=26 overlap=1 shared=being
+F seed=70 rank=43 target=29 overlap=1 shared=that
+F seed=70 rank=44 target=30 overlap=1 shared=that
+F seed=70 rank=45 target=31 overlap=1 shared=that
+F seed=70 rank=46 target=32 overlap=1 shared=that
+F seed=70 rank=47 target=38 overlap=1 shared=that
+F seed=70 rank=48 target=39 overlap=1 shared=that
+F seed=70 rank=49 target=42 overlap=1 shared=were
+F seed=70 rank=50 target=43 overlap=1 shared=good
+F seed=70 rank=51 target=44 overlap=1 shared=that
+F seed=70 rank=52 target=47 overlap=1 shared=were
+F seed=70 rank=53 target=49 overlap=1 shared=were
+F seed=70 rank=54 target=50 overlap=1 shared=were
+F seed=70 rank=55 target=51 overlap=1 shared=that
+F seed=70 rank=56 target=52 overlap=1 shared=that
+F seed=70 rank=57 target=53 overlap=1 shared=that
+F seed=70 rank=58 target=59 overlap=1 shared=would
+F seed=70 rank=59 target=60 overlap=1 shared=that
+F seed=70 rank=60 target=61 overlap=1 shared=would
+F seed=70 rank=61 target=62 overlap=1 shared=when
+F seed=70 rank=62 target=64 overlap=1 shared=that
+F seed=70 rank=63 target=65 overlap=1 shared=when
+F seed=70 rank=64 target=66 overlap=1 shared=surely
+F seed=70 rank=65 target=68 overlap=1 shared=that
+F seed=70 rank=66 target=73 overlap=1 shared=that
+F seed=70 rank=67 target=74 overlap=1 shared=that
+F seed=70 rank=68 target=78 overlap=1 shared=were
+F seed=70 rank=69 target=80 overlap=1 shared=when
+F seed=70 rank=70 target=83 overlap=1 shared=would
+F seed=70 rank=71 target=84 overlap=1 shared=would
+F seed=70 rank=72 target=85 overlap=1 shared=when
+F seed=70 rank=73 target=88 overlap=1 shared=that
+F seed=70 rank=74 target=92 overlap=1 shared=that
+F seed=70 rank=75 target=100 overlap=1 shared=would
+F seed=70 rank=76 target=01 overlap=0 shared=-
+F seed=70 rank=77 target=03 overlap=0 shared=-
+F seed=70 rank=78 target=08 overlap=0 shared=-
+F seed=70 rank=79 target=12 overlap=0 shared=-
+F seed=70 rank=80 target=13 overlap=0 shared=-
+F seed=70 rank=81 target=18 overlap=0 shared=-
+F seed=70 rank=82 target=23 overlap=0 shared=-
+F seed=70 rank=83 target=27 overlap=0 shared=-
+F seed=70 rank=84 target=33 overlap=0 shared=-
+F seed=70 rank=85 target=41 overlap=0 shared=-
+F seed=70 rank=86 target=55 overlap=0 shared=-
+F seed=70 rank=87 target=58 overlap=0 shared=-
+F seed=70 rank=88 target=63 overlap=0 shared=-
+F seed=70 rank=89 target=67 overlap=0 shared=-
+F seed=70 rank=90 target=76 overlap=0 shared=-
+F seed=70 rank=91 target=82 overlap=0 shared=-
+F seed=70 rank=92 target=86 overlap=0 shared=-
+F seed=70 rank=93 target=87 overlap=0 shared=-
+F seed=70 rank=94 target=89 overlap=0 shared=-
+F seed=70 rank=95 target=90 overlap=0 shared=-
+F seed=70 rank=96 target=93 overlap=0 shared=-
+F seed=70 rank=97 target=94 overlap=0 shared=-
+F seed=70 rank=98 target=96 overlap=0 shared=-
+F seed=70 rank=99 target=98 overlap=0 shared=-
+
+## Reverse rivals: each selected target start against all 99 other ends
+R target=01 rank=01 source=33 overlap=3 shared=black,down,little
+R target=01 rank=02 source=63 overlap=3 shared=take,this,will
+R target=01 rank=03 source=08 overlap=2 shared=black,what
+R target=01 rank=04 source=12 overlap=2 shared=this,what
+R target=01 rank=05 source=15 overlap=2 shared=black,least
+R target=01 rank=06 source=16 overlap=2 shared=black,least
+R target=01 rank=07 source=25 overlap=2 shared=little,what
+R target=01 rank=08 source=39 overlap=2 shared=this,what
+R target=01 rank=09 source=42 overlap=2 shared=down,little
+R target=01 rank=10 source=44 overlap=2 shared=this,what
+R target=01 rank=11 source=45 overlap=2 shared=alone,down
+R target=01 rank=12 source=47 overlap=2 shared=little,what
+R target=01 rank=13 source=53 overlap=2 shared=call,what
+R target=01 rank=14 source=68 overlap=2 shared=little,this
+R target=01 rank=15 source=80 overlap=2 shared=take,this
+R target=01 rank=16 source=83 overlap=2 shared=little,what
+R target=01 rank=17 source=91 overlap=2 shared=take,this
+R target=01 rank=18 source=03 overlap=1 shared=what
+R target=01 rank=19 source=06 overlap=1 shared=down
+R target=01 rank=20 source=11 overlap=1 shared=happen
+R target=01 rank=21 source=13 overlap=1 shared=little
+R target=01 rank=22 source=17 overlap=1 shared=little
+R target=01 rank=23 source=18 overlap=1 shared=will
+R target=01 rank=24 source=22 overlap=1 shared=will
+R target=01 rank=25 source=23 overlap=1 shared=alone
+R target=01 rank=26 source=27 overlap=1 shared=little
+R target=01 rank=27 source=28 overlap=1 shared=call
+R target=01 rank=28 source=30 overlap=1 shared=this
+R target=01 rank=29 source=31 overlap=1 shared=this
+R target=01 rank=30 source=37 overlap=1 shared=table
+R target=01 rank=31 source=43 overlap=1 shared=what
+R target=01 rank=32 source=48 overlap=1 shared=call
+R target=01 rank=33 source=55 overlap=1 shared=this
+R target=01 rank=34 source=58 overlap=1 shared=little
+R target=01 rank=35 source=59 overlap=1 shared=account
+R target=01 rank=36 source=60 overlap=1 shared=down
+R target=01 rank=37 source=62 overlap=1 shared=take
+R target=01 rank=38 source=64 overlap=1 shared=give
+R target=01 rank=39 source=71 overlap=1 shared=will
+R target=01 rank=40 source=73 overlap=1 shared=little
+R target=01 rank=41 source=79 overlap=1 shared=little
+R target=01 rank=42 source=81 overlap=1 shared=what
+R target=01 rank=43 source=82 overlap=1 shared=down
+R target=01 rank=44 source=84 overlap=1 shared=what
+R target=01 rank=45 source=88 overlap=1 shared=little
+R target=01 rank=46 source=90 overlap=1 shared=will
+R target=01 rank=47 source=92 overlap=1 shared=least
+R target=01 rank=48 source=94 overlap=1 shared=little
+R target=01 rank=49 source=96 overlap=1 shared=this
+R target=01 rank=50 source=98 overlap=1 shared=whom
+R target=01 rank=51 source=02 overlap=0 shared=-
+R target=01 rank=52 source=04 overlap=0 shared=-
+R target=01 rank=53 source=05 overlap=0 shared=-
+R target=01 rank=54 source=07 overlap=0 shared=-
+R target=01 rank=55 source=09 overlap=0 shared=-
+R target=01 rank=56 source=10 overlap=0 shared=-
+R target=01 rank=57 source=14 overlap=0 shared=-
+R target=01 rank=58 source=19 overlap=0 shared=-
+R target=01 rank=59 source=20 overlap=0 shared=-
+R target=01 rank=60 source=21 overlap=0 shared=-
+R target=01 rank=61 source=24 overlap=0 shared=-
+R target=01 rank=62 source=26 overlap=0 shared=-
+R target=01 rank=63 source=29 overlap=0 shared=-
+R target=01 rank=64 source=32 overlap=0 shared=-
+R target=01 rank=65 source=34 overlap=0 shared=-
+R target=01 rank=66 source=35 overlap=0 shared=-
+R target=01 rank=67 source=36 overlap=0 shared=-
+R target=01 rank=68 source=38 overlap=0 shared=-
+R target=01 rank=69 source=40 overlap=0 shared=-
+R target=01 rank=70 source=41 overlap=0 shared=-
+R target=01 rank=71 source=46 overlap=0 shared=-
+R target=01 rank=72 source=49 overlap=0 shared=-
+R target=01 rank=73 source=50 overlap=0 shared=-
+R target=01 rank=74 source=51 overlap=0 shared=-
+R target=01 rank=75 source=52 overlap=0 shared=-
+R target=01 rank=76 source=54 overlap=0 shared=-
+R target=01 rank=77 source=56 overlap=0 shared=-
+R target=01 rank=78 source=57 overlap=0 shared=-
+R target=01 rank=79 source=61 overlap=0 shared=-
+R target=01 rank=80 source=65 overlap=0 shared=-
+R target=01 rank=81 source=66 overlap=0 shared=-
+R target=01 rank=82 source=67 overlap=0 shared=-
+R target=01 rank=83 source=69 overlap=0 shared=-
+R target=01 rank=84 source=70 overlap=0 shared=-
+R target=01 rank=85 source=72 overlap=0 shared=-
+R target=01 rank=86 source=74 overlap=0 shared=-
+R target=01 rank=87 source=75 overlap=0 shared=-
+R target=01 rank=88 source=76 overlap=0 shared=-
+R target=01 rank=89 source=77 overlap=0 shared=-
+R target=01 rank=90 source=78 overlap=0 shared=-
+R target=01 rank=91 source=85 overlap=0 shared=-
+R target=01 rank=92 source=86 overlap=0 shared=-
+R target=01 rank=93 source=87 overlap=0 shared=-
+R target=01 rank=94 source=89 overlap=0 shared=-
+R target=01 rank=95 source=93 overlap=0 shared=-
+R target=01 rank=96 source=95 overlap=0 shared=-
+R target=01 rank=97 source=97 overlap=0 shared=-
+R target=01 rank=98 source=99 overlap=0 shared=-
+R target=01 rank=99 source=100 overlap=0 shared=-
+R target=09 rank=01 source=02 overlap=4 shared=bell,most,that,would
+R target=09 rank=02 source=13 overlap=4 shared=from,knew,that,would
+R target=09 rank=03 source=19 overlap=3 shared=just,knew,that
+R target=09 rank=04 source=33 overlap=3 shared=knew,that,would
+R target=09 rank=05 source=48 overlap=3 shared=just,knew,that
+R target=09 rank=06 source=57 overlap=3 shared=just,knew,that
+R target=09 rank=07 source=83 overlap=3 shared=from,that,would
+R target=09 rank=08 source=05 overlap=2 shared=that,would
+R target=09 rank=09 source=12 overlap=2 shared=from,would
+R target=09 rank=10 source=28 overlap=2 shared=knew,would
+R target=09 rank=11 source=29 overlap=2 shared=knew,would
+R target=09 rank=12 source=36 overlap=2 shared=that,would
+R target=09 rank=13 source=37 overlap=2 shared=that,would
+R target=09 rank=14 source=44 overlap=2 shared=that,would
+R target=09 rank=15 source=47 overlap=2 shared=from,that
+R target=09 rank=16 source=52 overlap=2 shared=that,would
+R target=09 rank=17 source=56 overlap=2 shared=just,that
+R target=09 rank=18 source=62 overlap=2 shared=came,just
+R target=09 rank=19 source=64 overlap=2 shared=knew,that
+R target=09 rank=20 source=65 overlap=2 shared=knew,that
+R target=09 rank=21 source=70 overlap=2 shared=that,would
+R target=09 rank=22 source=74 overlap=2 shared=came,from
+R target=09 rank=23 source=75 overlap=2 shared=that,would
+R target=09 rank=24 source=76 overlap=2 shared=that,would
+R target=09 rank=25 source=78 overlap=2 shared=that,would
+R target=09 rank=26 source=84 overlap=2 shared=that,would
+R target=09 rank=27 source=87 overlap=2 shared=hand,that
+R target=09 rank=28 source=88 overlap=2 shared=knew,that
+R target=09 rank=29 source=91 overlap=2 shared=that,would
+R target=09 rank=30 source=95 overlap=2 shared=from,that
+R target=09 rank=31 source=01 overlap=1 shared=that
+R target=09 rank=32 source=03 overlap=1 shared=that
+R target=09 rank=33 source=06 overlap=1 shared=bell
+R target=09 rank=34 source=07 overlap=1 shared=from
+R target=09 rank=35 source=08 overlap=1 shared=that
+R target=09 rank=36 source=10 overlap=1 shared=that
+R target=09 rank=37 source=11 overlap=1 shared=that
+R target=09 rank=38 source=14 overlap=1 shared=that
+R target=09 rank=39 source=15 overlap=1 shared=that
+R target=09 rank=40 source=16 overlap=1 shared=that
+R target=09 rank=41 source=18 overlap=1 shared=just
+R target=09 rank=42 source=21 overlap=1 shared=that
+R target=09 rank=43 source=22 overlap=1 shared=that
+R target=09 rank=44 source=25 overlap=1 shared=that
+R target=09 rank=45 source=26 overlap=1 shared=would
+R target=09 rank=46 source=31 overlap=1 shared=would
+R target=09 rank=47 source=39 overlap=1 shared=that
+R target=09 rank=48 source=46 overlap=1 shared=that
+R target=09 rank=49 source=51 overlap=1 shared=from
+R target=09 rank=50 source=53 overlap=1 shared=that
+R target=09 rank=51 source=54 overlap=1 shared=would
+R target=09 rank=52 source=55 overlap=1 shared=that
+R target=09 rank=53 source=58 overlap=1 shared=came
+R target=09 rank=54 source=59 overlap=1 shared=that
+R target=09 rank=55 source=60 overlap=1 shared=from
+R target=09 rank=56 source=63 overlap=1 shared=that
+R target=09 rank=57 source=66 overlap=1 shared=that
+R target=09 rank=58 source=68 overlap=1 shared=that
+R target=09 rank=59 source=69 overlap=1 shared=most
+R target=09 rank=60 source=71 overlap=1 shared=from
+R target=09 rank=61 source=72 overlap=1 shared=that
+R target=09 rank=62 source=77 overlap=1 shared=that
+R target=09 rank=63 source=81 overlap=1 shared=that
+R target=09 rank=64 source=82 overlap=1 shared=knew
+R target=09 rank=65 source=85 overlap=1 shared=from
+R target=09 rank=66 source=86 overlap=1 shared=would
+R target=09 rank=67 source=89 overlap=1 shared=that
+R target=09 rank=68 source=90 overlap=1 shared=would
+R target=09 rank=69 source=93 overlap=1 shared=that
+R target=09 rank=70 source=96 overlap=1 shared=that
+R target=09 rank=71 source=98 overlap=1 shared=that
+R target=09 rank=72 source=99 overlap=1 shared=that
+R target=09 rank=73 source=100 overlap=1 shared=hand
+R target=09 rank=74 source=04 overlap=0 shared=-
+R target=09 rank=75 source=17 overlap=0 shared=-
+R target=09 rank=76 source=20 overlap=0 shared=-
+R target=09 rank=77 source=23 overlap=0 shared=-
+R target=09 rank=78 source=24 overlap=0 shared=-
+R target=09 rank=79 source=27 overlap=0 shared=-
+R target=09 rank=80 source=30 overlap=0 shared=-
+R target=09 rank=81 source=32 overlap=0 shared=-
+R target=09 rank=82 source=34 overlap=0 shared=-
+R target=09 rank=83 source=35 overlap=0 shared=-
+R target=09 rank=84 source=38 overlap=0 shared=-
+R target=09 rank=85 source=40 overlap=0 shared=-
+R target=09 rank=86 source=41 overlap=0 shared=-
+R target=09 rank=87 source=42 overlap=0 shared=-
+R target=09 rank=88 source=43 overlap=0 shared=-
+R target=09 rank=89 source=45 overlap=0 shared=-
+R target=09 rank=90 source=49 overlap=0 shared=-
+R target=09 rank=91 source=50 overlap=0 shared=-
+R target=09 rank=92 source=61 overlap=0 shared=-
+R target=09 rank=93 source=67 overlap=0 shared=-
+R target=09 rank=94 source=73 overlap=0 shared=-
+R target=09 rank=95 source=79 overlap=0 shared=-
+R target=09 rank=96 source=80 overlap=0 shared=-
+R target=09 rank=97 source=92 overlap=0 shared=-
+R target=09 rank=98 source=94 overlap=0 shared=-
+R target=09 rank=99 source=97 overlap=0 shared=-
+R target=27 rank=01 source=69 overlap=3 shared=death,every,seen
+R target=27 rank=02 source=06 overlap=1 shared=house
+R target=27 rank=03 source=08 overlap=1 shared=through
+R target=27 rank=04 source=18 overlap=1 shared=every
+R target=27 rank=05 source=30 overlap=1 shared=death
+R target=27 rank=06 source=33 overlap=1 shared=seen
+R target=27 rank=07 source=42 overlap=1 shared=after
+R target=27 rank=08 source=45 overlap=1 shared=many
+R target=27 rank=09 source=46 overlap=1 shared=visited
+R target=27 rank=10 source=52 overlap=1 shared=after
+R target=27 rank=11 source=62 overlap=1 shared=night
+R target=27 rank=12 source=75 overlap=1 shared=after
+R target=27 rank=13 source=83 overlap=1 shared=night
+R target=27 rank=14 source=86 overlap=1 shared=quiet
+R target=27 rank=15 source=87 overlap=1 shared=funny
+R target=27 rank=16 source=96 overlap=1 shared=night
+R target=27 rank=17 source=01 overlap=0 shared=-
+R target=27 rank=18 source=02 overlap=0 shared=-
+R target=27 rank=19 source=03 overlap=0 shared=-
+R target=27 rank=20 source=04 overlap=0 shared=-
+R target=27 rank=21 source=05 overlap=0 shared=-
+R target=27 rank=22 source=07 overlap=0 shared=-
+R target=27 rank=23 source=09 overlap=0 shared=-
+R target=27 rank=24 source=10 overlap=0 shared=-
+R target=27 rank=25 source=11 overlap=0 shared=-
+R target=27 rank=26 source=12 overlap=0 shared=-
+R target=27 rank=27 source=13 overlap=0 shared=-
+R target=27 rank=28 source=14 overlap=0 shared=-
+R target=27 rank=29 source=15 overlap=0 shared=-
+R target=27 rank=30 source=16 overlap=0 shared=-
+R target=27 rank=31 source=17 overlap=0 shared=-
+R target=27 rank=32 source=19 overlap=0 shared=-
+R target=27 rank=33 source=20 overlap=0 shared=-
+R target=27 rank=34 source=21 overlap=0 shared=-
+R target=27 rank=35 source=22 overlap=0 shared=-
+R target=27 rank=36 source=23 overlap=0 shared=-
+R target=27 rank=37 source=24 overlap=0 shared=-
+R target=27 rank=38 source=25 overlap=0 shared=-
+R target=27 rank=39 source=26 overlap=0 shared=-
+R target=27 rank=40 source=28 overlap=0 shared=-
+R target=27 rank=41 source=29 overlap=0 shared=-
+R target=27 rank=42 source=31 overlap=0 shared=-
+R target=27 rank=43 source=32 overlap=0 shared=-
+R target=27 rank=44 source=34 overlap=0 shared=-
+R target=27 rank=45 source=35 overlap=0 shared=-
+R target=27 rank=46 source=36 overlap=0 shared=-
+R target=27 rank=47 source=37 overlap=0 shared=-
+R target=27 rank=48 source=38 overlap=0 shared=-
+R target=27 rank=49 source=39 overlap=0 shared=-
+R target=27 rank=50 source=40 overlap=0 shared=-
+R target=27 rank=51 source=41 overlap=0 shared=-
+R target=27 rank=52 source=43 overlap=0 shared=-
+R target=27 rank=53 source=44 overlap=0 shared=-
+R target=27 rank=54 source=47 overlap=0 shared=-
+R target=27 rank=55 source=48 overlap=0 shared=-
+R target=27 rank=56 source=49 overlap=0 shared=-
+R target=27 rank=57 source=50 overlap=0 shared=-
+R target=27 rank=58 source=51 overlap=0 shared=-
+R target=27 rank=59 source=53 overlap=0 shared=-
+R target=27 rank=60 source=54 overlap=0 shared=-
+R target=27 rank=61 source=55 overlap=0 shared=-
+R target=27 rank=62 source=56 overlap=0 shared=-
+R target=27 rank=63 source=57 overlap=0 shared=-
+R target=27 rank=64 source=58 overlap=0 shared=-
+R target=27 rank=65 source=59 overlap=0 shared=-
+R target=27 rank=66 source=60 overlap=0 shared=-
+R target=27 rank=67 source=61 overlap=0 shared=-
+R target=27 rank=68 source=63 overlap=0 shared=-
+R target=27 rank=69 source=64 overlap=0 shared=-
+R target=27 rank=70 source=65 overlap=0 shared=-
+R target=27 rank=71 source=66 overlap=0 shared=-
+R target=27 rank=72 source=67 overlap=0 shared=-
+R target=27 rank=73 source=68 overlap=0 shared=-
+R target=27 rank=74 source=70 overlap=0 shared=-
+R target=27 rank=75 source=71 overlap=0 shared=-
+R target=27 rank=76 source=72 overlap=0 shared=-
+R target=27 rank=77 source=73 overlap=0 shared=-
+R target=27 rank=78 source=74 overlap=0 shared=-
+R target=27 rank=79 source=76 overlap=0 shared=-
+R target=27 rank=80 source=77 overlap=0 shared=-
+R target=27 rank=81 source=78 overlap=0 shared=-
+R target=27 rank=82 source=79 overlap=0 shared=-
+R target=27 rank=83 source=80 overlap=0 shared=-
+R target=27 rank=84 source=81 overlap=0 shared=-
+R target=27 rank=85 source=82 overlap=0 shared=-
+R target=27 rank=86 source=84 overlap=0 shared=-
+R target=27 rank=87 source=85 overlap=0 shared=-
+R target=27 rank=88 source=88 overlap=0 shared=-
+R target=27 rank=89 source=89 overlap=0 shared=-
+R target=27 rank=90 source=90 overlap=0 shared=-
+R target=27 rank=91 source=91 overlap=0 shared=-
+R target=27 rank=92 source=92 overlap=0 shared=-
+R target=27 rank=93 source=93 overlap=0 shared=-
+R target=27 rank=94 source=94 overlap=0 shared=-
+R target=27 rank=95 source=95 overlap=0 shared=-
+R target=27 rank=96 source=97 overlap=0 shared=-
+R target=27 rank=97 source=98 overlap=0 shared=-
+R target=27 rank=98 source=99 overlap=0 shared=-
+R target=27 rank=99 source=100 overlap=0 shared=-
+R target=37 rank=01 source=05 overlap=5 shared=about,really,something,that,would
+R target=37 rank=02 source=68 overlap=5 shared=about,course,that,thing,this
+R target=37 rank=03 source=91 overlap=5 shared=about,have,that,this,would
+R target=37 rank=04 source=13 overlap=4 shared=course,have,that,would
+R target=37 rank=05 source=26 overlap=4 shared=about,course,thing,would
+R target=37 rank=06 source=76 overlap=4 shared=have,that,thing,would
+R target=37 rank=07 source=78 overlap=4 shared=have,that,them,would
+R target=37 rank=08 source=83 overlap=4 shared=about,that,their,would
+R target=37 rank=09 source=99 overlap=4 shared=course,have,that,time
+R target=37 rank=10 source=18 overlap=3 shared=course,have,really
+R target=37 rank=11 source=19 overlap=3 shared=something,that,thing
+R target=37 rank=12 source=31 overlap=3 shared=business,this,would
+R target=37 rank=13 source=33 overlap=3 shared=seen,that,would
+R target=37 rank=14 source=39 overlap=3 shared=that,them,this
+R target=37 rank=15 source=44 overlap=3 shared=that,this,would
+R target=37 rank=16 source=54 overlap=3 shared=have,thing,would
+R target=37 rank=17 source=63 overlap=3 shared=have,that,this
+R target=37 rank=18 source=79 overlap=3 shared=about,something,thing
+R target=37 rank=19 source=02 overlap=2 shared=that,would
+R target=37 rank=20 source=03 overlap=2 shared=have,that
+R target=37 rank=21 source=06 overlap=2 shared=course,have
+R target=37 rank=22 source=08 overlap=2 shared=that,thing
+R target=37 rank=23 source=10 overlap=2 shared=that,them
+R target=37 rank=24 source=12 overlap=2 shared=this,would
+R target=37 rank=25 source=16 overlap=2 shared=that,them
+R target=37 rank=26 source=21 overlap=2 shared=about,that
+R target=37 rank=27 source=28 overlap=2 shared=business,would
+R target=37 rank=28 source=30 overlap=2 shared=death,this
+R target=37 rank=29 source=32 overlap=2 shared=about,something
+R target=37 rank=30 source=36 overlap=2 shared=that,would
+R target=37 rank=31 source=38 overlap=2 shared=about,something
+R target=37 rank=32 source=46 overlap=2 shared=that,time
+R target=37 rank=33 source=48 overlap=2 shared=about,that
+R target=37 rank=34 source=52 overlap=2 shared=that,would
+R target=37 rank=35 source=53 overlap=2 shared=that,them
+R target=37 rank=36 source=55 overlap=2 shared=that,this
+R target=37 rank=37 source=57 overlap=2 shared=about,that
+R target=37 rank=38 source=59 overlap=2 shared=about,that
+R target=37 rank=39 source=61 overlap=2 shared=about,really
+R target=37 rank=40 source=64 overlap=2 shared=about,that
+R target=37 rank=41 source=69 overlap=2 shared=death,seen
+R target=37 rank=42 source=70 overlap=2 shared=that,would
+R target=37 rank=43 source=75 overlap=2 shared=that,would
+R target=37 rank=44 source=84 overlap=2 shared=that,would
+R target=37 rank=45 source=85 overlap=2 shared=have,thing
+R target=37 rank=46 source=86 overlap=2 shared=have,would
+R target=37 rank=47 source=87 overlap=2 shared=really,that
+R target=37 rank=48 source=88 overlap=2 shared=about,that
+R target=37 rank=49 source=89 overlap=2 shared=beneath,that
+R target=37 rank=50 source=96 overlap=2 shared=that,this
+R target=37 rank=51 source=100 overlap=2 shared=about,time
+R target=37 rank=52 source=01 overlap=1 shared=that
+R target=37 rank=53 source=11 overlap=1 shared=that
+R target=37 rank=54 source=14 overlap=1 shared=that
+R target=37 rank=55 source=15 overlap=1 shared=that
+R target=37 rank=56 source=20 overlap=1 shared=have
+R target=37 rank=57 source=22 overlap=1 shared=that
+R target=37 rank=58 source=24 overlap=1 shared=them
+R target=37 rank=59 source=25 overlap=1 shared=that
+R target=37 rank=60 source=29 overlap=1 shared=would
+R target=37 rank=61 source=35 overlap=1 shared=time
+R target=37 rank=62 source=40 overlap=1 shared=long
+R target=37 rank=63 source=47 overlap=1 shared=that
+R target=37 rank=64 source=50 overlap=1 shared=have
+R target=37 rank=65 source=56 overlap=1 shared=that
+R target=37 rank=66 source=58 overlap=1 shared=about
+R target=37 rank=67 source=62 overlap=1 shared=about
+R target=37 rank=68 source=65 overlap=1 shared=that
+R target=37 rank=69 source=66 overlap=1 shared=that
+R target=37 rank=70 source=72 overlap=1 shared=that
+R target=37 rank=71 source=77 overlap=1 shared=that
+R target=37 rank=72 source=80 overlap=1 shared=this
+R target=37 rank=73 source=81 overlap=1 shared=that
+R target=37 rank=74 source=90 overlap=1 shared=would
+R target=37 rank=75 source=93 overlap=1 shared=that
+R target=37 rank=76 source=94 overlap=1 shared=really
+R target=37 rank=77 source=95 overlap=1 shared=that
+R target=37 rank=78 source=98 overlap=1 shared=that
+R target=37 rank=79 source=04 overlap=0 shared=-
+R target=37 rank=80 source=07 overlap=0 shared=-
+R target=37 rank=81 source=09 overlap=0 shared=-
+R target=37 rank=82 source=17 overlap=0 shared=-
+R target=37 rank=83 source=23 overlap=0 shared=-
+R target=37 rank=84 source=27 overlap=0 shared=-
+R target=37 rank=85 source=34 overlap=0 shared=-
+R target=37 rank=86 source=41 overlap=0 shared=-
+R target=37 rank=87 source=42 overlap=0 shared=-
+R target=37 rank=88 source=43 overlap=0 shared=-
+R target=37 rank=89 source=45 overlap=0 shared=-
+R target=37 rank=90 source=49 overlap=0 shared=-
+R target=37 rank=91 source=51 overlap=0 shared=-
+R target=37 rank=92 source=60 overlap=0 shared=-
+R target=37 rank=93 source=67 overlap=0 shared=-
+R target=37 rank=94 source=71 overlap=0 shared=-
+R target=37 rank=95 source=73 overlap=0 shared=-
+R target=37 rank=96 source=74 overlap=0 shared=-
+R target=37 rank=97 source=82 overlap=0 shared=-
+R target=37 rank=98 source=92 overlap=0 shared=-
+R target=37 rank=99 source=97 overlap=0 shared=-
+R target=63 rank=01 source=68 overlap=5 shared=last,like,little,this,with
+R target=63 rank=02 source=39 overlap=3 shared=last,this,with
+R target=63 rank=03 source=47 overlap=3 shared=like,little,supreme
+R target=63 rank=04 source=14 overlap=2 shared=fairy,with
+R target=63 rank=05 source=17 overlap=2 shared=like,little
+R target=63 rank=06 source=21 overlap=2 shared=last,with
+R target=63 rank=07 source=30 overlap=2 shared=this,with
+R target=63 rank=08 source=31 overlap=2 shared=this,with
+R target=63 rank=09 source=33 overlap=2 shared=like,little
+R target=63 rank=10 source=42 overlap=2 shared=little,with
+R target=63 rank=11 source=50 overlap=2 shared=last,like
+R target=63 rank=12 source=51 overlap=2 shared=like,with
+R target=63 rank=13 source=65 overlap=2 shared=even,like
+R target=63 rank=14 source=73 overlap=2 shared=little,with
+R target=63 rank=15 source=74 overlap=2 shared=like,with
+R target=63 rank=16 source=79 overlap=2 shared=hair,little
+R target=63 rank=17 source=80 overlap=2 shared=this,with
+R target=63 rank=18 source=83 overlap=2 shared=little,with
+R target=63 rank=19 source=86 overlap=2 shared=thinking,with
+R target=63 rank=20 source=91 overlap=2 shared=this,with
+R target=63 rank=21 source=92 overlap=2 shared=hair,with
+R target=63 rank=22 source=94 overlap=2 shared=like,little
+R target=63 rank=23 source=98 overlap=2 shared=like,with
+R target=63 rank=24 source=02 overlap=1 shared=like
+R target=63 rank=25 source=04 overlap=1 shared=with
+R target=63 rank=26 source=06 overlap=1 shared=with
+R target=63 rank=27 source=11 overlap=1 shared=with
+R target=63 rank=28 source=12 overlap=1 shared=this
+R target=63 rank=29 source=13 overlap=1 shared=little
+R target=63 rank=30 source=18 overlap=1 shared=like
+R target=63 rank=31 source=22 overlap=1 shared=with
+R target=63 rank=32 source=24 overlap=1 shared=with
+R target=63 rank=33 source=25 overlap=1 shared=little
+R target=63 rank=34 source=27 overlap=1 shared=little
+R target=63 rank=35 source=32 overlap=1 shared=like
+R target=63 rank=36 source=34 overlap=1 shared=even
+R target=63 rank=37 source=37 overlap=1 shared=with
+R target=63 rank=38 source=38 overlap=1 shared=with
+R target=63 rank=39 source=41 overlap=1 shared=with
+R target=63 rank=40 source=44 overlap=1 shared=this
+R target=63 rank=41 source=45 overlap=1 shared=with
+R target=63 rank=42 source=52 overlap=1 shared=even
+R target=63 rank=43 source=55 overlap=1 shared=this
+R target=63 rank=44 source=56 overlap=1 shared=like
+R target=63 rank=45 source=58 overlap=1 shared=little
+R target=63 rank=46 source=59 overlap=1 shared=with
+R target=63 rank=47 source=62 overlap=1 shared=even
+R target=63 rank=48 source=64 overlap=1 shared=with
+R target=63 rank=49 source=66 overlap=1 shared=with
+R target=63 rank=50 source=71 overlap=1 shared=help
+R target=63 rank=51 source=78 overlap=1 shared=with
+R target=63 rank=52 source=81 overlap=1 shared=like
+R target=63 rank=53 source=82 overlap=1 shared=with
+R target=63 rank=54 source=84 overlap=1 shared=like
+R target=63 rank=55 source=88 overlap=1 shared=little
+R target=63 rank=56 source=89 overlap=1 shared=with
+R target=63 rank=57 source=95 overlap=1 shared=with
+R target=63 rank=58 source=96 overlap=1 shared=this
+R target=63 rank=59 source=97 overlap=1 shared=thinking
+R target=63 rank=60 source=100 overlap=1 shared=last
+R target=63 rank=61 source=01 overlap=0 shared=-
+R target=63 rank=62 source=03 overlap=0 shared=-
+R target=63 rank=63 source=05 overlap=0 shared=-
+R target=63 rank=64 source=07 overlap=0 shared=-
+R target=63 rank=65 source=08 overlap=0 shared=-
+R target=63 rank=66 source=09 overlap=0 shared=-
+R target=63 rank=67 source=10 overlap=0 shared=-
+R target=63 rank=68 source=15 overlap=0 shared=-
+R target=63 rank=69 source=16 overlap=0 shared=-
+R target=63 rank=70 source=19 overlap=0 shared=-
+R target=63 rank=71 source=20 overlap=0 shared=-
+R target=63 rank=72 source=23 overlap=0 shared=-
+R target=63 rank=73 source=26 overlap=0 shared=-
+R target=63 rank=74 source=28 overlap=0 shared=-
+R target=63 rank=75 source=29 overlap=0 shared=-
+R target=63 rank=76 source=35 overlap=0 shared=-
+R target=63 rank=77 source=36 overlap=0 shared=-
+R target=63 rank=78 source=40 overlap=0 shared=-
+R target=63 rank=79 source=43 overlap=0 shared=-
+R target=63 rank=80 source=46 overlap=0 shared=-
+R target=63 rank=81 source=48 overlap=0 shared=-
+R target=63 rank=82 source=49 overlap=0 shared=-
+R target=63 rank=83 source=53 overlap=0 shared=-
+R target=63 rank=84 source=54 overlap=0 shared=-
+R target=63 rank=85 source=57 overlap=0 shared=-
+R target=63 rank=86 source=60 overlap=0 shared=-
+R target=63 rank=87 source=61 overlap=0 shared=-
+R target=63 rank=88 source=67 overlap=0 shared=-
+R target=63 rank=89 source=69 overlap=0 shared=-
+R target=63 rank=90 source=70 overlap=0 shared=-
+R target=63 rank=91 source=72 overlap=0 shared=-
+R target=63 rank=92 source=75 overlap=0 shared=-
+R target=63 rank=93 source=76 overlap=0 shared=-
+R target=63 rank=94 source=77 overlap=0 shared=-
+R target=63 rank=95 source=85 overlap=0 shared=-
+R target=63 rank=96 source=87 overlap=0 shared=-
+R target=63 rank=97 source=90 overlap=0 shared=-
+R target=63 rank=98 source=93 overlap=0 shared=-
+R target=63 rank=99 source=99 overlap=0 shared=-
+R target=67 rank=01 source=06 overlap=3 shared=head,place,with
+R target=67 rank=02 source=22 overlap=2 shared=first,with
+R target=67 rank=03 source=30 overlap=2 shared=blink,with
+R target=67 rank=04 source=31 overlap=2 shared=head,with
+R target=67 rank=05 source=38 overlap=2 shared=light,with
+R target=67 rank=06 source=66 overlap=2 shared=place,with
+R target=67 rank=07 source=72 overlap=2 shared=called,first
+R target=67 rank=08 source=73 overlap=2 shared=place,with
+R target=67 rank=09 source=82 overlap=2 shared=head,with
+R target=67 rank=10 source=89 overlap=2 shared=light,with
+R target=67 rank=11 source=01 overlap=1 shared=head
+R target=67 rank=12 source=04 overlap=1 shared=with
+R target=67 rank=13 source=05 overlap=1 shared=took
+R target=67 rank=14 source=10 overlap=1 shared=called
+R target=67 rank=15 source=11 overlap=1 shared=with
+R target=67 rank=16 source=13 overlap=1 shared=place
+R target=67 rank=17 source=14 overlap=1 shared=with
+R target=67 rank=18 source=16 overlap=1 shared=called
+R target=67 rank=19 source=21 overlap=1 shared=with
+R target=67 rank=20 source=23 overlap=1 shared=first
+R target=67 rank=21 source=24 overlap=1 shared=with
+R target=67 rank=22 source=37 overlap=1 shared=with
+R target=67 rank=23 source=39 overlap=1 shared=with
+R target=67 rank=24 source=41 overlap=1 shared=with
+R target=67 rank=25 source=42 overlap=1 shared=with
+R target=67 rank=26 source=45 overlap=1 shared=with
+R target=67 rank=27 source=46 overlap=1 shared=first
+R target=67 rank=28 source=51 overlap=1 shared=with
+R target=67 rank=29 source=52 overlap=1 shared=first
+R target=67 rank=30 source=59 overlap=1 shared=with
+R target=67 rank=31 source=64 overlap=1 shared=with
+R target=67 rank=32 source=68 overlap=1 shared=with
+R target=67 rank=33 source=74 overlap=1 shared=with
+R target=67 rank=34 source=77 overlap=1 shared=place
+R target=67 rank=35 source=78 overlap=1 shared=with
+R target=67 rank=36 source=80 overlap=1 shared=with
+R target=67 rank=37 source=83 overlap=1 shared=with
+R target=67 rank=38 source=86 overlap=1 shared=with
+R target=67 rank=39 source=91 overlap=1 shared=with
+R target=67 rank=40 source=92 overlap=1 shared=with
+R target=67 rank=41 source=95 overlap=1 shared=with
+R target=67 rank=42 source=98 overlap=1 shared=with
+R target=67 rank=43 source=100 overlap=1 shared=first
+R target=67 rank=44 source=02 overlap=0 shared=-
+R target=67 rank=45 source=03 overlap=0 shared=-
+R target=67 rank=46 source=07 overlap=0 shared=-
+R target=67 rank=47 source=08 overlap=0 shared=-
+R target=67 rank=48 source=09 overlap=0 shared=-
+R target=67 rank=49 source=12 overlap=0 shared=-
+R target=67 rank=50 source=15 overlap=0 shared=-
+R target=67 rank=51 source=17 overlap=0 shared=-
+R target=67 rank=52 source=18 overlap=0 shared=-
+R target=67 rank=53 source=19 overlap=0 shared=-
+R target=67 rank=54 source=20 overlap=0 shared=-
+R target=67 rank=55 source=25 overlap=0 shared=-
+R target=67 rank=56 source=26 overlap=0 shared=-
+R target=67 rank=57 source=27 overlap=0 shared=-
+R target=67 rank=58 source=28 overlap=0 shared=-
+R target=67 rank=59 source=29 overlap=0 shared=-
+R target=67 rank=60 source=32 overlap=0 shared=-
+R target=67 rank=61 source=33 overlap=0 shared=-
+R target=67 rank=62 source=34 overlap=0 shared=-
+R target=67 rank=63 source=35 overlap=0 shared=-
+R target=67 rank=64 source=36 overlap=0 shared=-
+R target=67 rank=65 source=40 overlap=0 shared=-
+R target=67 rank=66 source=43 overlap=0 shared=-
+R target=67 rank=67 source=44 overlap=0 shared=-
+R target=67 rank=68 source=47 overlap=0 shared=-
+R target=67 rank=69 source=48 overlap=0 shared=-
+R target=67 rank=70 source=49 overlap=0 shared=-
+R target=67 rank=71 source=50 overlap=0 shared=-
+R target=67 rank=72 source=53 overlap=0 shared=-
+R target=67 rank=73 source=54 overlap=0 shared=-
+R target=67 rank=74 source=55 overlap=0 shared=-
+R target=67 rank=75 source=56 overlap=0 shared=-
+R target=67 rank=76 source=57 overlap=0 shared=-
+R target=67 rank=77 source=58 overlap=0 shared=-
+R target=67 rank=78 source=60 overlap=0 shared=-
+R target=67 rank=79 source=61 overlap=0 shared=-
+R target=67 rank=80 source=62 overlap=0 shared=-
+R target=67 rank=81 source=63 overlap=0 shared=-
+R target=67 rank=82 source=65 overlap=0 shared=-
+R target=67 rank=83 source=69 overlap=0 shared=-
+R target=67 rank=84 source=70 overlap=0 shared=-
+R target=67 rank=85 source=71 overlap=0 shared=-
+R target=67 rank=86 source=75 overlap=0 shared=-
+R target=67 rank=87 source=76 overlap=0 shared=-
+R target=67 rank=88 source=79 overlap=0 shared=-
+R target=67 rank=89 source=81 overlap=0 shared=-
+R target=67 rank=90 source=84 overlap=0 shared=-
+R target=67 rank=91 source=85 overlap=0 shared=-
+R target=67 rank=92 source=87 overlap=0 shared=-
+R target=67 rank=93 source=88 overlap=0 shared=-
+R target=67 rank=94 source=90 overlap=0 shared=-
+R target=67 rank=95 source=93 overlap=0 shared=-
+R target=67 rank=96 source=94 overlap=0 shared=-
+R target=67 rank=97 source=96 overlap=0 shared=-
+R target=67 rank=98 source=97 overlap=0 shared=-
+R target=67 rank=99 source=99 overlap=0 shared=-
+R target=68 rank=01 source=14 overlap=3 shared=buttered,that,with
+R target=68 rank=02 source=18 overlap=3 shared=just,like,look
+R target=68 rank=03 source=56 overlap=3 shared=just,like,that
+R target=68 rank=04 source=98 overlap=3 shared=like,that,with
+R target=68 rank=05 source=02 overlap=2 shared=like,that
+R target=68 rank=06 source=11 overlap=2 shared=that,with
+R target=68 rank=07 source=13 overlap=2 shared=here,that
+R target=68 rank=08 source=16 overlap=2 shared=back,that
+R target=68 rank=09 source=19 overlap=2 shared=just,that
+R target=68 rank=10 source=21 overlap=2 shared=that,with
+R target=68 rank=11 source=22 overlap=2 shared=that,with
+R target=68 rank=12 source=33 overlap=2 shared=like,that
+R target=68 rank=13 source=37 overlap=2 shared=that,with
+R target=68 rank=14 source=39 overlap=2 shared=that,with
+R target=68 rank=15 source=47 overlap=2 shared=like,that
+R target=68 rank=16 source=48 overlap=2 shared=just,that
+R target=68 rank=17 source=51 overlap=2 shared=like,with
+R target=68 rank=18 source=52 overlap=2 shared=that,young
+R target=68 rank=19 source=57 overlap=2 shared=just,that
+R target=68 rank=20 source=59 overlap=2 shared=that,with
+R target=68 rank=21 source=64 overlap=2 shared=that,with
+R target=68 rank=22 source=65 overlap=2 shared=like,that
+R target=68 rank=23 source=66 overlap=2 shared=that,with
+R target=68 rank=24 source=74 overlap=2 shared=like,with
+R target=68 rank=25 source=78 overlap=2 shared=that,with
+R target=68 rank=26 source=81 overlap=2 shared=like,that
+R target=68 rank=27 source=83 overlap=2 shared=that,with
+R target=68 rank=28 source=84 overlap=2 shared=like,that
+R target=68 rank=29 source=89 overlap=2 shared=that,with
+R target=68 rank=30 source=91 overlap=2 shared=that,with
+R target=68 rank=31 source=95 overlap=2 shared=that,with
+R target=68 rank=32 source=96 overlap=2 shared=back,that
+R target=68 rank=33 source=01 overlap=1 shared=that
+R target=68 rank=34 source=03 overlap=1 shared=that
+R target=68 rank=35 source=04 overlap=1 shared=with
+R target=68 rank=36 source=05 overlap=1 shared=that
+R target=68 rank=37 source=06 overlap=1 shared=with
+R target=68 rank=38 source=08 overlap=1 shared=that
+R target=68 rank=39 source=10 overlap=1 shared=that
+R target=68 rank=40 source=15 overlap=1 shared=that
+R target=68 rank=41 source=17 overlap=1 shared=like
+R target=68 rank=42 source=24 overlap=1 shared=with
+R target=68 rank=43 source=25 overlap=1 shared=that
+R target=68 rank=44 source=26 overlap=1 shared=supposed
+R target=68 rank=45 source=28 overlap=1 shared=supposed
+R target=68 rank=46 source=30 overlap=1 shared=with
+R target=68 rank=47 source=31 overlap=1 shared=with
+R target=68 rank=48 source=32 overlap=1 shared=like
+R target=68 rank=49 source=35 overlap=1 shared=here
+R target=68 rank=50 source=36 overlap=1 shared=that
+R target=68 rank=51 source=38 overlap=1 shared=with
+R target=68 rank=52 source=41 overlap=1 shared=with
+R target=68 rank=53 source=42 overlap=1 shared=with
+R target=68 rank=54 source=44 overlap=1 shared=that
+R target=68 rank=55 source=45 overlap=1 shared=with
+R target=68 rank=56 source=46 overlap=1 shared=that
+R target=68 rank=57 source=50 overlap=1 shared=like
+R target=68 rank=58 source=53 overlap=1 shared=that
+R target=68 rank=59 source=55 overlap=1 shared=that
+R target=68 rank=60 source=62 overlap=1 shared=just
+R target=68 rank=61 source=63 overlap=1 shared=that
+R target=68 rank=62 source=70 overlap=1 shared=that
+R target=68 rank=63 source=71 overlap=1 shared=young
+R target=68 rank=64 source=72 overlap=1 shared=that
+R target=68 rank=65 source=73 overlap=1 shared=with
+R target=68 rank=66 source=75 overlap=1 shared=that
+R target=68 rank=67 source=76 overlap=1 shared=that
+R target=68 rank=68 source=77 overlap=1 shared=that
+R target=68 rank=69 source=80 overlap=1 shared=with
+R target=68 rank=70 source=82 overlap=1 shared=with
+R target=68 rank=71 source=86 overlap=1 shared=with
+R target=68 rank=72 source=87 overlap=1 shared=that
+R target=68 rank=73 source=88 overlap=1 shared=that
+R target=68 rank=74 source=92 overlap=1 shared=with
+R target=68 rank=75 source=93 overlap=1 shared=that
+R target=68 rank=76 source=94 overlap=1 shared=like
+R target=68 rank=77 source=99 overlap=1 shared=that
+R target=68 rank=78 source=100 overlap=1 shared=here
+R target=68 rank=79 source=07 overlap=0 shared=-
+R target=68 rank=80 source=09 overlap=0 shared=-
+R target=68 rank=81 source=12 overlap=0 shared=-
+R target=68 rank=82 source=20 overlap=0 shared=-
+R target=68 rank=83 source=23 overlap=0 shared=-
+R target=68 rank=84 source=27 overlap=0 shared=-
+R target=68 rank=85 source=29 overlap=0 shared=-
+R target=68 rank=86 source=34 overlap=0 shared=-
+R target=68 rank=87 source=40 overlap=0 shared=-
+R target=68 rank=88 source=43 overlap=0 shared=-
+R target=68 rank=89 source=49 overlap=0 shared=-
+R target=68 rank=90 source=54 overlap=0 shared=-
+R target=68 rank=91 source=58 overlap=0 shared=-
+R target=68 rank=92 source=60 overlap=0 shared=-
+R target=68 rank=93 source=61 overlap=0 shared=-
+R target=68 rank=94 source=67 overlap=0 shared=-
+R target=68 rank=95 source=69 overlap=0 shared=-
+R target=68 rank=96 source=79 overlap=0 shared=-
+R target=68 rank=97 source=85 overlap=0 shared=-
+R target=68 rank=98 source=90 overlap=0 shared=-
+R target=68 rank=99 source=97 overlap=0 shared=-
+R target=69 rank=01 source=37 overlap=4 shared=believe,know,that,with
+R target=69 rank=02 source=11 overlap=3 shared=that,when,with
+R target=69 rank=03 source=14 overlap=3 shared=that,when,with
+R target=69 rank=04 source=22 overlap=3 shared=that,when,with
+R target=69 rank=05 source=59 overlap=3 shared=must,that,with
+R target=69 rank=06 source=63 overlap=3 shared=must,never,that
+R target=69 rank=07 source=64 overlap=3 shared=never,that,with
+R target=69 rank=08 source=78 overlap=3 shared=must,that,with
+R target=69 rank=09 source=02 overlap=2 shared=most,that
+R target=69 rank=10 source=05 overlap=2 shared=know,that
+R target=69 rank=11 source=06 overlap=2 shared=when,with
+R target=69 rank=12 source=10 overlap=2 shared=never,that
+R target=69 rank=13 source=13 overlap=2 shared=never,that
+R target=69 rank=14 source=21 overlap=2 shared=that,with
+R target=69 rank=15 source=24 overlap=2 shared=dream,with
+R target=69 rank=16 source=28 overlap=2 shared=myself,never
+R target=69 rank=17 source=33 overlap=2 shared=never,that
+R target=69 rank=18 source=39 overlap=2 shared=that,with
+R target=69 rank=19 source=48 overlap=2 shared=that,when
+R target=69 rank=20 source=58 overlap=2 shared=came,when
+R target=69 rank=21 source=62 overlap=2 shared=came,myself
+R target=69 rank=22 source=66 overlap=2 shared=that,with
+R target=69 rank=23 source=68 overlap=2 shared=that,with
+R target=69 rank=24 source=70 overlap=2 shared=that,when
+R target=69 rank=25 source=74 overlap=2 shared=came,with
+R target=69 rank=26 source=76 overlap=2 shared=myself,that
+R target=69 rank=27 source=77 overlap=2 shared=never,that
+R target=69 rank=28 source=83 overlap=2 shared=that,with
+R target=69 rank=29 source=86 overlap=2 shared=myself,with
+R target=69 rank=30 source=87 overlap=2 shared=must,that
+R target=69 rank=31 source=88 overlap=2 shared=know,that
+R target=69 rank=32 source=89 overlap=2 shared=that,with
+R target=69 rank=33 source=90 overlap=2 shared=never,when
+R target=69 rank=34 source=91 overlap=2 shared=that,with
+R target=69 rank=35 source=93 overlap=2 shared=that,when
+R target=69 rank=36 source=95 overlap=2 shared=that,with
+R target=69 rank=37 source=98 overlap=2 shared=that,with
+R target=69 rank=38 source=01 overlap=1 shared=that
+R target=69 rank=39 source=03 overlap=1 shared=that
+R target=69 rank=40 source=04 overlap=1 shared=with
+R target=69 rank=41 source=08 overlap=1 shared=that
+R target=69 rank=42 source=09 overlap=1 shared=when
+R target=69 rank=43 source=15 overlap=1 shared=that
+R target=69 rank=44 source=16 overlap=1 shared=that
+R target=69 rank=45 source=18 overlap=1 shared=never
+R target=69 rank=46 source=19 overlap=1 shared=that
+R target=69 rank=47 source=23 overlap=1 shared=must
+R target=69 rank=48 source=25 overlap=1 shared=that
+R target=69 rank=49 source=27 overlap=1 shared=when
+R target=69 rank=50 source=29 overlap=1 shared=never
+R target=69 rank=51 source=30 overlap=1 shared=with
+R target=69 rank=52 source=31 overlap=1 shared=with
+R target=69 rank=53 source=32 overlap=1 shared=when
+R target=69 rank=54 source=34 overlap=1 shared=myself
+R target=69 rank=55 source=35 overlap=1 shared=myself
+R target=69 rank=56 source=36 overlap=1 shared=that
+R target=69 rank=57 source=38 overlap=1 shared=with
+R target=69 rank=58 source=40 overlap=1 shared=same
+R target=69 rank=59 source=41 overlap=1 shared=with
+R target=69 rank=60 source=42 overlap=1 shared=with
+R target=69 rank=61 source=43 overlap=1 shared=when
+R target=69 rank=62 source=44 overlap=1 shared=that
+R target=69 rank=63 source=45 overlap=1 shared=with
+R target=69 rank=64 source=46 overlap=1 shared=that
+R target=69 rank=65 source=47 overlap=1 shared=that
+R target=69 rank=66 source=51 overlap=1 shared=with
+R target=69 rank=67 source=52 overlap=1 shared=that
+R target=69 rank=68 source=53 overlap=1 shared=that
+R target=69 rank=69 source=54 overlap=1 shared=must
+R target=69 rank=70 source=55 overlap=1 shared=that
+R target=69 rank=71 source=56 overlap=1 shared=that
+R target=69 rank=72 source=57 overlap=1 shared=that
+R target=69 rank=73 source=65 overlap=1 shared=that
+R target=69 rank=74 source=71 overlap=1 shared=when
+R target=69 rank=75 source=72 overlap=1 shared=that
+R target=69 rank=76 source=73 overlap=1 shared=with
+R target=69 rank=77 source=75 overlap=1 shared=that
+R target=69 rank=78 source=80 overlap=1 shared=with
+R target=69 rank=79 source=81 overlap=1 shared=that
+R target=69 rank=80 source=82 overlap=1 shared=with
+R target=69 rank=81 source=84 overlap=1 shared=that
+R target=69 rank=82 source=92 overlap=1 shared=with
+R target=69 rank=83 source=96 overlap=1 shared=that
+R target=69 rank=84 source=97 overlap=1 shared=never
+R target=69 rank=85 source=99 overlap=1 shared=that
+R target=69 rank=86 source=100 overlap=1 shared=know
+R target=69 rank=87 source=07 overlap=0 shared=-
+R target=69 rank=88 source=12 overlap=0 shared=-
+R target=69 rank=89 source=17 overlap=0 shared=-
+R target=69 rank=90 source=20 overlap=0 shared=-
+R target=69 rank=91 source=26 overlap=0 shared=-
+R target=69 rank=92 source=49 overlap=0 shared=-
+R target=69 rank=93 source=50 overlap=0 shared=-
+R target=69 rank=94 source=60 overlap=0 shared=-
+R target=69 rank=95 source=61 overlap=0 shared=-
+R target=69 rank=96 source=67 overlap=0 shared=-
+R target=69 rank=97 source=79 overlap=0 shared=-
+R target=69 rank=98 source=85 overlap=0 shared=-
+R target=69 rank=99 source=94 overlap=0 shared=-
+R target=70 rank=01 source=08 overlap=3 shared=hall,that,through
+R target=70 rank=02 source=13 overlap=3 shared=place,that,there
+R target=70 rank=03 source=66 overlap=3 shared=hall,place,that
+R target=70 rank=04 source=77 overlap=3 shared=place,that,there
+R target=70 rank=05 source=03 overlap=2 shared=that,there
+R target=70 rank=06 source=05 overlap=2 shared=that,took
+R target=70 rank=07 source=06 overlap=2 shared=place,there
+R target=70 rank=08 source=15 overlap=2 shared=that,there
+R target=70 rank=09 source=24 overlap=2 shared=between,there
+R target=70 rank=10 source=33 overlap=2 shared=that,there
+R target=70 rank=11 source=34 overlap=2 shared=even,mind
+R target=70 rank=12 source=52 overlap=2 shared=even,that
+R target=70 rank=13 source=56 overlap=2 shared=that,there
+R target=70 rank=14 source=58 overlap=2 shared=horribly,there
+R target=70 rank=15 source=64 overlap=2 shared=that,there
+R target=70 rank=16 source=65 overlap=2 shared=even,that
+R target=70 rank=17 source=83 overlap=2 shared=that,there
+R target=70 rank=18 source=89 overlap=2 shared=also,that
+R target=70 rank=19 source=01 overlap=1 shared=that
+R target=70 rank=20 source=02 overlap=1 shared=that
+R target=70 rank=21 source=04 overlap=1 shared=there
+R target=70 rank=22 source=10 overlap=1 shared=that
+R target=70 rank=23 source=11 overlap=1 shared=that
+R target=70 rank=24 source=14 overlap=1 shared=that
+R target=70 rank=25 source=16 overlap=1 shared=that
+R target=70 rank=26 source=19 overlap=1 shared=that
+R target=70 rank=27 source=20 overlap=1 shared=there
+R target=70 rank=28 source=21 overlap=1 shared=that
+R target=70 rank=29 source=22 overlap=1 shared=that
+R target=70 rank=30 source=23 overlap=1 shared=there
+R target=70 rank=31 source=25 overlap=1 shared=that
+R target=70 rank=32 source=28 overlap=1 shared=since
+R target=70 rank=33 source=36 overlap=1 shared=that
+R target=70 rank=34 source=37 overlap=1 shared=that
+R target=70 rank=35 source=38 overlap=1 shared=there
+R target=70 rank=36 source=39 overlap=1 shared=that
+R target=70 rank=37 source=41 overlap=1 shared=hall
+R target=70 rank=38 source=43 overlap=1 shared=between
+R target=70 rank=39 source=44 overlap=1 shared=that
+R target=70 rank=40 source=46 overlap=1 shared=that
+R target=70 rank=41 source=47 overlap=1 shared=that
+R target=70 rank=42 source=48 overlap=1 shared=that
+R target=70 rank=43 source=49 overlap=1 shared=queen
+R target=70 rank=44 source=50 overlap=1 shared=mind
+R target=70 rank=45 source=53 overlap=1 shared=that
+R target=70 rank=46 source=55 overlap=1 shared=that
+R target=70 rank=47 source=57 overlap=1 shared=that
+R target=70 rank=48 source=59 overlap=1 shared=that
+R target=70 rank=49 source=61 overlap=1 shared=there
+R target=70 rank=50 source=62 overlap=1 shared=even
+R target=70 rank=51 source=63 overlap=1 shared=that
+R target=70 rank=52 source=68 overlap=1 shared=that
+R target=70 rank=53 source=69 overlap=1 shared=also
+R target=70 rank=54 source=72 overlap=1 shared=that
+R target=70 rank=55 source=73 overlap=1 shared=place
+R target=70 rank=56 source=75 overlap=1 shared=that
+R target=70 rank=57 source=76 overlap=1 shared=that
+R target=70 rank=58 source=78 overlap=1 shared=that
+R target=70 rank=59 source=79 overlap=1 shared=also
+R target=70 rank=60 source=80 overlap=1 shared=mind
+R target=70 rank=61 source=81 overlap=1 shared=that
+R target=70 rank=62 source=84 overlap=1 shared=that
+R target=70 rank=63 source=86 overlap=1 shared=also
+R target=70 rank=64 source=87 overlap=1 shared=that
+R target=70 rank=65 source=88 overlap=1 shared=that
+R target=70 rank=66 source=91 overlap=1 shared=that
+R target=70 rank=67 source=93 overlap=1 shared=that
+R target=70 rank=68 source=95 overlap=1 shared=that
+R target=70 rank=69 source=96 overlap=1 shared=that
+R target=70 rank=70 source=98 overlap=1 shared=that
+R target=70 rank=71 source=99 overlap=1 shared=that
+R target=70 rank=72 source=07 overlap=0 shared=-
+R target=70 rank=73 source=09 overlap=0 shared=-
+R target=70 rank=74 source=12 overlap=0 shared=-
+R target=70 rank=75 source=17 overlap=0 shared=-
+R target=70 rank=76 source=18 overlap=0 shared=-
+R target=70 rank=77 source=26 overlap=0 shared=-
+R target=70 rank=78 source=27 overlap=0 shared=-
+R target=70 rank=79 source=29 overlap=0 shared=-
+R target=70 rank=80 source=30 overlap=0 shared=-
+R target=70 rank=81 source=31 overlap=0 shared=-
+R target=70 rank=82 source=32 overlap=0 shared=-
+R target=70 rank=83 source=35 overlap=0 shared=-
+R target=70 rank=84 source=40 overlap=0 shared=-
+R target=70 rank=85 source=42 overlap=0 shared=-
+R target=70 rank=86 source=45 overlap=0 shared=-
+R target=70 rank=87 source=51 overlap=0 shared=-
+R target=70 rank=88 source=54 overlap=0 shared=-
+R target=70 rank=89 source=60 overlap=0 shared=-
+R target=70 rank=90 source=67 overlap=0 shared=-
+R target=70 rank=91 source=71 overlap=0 shared=-
+R target=70 rank=92 source=74 overlap=0 shared=-
+R target=70 rank=93 source=82 overlap=0 shared=-
+R target=70 rank=94 source=85 overlap=0 shared=-
+R target=70 rank=95 source=90 overlap=0 shared=-
+R target=70 rank=96 source=92 overlap=0 shared=-
+R target=70 rank=97 source=94 overlap=0 shared=-
+R target=70 rank=98 source=97 overlap=0 shared=-
+R target=70 rank=99 source=100 overlap=0 shared=-
+R target=74 rank=01 source=72 overlap=4 shared=called,life,that,words
+R target=74 rank=02 source=52 overlap=3 shared=that,words,young
+R target=74 rank=03 source=68 overlap=3 shared=distracted,that,with
+R target=74 rank=04 source=01 overlap=2 shared=head,that
+R target=74 rank=05 source=02 overlap=2 shared=that,touch
+R target=74 rank=06 source=03 overlap=2 shared=again,that
+R target=74 rank=07 source=06 overlap=2 shared=head,with
+R target=74 rank=08 source=08 overlap=2 shared=that,turned
+R target=74 rank=09 source=10 overlap=2 shared=called,that
+R target=74 rank=10 source=11 overlap=2 shared=that,with
+R target=74 rank=11 source=12 overlap=2 shared=gone,words
+R target=74 rank=12 source=14 overlap=2 shared=that,with
+R target=74 rank=13 source=15 overlap=2 shared=life,that
+R target=74 rank=14 source=16 overlap=2 shared=called,that
+R target=74 rank=15 source=21 overlap=2 shared=that,with
+R target=74 rank=16 source=22 overlap=2 shared=that,with
+R target=74 rank=17 source=25 overlap=2 shared=life,that
+R target=74 rank=18 source=31 overlap=2 shared=head,with
+R target=74 rank=19 source=33 overlap=2 shared=again,that
+R target=74 rank=20 source=37 overlap=2 shared=that,with
+R target=74 rank=21 source=39 overlap=2 shared=that,with
+R target=74 rank=22 source=47 overlap=2 shared=that,words
+R target=74 rank=23 source=59 overlap=2 shared=that,with
+R target=74 rank=24 source=64 overlap=2 shared=that,with
+R target=74 rank=25 source=66 overlap=2 shared=that,with
+R target=74 rank=26 source=78 overlap=2 shared=that,with
+R target=74 rank=27 source=82 overlap=2 shared=head,with
+R target=74 rank=28 source=83 overlap=2 shared=that,with
+R target=74 rank=29 source=89 overlap=2 shared=that,with
+R target=74 rank=30 source=91 overlap=2 shared=that,with
+R target=74 rank=31 source=92 overlap=2 shared=those,with
+R target=74 rank=32 source=95 overlap=2 shared=that,with
+R target=74 rank=33 source=98 overlap=2 shared=that,with
+R target=74 rank=34 source=99 overlap=2 shared=that,turned
+R target=74 rank=35 source=04 overlap=1 shared=with
+R target=74 rank=36 source=05 overlap=1 shared=that
+R target=74 rank=37 source=07 overlap=1 shared=again
+R target=74 rank=38 source=13 overlap=1 shared=that
+R target=74 rank=39 source=19 overlap=1 shared=that
+R target=74 rank=40 source=20 overlap=1 shared=again
+R target=74 rank=41 source=24 overlap=1 shared=with
+R target=74 rank=42 source=28 overlap=1 shared=again
+R target=74 rank=43 source=30 overlap=1 shared=with
+R target=74 rank=44 source=36 overlap=1 shared=that
+R target=74 rank=45 source=38 overlap=1 shared=with
+R target=74 rank=46 source=41 overlap=1 shared=with
+R target=74 rank=47 source=42 overlap=1 shared=with
+R target=74 rank=48 source=44 overlap=1 shared=that
+R target=74 rank=49 source=45 overlap=1 shared=with
+R target=74 rank=50 source=46 overlap=1 shared=that
+R target=74 rank=51 source=48 overlap=1 shared=that
+R target=74 rank=52 source=49 overlap=1 shared=words
+R target=74 rank=53 source=51 overlap=1 shared=with
+R target=74 rank=54 source=53 overlap=1 shared=that
+R target=74 rank=55 source=55 overlap=1 shared=that
+R target=74 rank=56 source=56 overlap=1 shared=that
+R target=74 rank=57 source=57 overlap=1 shared=that
+R target=74 rank=58 source=63 overlap=1 shared=that
+R target=74 rank=59 source=65 overlap=1 shared=that
+R target=74 rank=60 source=70 overlap=1 shared=that
+R target=74 rank=61 source=71 overlap=1 shared=young
+R target=74 rank=62 source=73 overlap=1 shared=with
+R target=74 rank=63 source=75 overlap=1 shared=that
+R target=74 rank=64 source=76 overlap=1 shared=that
+R target=74 rank=65 source=77 overlap=1 shared=that
+R target=74 rank=66 source=80 overlap=1 shared=with
+R target=74 rank=67 source=81 overlap=1 shared=that
+R target=74 rank=68 source=84 overlap=1 shared=that
+R target=74 rank=69 source=86 overlap=1 shared=with
+R target=74 rank=70 source=87 overlap=1 shared=that
+R target=74 rank=71 source=88 overlap=1 shared=that
+R target=74 rank=72 source=93 overlap=1 shared=that
+R target=74 rank=73 source=96 overlap=1 shared=that
+R target=74 rank=74 source=09 overlap=0 shared=-
+R target=74 rank=75 source=17 overlap=0 shared=-
+R target=74 rank=76 source=18 overlap=0 shared=-
+R target=74 rank=77 source=23 overlap=0 shared=-
+R target=74 rank=78 source=26 overlap=0 shared=-
+R target=74 rank=79 source=27 overlap=0 shared=-
+R target=74 rank=80 source=29 overlap=0 shared=-
+R target=74 rank=81 source=32 overlap=0 shared=-
+R target=74 rank=82 source=34 overlap=0 shared=-
+R target=74 rank=83 source=35 overlap=0 shared=-
+R target=74 rank=84 source=40 overlap=0 shared=-
+R target=74 rank=85 source=43 overlap=0 shared=-
+R target=74 rank=86 source=50 overlap=0 shared=-
+R target=74 rank=87 source=54 overlap=0 shared=-
+R target=74 rank=88 source=58 overlap=0 shared=-
+R target=74 rank=89 source=60 overlap=0 shared=-
+R target=74 rank=90 source=61 overlap=0 shared=-
+R target=74 rank=91 source=62 overlap=0 shared=-
+R target=74 rank=92 source=67 overlap=0 shared=-
+R target=74 rank=93 source=69 overlap=0 shared=-
+R target=74 rank=94 source=79 overlap=0 shared=-
+R target=74 rank=95 source=85 overlap=0 shared=-
+R target=74 rank=96 source=90 overlap=0 shared=-
+R target=74 rank=97 source=94 overlap=0 shared=-
+R target=74 rank=98 source=97 overlap=0 shared=-
+R target=74 rank=99 source=100 overlap=0 shared=-
+R target=81 rank=01 source=39 overlap=3 shared=that,this,were
+R target=81 rank=02 source=63 overlap=3 shared=must,that,this
+R target=81 rank=03 source=87 overlap=3 shared=hand,must,that
+R target=81 rank=04 source=91 overlap=3 shared=asked,that,this
+R target=81 rank=05 source=03 overlap=2 shared=sweet,that
+R target=81 rank=06 source=12 overlap=2 shared=from,this
+R target=81 rank=07 source=13 overlap=2 shared=from,that
+R target=81 rank=08 source=30 overlap=2 shared=death,this
+R target=81 rank=09 source=33 overlap=2 shared=that,were
+R target=81 rank=10 source=44 overlap=2 shared=that,this
+R target=81 rank=11 source=47 overlap=2 shared=from,that
+R target=81 rank=12 source=48 overlap=2 shared=call,that
+R target=81 rank=13 source=53 overlap=2 shared=call,that
+R target=81 rank=14 source=55 overlap=2 shared=that,this
+R target=81 rank=15 source=59 overlap=2 shared=must,that
+R target=81 rank=16 source=68 overlap=2 shared=that,this
+R target=81 rank=17 source=69 overlap=2 shared=death,must
+R target=81 rank=18 source=70 overlap=2 shared=that,were
+R target=81 rank=19 source=78 overlap=2 shared=must,that
+R target=81 rank=20 source=83 overlap=2 shared=from,that
+R target=81 rank=21 source=88 overlap=2 shared=that,were
+R target=81 rank=22 source=95 overlap=2 shared=from,that
+R target=81 rank=23 source=96 overlap=2 shared=that,this
+R target=81 rank=24 source=01 overlap=1 shared=that
+R target=81 rank=25 source=02 overlap=1 shared=that
+R target=81 rank=26 source=05 overlap=1 shared=that
+R target=81 rank=27 source=07 overlap=1 shared=from
+R target=81 rank=28 source=08 overlap=1 shared=that
+R target=81 rank=29 source=09 overlap=1 shared=hand
+R target=81 rank=30 source=10 overlap=1 shared=that
+R target=81 rank=31 source=11 overlap=1 shared=that
+R target=81 rank=32 source=14 overlap=1 shared=that
+R target=81 rank=33 source=15 overlap=1 shared=that
+R target=81 rank=34 source=16 overlap=1 shared=that
+R target=81 rank=35 source=19 overlap=1 shared=that
+R target=81 rank=36 source=21 overlap=1 shared=that
+R target=81 rank=37 source=22 overlap=1 shared=that
+R target=81 rank=38 source=23 overlap=1 shared=must
+R target=81 rank=39 source=24 overlap=1 shared=asked
+R target=81 rank=40 source=25 overlap=1 shared=that
+R target=81 rank=41 source=26 overlap=1 shared=asked
+R target=81 rank=42 source=28 overlap=1 shared=call
+R target=81 rank=43 source=31 overlap=1 shared=this
+R target=81 rank=44 source=36 overlap=1 shared=that
+R target=81 rank=45 source=37 overlap=1 shared=that
+R target=81 rank=46 source=42 overlap=1 shared=were
+R target=81 rank=47 source=46 overlap=1 shared=that
+R target=81 rank=48 source=51 overlap=1 shared=from
+R target=81 rank=49 source=52 overlap=1 shared=that
+R target=81 rank=50 source=54 overlap=1 shared=must
+R target=81 rank=51 source=56 overlap=1 shared=that
+R target=81 rank=52 source=57 overlap=1 shared=that
+R target=81 rank=53 source=60 overlap=1 shared=from
+R target=81 rank=54 source=64 overlap=1 shared=that
+R target=81 rank=55 source=65 overlap=1 shared=that
+R target=81 rank=56 source=66 overlap=1 shared=that
+R target=81 rank=57 source=71 overlap=1 shared=from
+R target=81 rank=58 source=72 overlap=1 shared=that
+R target=81 rank=59 source=73 overlap=1 shared=were
+R target=81 rank=60 source=74 overlap=1 shared=from
+R target=81 rank=61 source=75 overlap=1 shared=that
+R target=81 rank=62 source=76 overlap=1 shared=that
+R target=81 rank=63 source=77 overlap=1 shared=that
+R target=81 rank=64 source=80 overlap=1 shared=this
+R target=81 rank=65 source=82 overlap=1 shared=were
+R target=81 rank=66 source=84 overlap=1 shared=that
+R target=81 rank=67 source=85 overlap=1 shared=from
+R target=81 rank=68 source=89 overlap=1 shared=that
+R target=81 rank=69 source=93 overlap=1 shared=that
+R target=81 rank=70 source=98 overlap=1 shared=that
+R target=81 rank=71 source=99 overlap=1 shared=that
+R target=81 rank=72 source=100 overlap=1 shared=hand
+R target=81 rank=73 source=04 overlap=0 shared=-
+R target=81 rank=74 source=06 overlap=0 shared=-
+R target=81 rank=75 source=17 overlap=0 shared=-
+R target=81 rank=76 source=18 overlap=0 shared=-
+R target=81 rank=77 source=20 overlap=0 shared=-
+R target=81 rank=78 source=27 overlap=0 shared=-
+R target=81 rank=79 source=29 overlap=0 shared=-
+R target=81 rank=80 source=32 overlap=0 shared=-
+R target=81 rank=81 source=34 overlap=0 shared=-
+R target=81 rank=82 source=35 overlap=0 shared=-
+R target=81 rank=83 source=38 overlap=0 shared=-
+R target=81 rank=84 source=40 overlap=0 shared=-
+R target=81 rank=85 source=41 overlap=0 shared=-
+R target=81 rank=86 source=43 overlap=0 shared=-
+R target=81 rank=87 source=45 overlap=0 shared=-
+R target=81 rank=88 source=49 overlap=0 shared=-
+R target=81 rank=89 source=50 overlap=0 shared=-
+R target=81 rank=90 source=58 overlap=0 shared=-
+R target=81 rank=91 source=61 overlap=0 shared=-
+R target=81 rank=92 source=62 overlap=0 shared=-
+R target=81 rank=93 source=67 overlap=0 shared=-
+R target=81 rank=94 source=79 overlap=0 shared=-
+R target=81 rank=95 source=86 overlap=0 shared=-
+R target=81 rank=96 source=90 overlap=0 shared=-
+R target=81 rank=97 source=92 overlap=0 shared=-
+R target=81 rank=98 source=94 overlap=0 shared=-
+R target=81 rank=99 source=97 overlap=0 shared=-
+R target=97 rank=01 source=19 overlap=4 shared=done,that,thing,which
+R target=97 rank=02 source=08 overlap=3 shared=right,that,thing
+R target=97 rank=03 source=11 overlap=3 shared=that,when,which
+R target=97 rank=04 source=13 overlap=3 shared=have,never,that
+R target=97 rank=05 source=14 overlap=3 shared=right,that,when
+R target=97 rank=06 source=18 overlap=3 shared=before,have,never
+R target=97 rank=07 source=22 overlap=3 shared=slept,that,when
+R target=97 rank=08 source=57 overlap=3 shared=seemed,that,went
+R target=97 rank=09 source=63 overlap=3 shared=have,never,that
+R target=97 rank=10 source=64 overlap=3 shared=never,that,which
+R target=97 rank=11 source=75 overlap=3 shared=almost,seemed,that
+R target=97 rank=12 source=76 overlap=3 shared=have,that,thing
+R target=97 rank=13 source=77 overlap=3 shared=never,seemed,that
+R target=97 rank=14 source=78 overlap=3 shared=have,that,which
+R target=97 rank=15 source=79 overlap=3 shared=done,thing,which
+R target=97 rank=16 source=90 overlap=3 shared=never,seemed,when
+R target=97 rank=17 source=02 overlap=2 shared=before,that
+R target=97 rank=18 source=03 overlap=2 shared=have,that
+R target=97 rank=19 source=06 overlap=2 shared=have,when
+R target=97 rank=20 source=10 overlap=2 shared=never,that
+R target=97 rank=21 source=15 overlap=2 shared=that,which
+R target=97 rank=22 source=25 overlap=2 shared=done,that
+R target=97 rank=23 source=26 overlap=2 shared=right,thing
+R target=97 rank=24 source=27 overlap=2 shared=when,which
+R target=97 rank=25 source=32 overlap=2 shared=right,when
+R target=97 rank=26 source=33 overlap=2 shared=never,that
+R target=97 rank=27 source=35 overlap=2 shared=went,which
+R target=97 rank=28 source=46 overlap=2 shared=done,that
+R target=97 rank=29 source=48 overlap=2 shared=that,when
+R target=97 rank=30 source=50 overlap=2 shared=have,seemed
+R target=97 rank=31 source=52 overlap=2 shared=before,that
+R target=97 rank=32 source=53 overlap=2 shared=almost,that
+R target=97 rank=33 source=54 overlap=2 shared=have,thing
+R target=97 rank=34 source=58 overlap=2 shared=went,when
+R target=97 rank=35 source=68 overlap=2 shared=that,thing
+R target=97 rank=36 source=69 overlap=2 shared=before,done
+R target=97 rank=37 source=70 overlap=2 shared=that,when
+R target=97 rank=38 source=84 overlap=2 shared=that,went
+R target=97 rank=39 source=85 overlap=2 shared=have,thing
+R target=97 rank=40 source=88 overlap=2 shared=done,that
+R target=97 rank=41 source=91 overlap=2 shared=have,that
+R target=97 rank=42 source=93 overlap=2 shared=that,when
+R target=97 rank=43 source=99 overlap=2 shared=have,that
+R target=97 rank=44 source=01 overlap=1 shared=that
+R target=97 rank=45 source=05 overlap=1 shared=that
+R target=97 rank=46 source=07 overlap=1 shared=before
+R target=97 rank=47 source=09 overlap=1 shared=when
+R target=97 rank=48 source=16 overlap=1 shared=that
+R target=97 rank=49 source=20 overlap=1 shared=have
+R target=97 rank=50 source=21 overlap=1 shared=that
+R target=97 rank=51 source=24 overlap=1 shared=before
+R target=97 rank=52 source=28 overlap=1 shared=never
+R target=97 rank=53 source=29 overlap=1 shared=never
+R target=97 rank=54 source=34 overlap=1 shared=which
+R target=97 rank=55 source=36 overlap=1 shared=that
+R target=97 rank=56 source=37 overlap=1 shared=that
+R target=97 rank=57 source=39 overlap=1 shared=that
+R target=97 rank=58 source=43 overlap=1 shared=when
+R target=97 rank=59 source=44 overlap=1 shared=that
+R target=97 rank=60 source=47 overlap=1 shared=that
+R target=97 rank=61 source=55 overlap=1 shared=that
+R target=97 rank=62 source=56 overlap=1 shared=that
+R target=97 rank=63 source=59 overlap=1 shared=that
+R target=97 rank=64 source=60 overlap=1 shared=which
+R target=97 rank=65 source=61 overlap=1 shared=almost
+R target=97 rank=66 source=62 overlap=1 shared=before
+R target=97 rank=67 source=65 overlap=1 shared=that
+R target=97 rank=68 source=66 overlap=1 shared=that
+R target=97 rank=69 source=71 overlap=1 shared=when
+R target=97 rank=70 source=72 overlap=1 shared=that
+R target=97 rank=71 source=81 overlap=1 shared=that
+R target=97 rank=72 source=83 overlap=1 shared=that
+R target=97 rank=73 source=86 overlap=1 shared=have
+R target=97 rank=74 source=87 overlap=1 shared=that
+R target=97 rank=75 source=89 overlap=1 shared=that
+R target=97 rank=76 source=95 overlap=1 shared=that
+R target=97 rank=77 source=96 overlap=1 shared=that
+R target=97 rank=78 source=98 overlap=1 shared=that
+R target=97 rank=79 source=04 overlap=0 shared=-
+R target=97 rank=80 source=12 overlap=0 shared=-
+R target=97 rank=81 source=17 overlap=0 shared=-
+R target=97 rank=82 source=23 overlap=0 shared=-
+R target=97 rank=83 source=30 overlap=0 shared=-
+R target=97 rank=84 source=31 overlap=0 shared=-
+R target=97 rank=85 source=38 overlap=0 shared=-
+R target=97 rank=86 source=40 overlap=0 shared=-
+R target=97 rank=87 source=41 overlap=0 shared=-
+R target=97 rank=88 source=42 overlap=0 shared=-
+R target=97 rank=89 source=45 overlap=0 shared=-
+R target=97 rank=90 source=49 overlap=0 shared=-
+R target=97 rank=91 source=51 overlap=0 shared=-
+R target=97 rank=92 source=67 overlap=0 shared=-
+R target=97 rank=93 source=73 overlap=0 shared=-
+R target=97 rank=94 source=74 overlap=0 shared=-
+R target=97 rank=95 source=80 overlap=0 shared=-
+R target=97 rank=96 source=82 overlap=0 shared=-
+R target=97 rank=97 source=92 overlap=0 shared=-
+R target=97 rank=98 source=94 overlap=0 shared=-
+R target=97 rank=99 source=100 overlap=0 shared=-
+R target=100 rank=01 source=76 overlap=5 shared=have,henry,over,thing,would
+R target=100 rank=02 source=85 overlap=5 shared=could,have,henry,thing,wanted
+R target=100 rank=03 source=91 overlap=5 shared=could,have,henry,this,would
+R target=100 rank=04 source=12 overlap=4 shared=over,this,wanted,would
+R target=100 rank=05 source=31 overlap=4 shared=could,henry,this,would
+R target=100 rank=06 source=44 overlap=3 shared=henry,this,would
+R target=100 rank=07 source=54 overlap=3 shared=have,thing,would
+R target=100 rank=08 source=63 overlap=3 shared=have,over,this
+R target=100 rank=09 source=78 overlap=3 shared=have,henry,would
+R target=100 rank=10 source=02 overlap=2 shared=henry,would
+R target=100 rank=11 source=05 overlap=2 shared=henry,would
+R target=100 rank=12 source=10 overlap=2 shared=could,over
+R target=100 rank=13 source=13 overlap=2 shared=have,would
+R target=100 rank=14 source=26 overlap=2 shared=thing,would
+R target=100 rank=15 source=28 overlap=2 shared=dead,would
+R target=100 rank=16 source=29 overlap=2 shared=wanted,would
+R target=100 rank=17 source=33 overlap=2 shared=could,would
+R target=100 rank=18 source=36 overlap=2 shared=henry,would
+R target=100 rank=19 source=37 overlap=2 shared=believe,would
+R target=100 rank=20 source=39 overlap=2 shared=could,this
+R target=100 rank=21 source=41 overlap=2 shared=henry,wanted
+R target=100 rank=22 source=50 overlap=2 shared=could,have
+R target=100 rank=23 source=62 overlap=2 shared=could,dead
+R target=100 rank=24 source=68 overlap=2 shared=thing,this
+R target=100 rank=25 source=81 overlap=2 shared=could,dead
+R target=100 rank=26 source=86 overlap=2 shared=have,would
+R target=100 rank=27 source=94 overlap=2 shared=could,henry
+R target=100 rank=28 source=01 overlap=1 shared=over
+R target=100 rank=29 source=03 overlap=1 shared=have
+R target=100 rank=30 source=06 overlap=1 shared=have
+R target=100 rank=31 source=08 overlap=1 shared=thing
+R target=100 rank=32 source=15 overlap=1 shared=over
+R target=100 rank=33 source=16 overlap=1 shared=henry
+R target=100 rank=34 source=17 overlap=1 shared=over
+R target=100 rank=35 source=18 overlap=1 shared=have
+R target=100 rank=36 source=19 overlap=1 shared=thing
+R target=100 rank=37 source=20 overlap=1 shared=have
+R target=100 rank=38 source=21 overlap=1 shared=henry
+R target=100 rank=39 source=27 overlap=1 shared=wanted
+R target=100 rank=40 source=30 overlap=1 shared=this
+R target=100 rank=41 source=32 overlap=1 shared=wanted
+R target=100 rank=42 source=34 overlap=1 shared=could
+R target=100 rank=43 source=42 overlap=1 shared=mouth
+R target=100 rank=44 source=47 overlap=1 shared=henry
+R target=100 rank=45 source=52 overlap=1 shared=would
+R target=100 rank=46 source=53 overlap=1 shared=could
+R target=100 rank=47 source=55 overlap=1 shared=this
+R target=100 rank=48 source=61 overlap=1 shared=could
+R target=100 rank=49 source=70 overlap=1 shared=would
+R target=100 rank=50 source=71 overlap=1 shared=could
+R target=100 rank=51 source=75 overlap=1 shared=would
+R target=100 rank=52 source=79 overlap=1 shared=thing
+R target=100 rank=53 source=80 overlap=1 shared=this
+R target=100 rank=54 source=83 overlap=1 shared=would
+R target=100 rank=55 source=84 overlap=1 shared=would
+R target=100 rank=56 source=88 overlap=1 shared=over
+R target=100 rank=57 source=90 overlap=1 shared=would
+R target=100 rank=58 source=96 overlap=1 shared=this
+R target=100 rank=59 source=99 overlap=1 shared=have
+R target=100 rank=60 source=04 overlap=0 shared=-
+R target=100 rank=61 source=07 overlap=0 shared=-
+R target=100 rank=62 source=09 overlap=0 shared=-
+R target=100 rank=63 source=11 overlap=0 shared=-
+R target=100 rank=64 source=14 overlap=0 shared=-
+R target=100 rank=65 source=22 overlap=0 shared=-
+R target=100 rank=66 source=23 overlap=0 shared=-
+R target=100 rank=67 source=24 overlap=0 shared=-
+R target=100 rank=68 source=25 overlap=0 shared=-
+R target=100 rank=69 source=35 overlap=0 shared=-
+R target=100 rank=70 source=38 overlap=0 shared=-
+R target=100 rank=71 source=40 overlap=0 shared=-
+R target=100 rank=72 source=43 overlap=0 shared=-
+R target=100 rank=73 source=45 overlap=0 shared=-
+R target=100 rank=74 source=46 overlap=0 shared=-
+R target=100 rank=75 source=48 overlap=0 shared=-
+R target=100 rank=76 source=49 overlap=0 shared=-
+R target=100 rank=77 source=51 overlap=0 shared=-
+R target=100 rank=78 source=56 overlap=0 shared=-
+R target=100 rank=79 source=57 overlap=0 shared=-
+R target=100 rank=80 source=58 overlap=0 shared=-
+R target=100 rank=81 source=59 overlap=0 shared=-
+R target=100 rank=82 source=60 overlap=0 shared=-
+R target=100 rank=83 source=64 overlap=0 shared=-
+R target=100 rank=84 source=65 overlap=0 shared=-
+R target=100 rank=85 source=66 overlap=0 shared=-
+R target=100 rank=86 source=67 overlap=0 shared=-
+R target=100 rank=87 source=69 overlap=0 shared=-
+R target=100 rank=88 source=72 overlap=0 shared=-
+R target=100 rank=89 source=73 overlap=0 shared=-
+R target=100 rank=90 source=74 overlap=0 shared=-
+R target=100 rank=91 source=77 overlap=0 shared=-
+R target=100 rank=92 source=82 overlap=0 shared=-
+R target=100 rank=93 source=87 overlap=0 shared=-
+R target=100 rank=94 source=89 overlap=0 shared=-
+R target=100 rank=95 source=92 overlap=0 shared=-
+R target=100 rank=96 source=93 overlap=0 shared=-
+R target=100 rank=97 source=95 overlap=0 shared=-
+R target=100 rank=98 source=97 overlap=0 shared=-
+R target=100 rank=99 source=98 overlap=0 shared=-
+
+## Summary
+pages=100 windows=200 quote_assertions=41
+forward_rows=495 expected=495
+reverse_rows=1287 expected=1287
+All exact-span and page-count assertions passed.
