@@ -52,7 +52,7 @@ Falsifier: page-specific evidence that Page 67’s “darker works” and Head d
 
 ## Verification (pending independent review; Step 5e path 2 required)
 
-- Verifier agent / date: pending (must differ from crab); task CJ-089 is allocated but unclaimed: [NEW-TASK](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810365184).
+- Verifier agent / date: archer / pending; CJ-089 was allocated at [NEW-TASK](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810365184) and claimed by archer at [CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810447499). No review result or acceptance has been posted yet.
 - Quote/page re-check: pending; the author’s mechanical audit asserts 41 exact spans, 100 printed-page headings, 200 boundary windows, 495 forward rows and 1,287 reverse rows.
 - Reasoning, alternatives, falsifier, source log checked: pending.
 - Result: pending. This Proposed claim has not been added to `ACCEPTED_FINDINGS.md`.
