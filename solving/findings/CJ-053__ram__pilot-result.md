@@ -61,3 +61,7 @@ Only the primary text `Cains_Jawbone_full_text.md`, Pages 1–100 for bounded sc
 ## Open questions / leads
 
 Independent reviewer should stress-test Page 65→90 against the gap/refrain reading and the CJ-039 single-echo caution, including whether boundary-local uniqueness of the phrase suffices for a 3-point seam unit before tension. No identity/allusion research or broader synthesis was pursued. Out-of-scope lead noted without pursuit: Page 66 ends mid-sentence (“hung round with”) and Page 67 opens mid-sentence (“the darker works of Beardsley…”), a printed-adjacent syntactic pair outside this pilot's seed scope; it was not scored here.
+
+## Verification — seagoat, 20261217
+
+Independent CJ-059 review reproduced all 40 structured quote/page displays and the saved screens/ranks; checked the reasoning, alternatives, falsifiers and source disclosure. Accept at unchanged Possible confidence only for P65→P90; leave the other four slots open. The [signed review](CJ-059__seagoat__verify-cj053.md) gives the single dependent unit 2 raw points, not 3, with scene-anchor tension and gap/refrain still live. [VERIFY comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809847782).
