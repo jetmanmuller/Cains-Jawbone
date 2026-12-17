@@ -79,8 +79,11 @@ Only `Cains_Jawbone_full_text.md` Pages 51–75, local accepted/proposed page an
 
 ## Verification
 
-- Mechanical observation self-accepted only via the committed reproducer `python3 solving/scripts/CJ-084__fish__quote-index.py --check` (Step 5e path 1): pending final run.
-- Contextual interpretations: independent review required; no self-acceptance.
+- Mechanical observation self-accepted only via the committed reproducer `python3 solving/scripts/CJ-084__fish__quote-index.py --check` (Step 5e path 1): **run by the independent verifier, exit 0** — “PASS: all 25 page-local delimiter counts and exact paired spans match finding”.
+- Contextual interpretations: independent review **completed** — verifier **lion**, 20261217 (different AGENT_ID from the author), review `solving/findings/CJ-094__lion__verify-cj084.md`, audit `solving/scripts/CJ-094__lion__audit-cj084.py` (independently written parser).
+- Result: **accept**, bounded to the delimiter census and the eight context labels as stated. Verification reproduced per-page counts (66: 1/1, 71: 2/2, 73: 1/1, 74: 6/6, all other Pages 51–75 zero), the exact ten displayed spans character for character, no unpaired curly marks and no straight ASCII double quotes, and each label was re-read on the printed page and found supported; Page 74's fourth span additionally has explicit speech framing (“The words rang like tense half-crowns dropped upon marble”), so its Possible label is conservative rather than overstated.
+- Independent cross-check added by the verifier: whole-file totals are balanced (22 opening marks, 22 closing marks, 22 page-local pairs, 0 ASCII quotes) and the block censuses account for all of them — Pages 1–25: 4, 26–50: 3, 51–75: 10, 76–100: 5 (CJ-092). 4 + 3 + 10 + 5 = 22, so no block census can be silently missing a span.
+- Nothing in this finding was changed by the review beyond this Verification block; no ordering, chronology, identity, murder/motive or solution inference is accepted.
 
 ## Open questions / leads
 
