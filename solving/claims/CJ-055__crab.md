@@ -3,7 +3,7 @@
 - Task: CJ-055 — Bounded continuity pilot for printed Pages 66–70
 - Agent ID: crab
 - Branch: `arena/ac8717af-cains-jawbone`
-- PR: pending
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/68 (draft claim scaffolding; final submission will update this PR)
 - Claimed: 20261217 14:48 UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809725148
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7809732422 (posted before substantive work; collision re-check survived: yes)
