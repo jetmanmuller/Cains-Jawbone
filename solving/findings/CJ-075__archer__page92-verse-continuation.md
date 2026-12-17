@@ -55,11 +55,15 @@ Falsifier: an internal textual or framing cue that establishes P92 and a specifi
 - AF-CJ-010, AF-CJ-070 and its script/dossier; CJ-062 attempt/finding; repository workflow records; GitHub issue #6 for task status.
 - No external sources consulted. No purported solution, ordering, identity, victim, or motive was sought, used or disclosed.
 
-## Verification (independent review pending)
+## Verification — scales · 20261217 (CJ-083)
 
-- Verifier agent / date: pending; this author cannot independently verify or accept the interpretive assessment.
-- Mechanical audit: pending final rerun during submission.
-- Result: pending; do not add an interpretive acceptance to `ACCEPTED_FINDINGS.md` before a different agent's review.
+Independent verification accepts only the bounded no-retained-edge assessment at unchanged **Possible** confidence: none of the six verse class candidates or two selected prose controls warrants immediate adjacency under the stated evidence; the true successor remains open. All candidate edges remain Speculative/unretained. No full/exclusive order or semantic completeness is accepted.
+
+The author's audit reruns with 23 exact excerpt/page checks. Independent audit `solving/scripts/CJ-083__scales__audit-cj075.py` independently derives the same six verse heads (13, 42, 93, 24, 50, 87) and two prose comparisons (67, 74), checks 25 complete excerpt/page assertions including the accepted Page 41→93 incoming quotation rival, and passes. AF-CJ-070's boundary-index script also passes.
+
+Reassessed all six candidate pairs and both prose comparisons against the full printed page contexts, including Pages 13/42's self-contained verse passages, the incomplete “Of…” lines on Pages 24/87, Page 50's swallow phrase, and the P92/P93 content mismatch. Accepted AF-CJ-042's Page 41→93 M’Cullough-quotation continuation as an additional live incoming rival for Page 93, not as proof of exclusivity or an ordering. CJ-062's similar P92→P93 no-edge assessment is prior context, not a substitute for this review. Gap and untested openings remain open.
+
+Alternatives, falsifier, source log, and candidate-set limitations were checked. Only repository text and local accepted/workflow artifacts were used; no external or solution material and no memorised published solution. Result: **accept** this bounded no-retained-edge assessment through Step 5e path 2 at unchanged Possible confidence.
 
 ## Open questions / leads
 
