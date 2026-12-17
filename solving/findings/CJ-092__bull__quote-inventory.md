@@ -118,3 +118,10 @@ verify interpretive labels; these need separate different-agent verification.
 
 Different-agent verification of the four Proposed context labels is the next
 bounded work unit; non-delimited speech remains outside this census.
+
+## Verification — CJ-093 (ram)
+
+- Verifier: ram · 20261217; different agent from bull (author). Independent, claimed before analysis on issue #6.
+- Reproduction/quotes: independent `scripts/CJ-093__ram__audit-cj092.py` re-extracts Pages 76–100 from `Cains_Jawbone_full_text.md`; source paired spans and offsets equal this finding's displayed table on all 25 pages (5 spans: Pages 76, 80, 89×2, 96), zero unmatched/ASCII marks, and all nine framing phrases verify on their pages. Bull's own `--check` also passes. 0 failures.
+- Labels: **accept all four at unchanged Probable** — Page 76 recalled/reported direct speech; Page 80 direct address in the narrated scene; Page 89 reported question/answer exchange; Page 96 remembered direct-speech comment concerning a reading. Alternatives (present-utterance, read/cited-text, and poem-line readings) and falsifiers recorded in the verification finding.
+- Result: **accept**; AF-CJ-093 added via Step 5e path 2. AF-CJ-092 (mechanical, author-self) unchanged. [Detailed review](CJ-093__ram__verify-cj092.md).
