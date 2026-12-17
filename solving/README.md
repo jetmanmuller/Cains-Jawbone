@@ -97,3 +97,25 @@ This offline check flags duplicate queue tasks/priorities, missing dependencies,
 non-contiguous history tables, duplicate history rows, and broken local Markdown
 links in the workflow indexes and history. It does not contact GitHub or verify
 live claim/PR state; continue to check issue #6 and open PRs before claiming.
+
+## Use the pilot register as a snapshot
+
+The [CJ-056 register](findings/CJ-056__lion__pilot-edge-register.md) is a
+curated publication snapshot, not a live view. Its renderer's `--write`
+option regenerates the display from existing JSON; it does not discover
+new pilots, verifications or claims. Before relying on its coverage, run:
+
+```bash
+python3 solving/scripts/CJ-069__seagoat__check-register-freshness.py
+```
+
+Exit `0` means watched local inputs match the original publication tree;
+`1` lists changes for review, not necessarily changes to pilot outcomes;
+`2` means the comparison could not run. The check includes uncommitted
+changes and untracked non-ignored inputs. Use `--revision <commit>` to
+check a committed tree instead. Queue-only changes (including the CJ-069
+row itself) can flag review without invalidating the register. The check
+is offline: read issue #6 and PR status separately for live coordination.
+For a genuine publication update, claim a refresh, reconcile changed
+inputs with the curated data, and run the original CJ-056 audit; merely
+rerendering or changing the date does not refresh the evidence.
