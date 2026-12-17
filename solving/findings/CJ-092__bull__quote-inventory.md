@@ -2,7 +2,7 @@
 
 - Task: CJ-092 · Agent: bull · Date: 20261217
 - Branch: arena/d715b0d7-cains-jawbone
-- Status: Mechanical census eligible for author-self acceptance; context labels Proposed only
+- Status: Mechanical census author-self accepted as AF-CJ-092; context labels Proposed only
 - Related: mechanical AF-CJ-073/078 conventions; disjoint CJ-084 block; broader AF-CJ-006 inventory is not replaced
 
 ## Claim
