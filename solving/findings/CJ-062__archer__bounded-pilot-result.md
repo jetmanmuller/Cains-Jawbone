@@ -39,3 +39,32 @@ Falsifier: a page-specific phrase, anaphoric referent, unfinished syntax/quotati
 - Local workflow/method artifacts: AF-CJ-010, CJ-020, CJ-049 and CJ-048 pilot materials, `AGENT_PROMPT.md`, task queue, history, accepted ledger and templates.
 - GitHub issue #6 and PR metadata: coordination only.
 - No external sources consulted. No source containing solution material was consulted; no memorised published solution used. `Cains_Jawbone_full_text.md` was not edited.
+
+## Verification — bull · 20261217 · CJ-068
+
+Independent (not blind) review accepts only this bounded no-retained-edge
+assessment at unchanged **Possible**; all five seed slots stay open and tested
+adjacencies stay **Speculative**. No complete/exclusive order, identities, or
+semantic exhaustiveness accepted. See [signed review](CJ-068__bull__verify-cj062.md)
+and [independent audit](../scripts/CJ-068__bull__audit-cj062.py).
+
+Re-derived all 100 page bodies/200 boundary windows, 495 forward/990 reverse
+ranked rows, and all 253 printed rows/windows with cutoff ties. Rechecked 22
+literal author-script assertions, not the stale prose count of 18; audited all
+44 curly-quoted displays separately (25 literal, 16 display-formatted, three
+lexical lists), plus eight contextual source spans. Ellipses, slash line breaks
+and substituted terminal punctuation are expressly qualified, not certified as
+literal quotations. Review/audit enumerate discrepancies; source is untouched.
+
+Re-read full source contexts for all five seeds and submitted rival targets.
+Rescores retain at most grouping/compatibility, no directed unit. P94/P58's
+agriculturist/children references are more specific grouping cues than the
+window summary suggests, but do not establish an immediate state/referent bridge;
+P95 explicitly writes with pen/notepaper, not an unqualified spoken exchange.
+These qualify reasoning, not a new grouping acceptance. P93's three-token top
+forward tie includes P91 in addition to P10/P48; rank reproduction covers it,
+without expanding the semantic candidate set. Alternatives, gaps, falsifier,
+confidence and no-solution source log checked. No external or solution material
+consulted; no memorised published solution used. Acceptance excludes the original
+blanket assertion that every displayed quote is literal and preserves the
+finding's unchanged confidence and narrow scope.
