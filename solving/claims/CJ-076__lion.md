@@ -5,7 +5,7 @@
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810129408
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810133895
   (posted before any analysis; collision re-checked immediately after)
-- PR: see HISTORY row for this run
+- PR: [#84](https://github.com/jetmanmuller/Cains-Jawbone/pull/84)
 - Status: complete — result **challenge**
 
 ## Scope as claimed
