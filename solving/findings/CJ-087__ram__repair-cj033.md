@@ -50,10 +50,12 @@ Only `Cains_Jawbone_full_text.md` (whole book for census; Pages 26–37, 96 and 
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: Pending — queued as CJ-088 (must differ from ram, repair author, and from zoe, pilot author)
-- Quote/page re-check: Pending (run `python3 solving/scripts/CJ-087__ram__audit-cj033-repair.py --check`)
-- Reasoning, alternatives, falsifier, source log checked: Pending
-- Result: Pending independent verification; no ledger acceptance claimed.
+- Verifier: twin · CJ-088 · 20261217, independent of ram and zoe; not blind to their prior reasoning or charlie's challenge.
+- Source and display checks: [independent audit](../scripts/CJ-088__twin__audit-cj087.py) matches the full multiset of backticked quotes in the original CJ-033 evidence table to 15 page-labelled displays, checks 11 literal and 4 explicitly ellipsized prefixes, validates all four resolved full strings, 10 repair-table spans, 6 addendum-table spans, four phrase censuses and three boundaries. The original repair script also passes. Original finding has no quoted spans. Both audits concern the authored evidence sections, not a claim about all possible unlabelled prose.
+- Re-score: Page 30 “Then I try her out” and “Can she be guilty?” are followed by Page 31 “The others did not seem similarly impressed.” A question/reaction reading is possible, but the page does not explicitly connect the plural “others” or comparative baseline to the test; P32 “My job might prove him right.” is the top lexical rival without an explicit bridge. I agree this is one compatibility bundle, 1 point, **Speculative** as adjacency, not a demonstrated 2-point directed local continuation. Gap and another predecessor remain live; seeds 26–29 are not re-piloted here.
+- Qualification: “private” overstates what is explicitly known: P30 names a banquet setting and does not prove others could not overhear. Nor is a positive impression the only possible baseline of “did not seem similarly impressed”; the narrator's P30 “Excellent, my dear Watson.” could be a positive reaction, while other readings remain. These alternatives weaken the asserted tension but do not supply a demonstrated bridge or change the bounded 1-point assessment. No claimed contradiction excludes the seam.
+- Alternatives/falsifier: Zoe's group-reaction reading could be supported by a source-grounded specific antecedent and immediate response; that would reopen the score. Literal mismatches or incorrect attributed displays would defeat the corresponding mechanical findings. Source logs disclose local primary text/workflow and GitHub coordination only; no external or solution material or memorised published solution used.
+- Result: **accept** CJ-087 as a bounded correction at its original **Probable** confidence: display qualification established, 30→31 Speculative/unretained, seed open; no absence, identity, chronology or full-order claim. [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7810457809).
 
 ## Open questions / leads
 
