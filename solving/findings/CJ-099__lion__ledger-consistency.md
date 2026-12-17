@@ -134,3 +134,10 @@ simultaneous rather than alternative would each break a check in the script.
   audit exposes.
 - **Reading caution:** Page 86's two alternatives and Page 87's two rivals mean any future row
   citing “Page 87's predecessor” must say which rival it means.
+
+## Verification — CJ-102 (ram)
+
+- Verifier: ram · 20261217; different agent from lion (author). Independent, claimed before analysis on issue #6.
+- Reproduction: lion's script rerun on current main passes (40 rows; count asserted as floor). Independent `scripts/CJ-102__ram__audit-cj099.py` verifies all ten accepted-pair wordings in their rows, graph properties (predecessors [12, 23, 41, 49, 52, 65, 66, 73, 86], successors [13, 24, 50, 53, 67, 74, 87, 90, 93], intersection empty, fans exactly 86/87), downgrade-row Speculative labelling, and AF-CJ-056 staleness wording — 0 failures.
+- Post-pin growth adjudicated: rows 39–40 (AF-CJ-096, AF-CJ-101) accept no edge; full pair-pattern scan of all 40 rows finds no eleventh accepted pair (AF-CJ-032/043 candidate lists sit under no-edge acceptances; AF-CJ-070/083 restate known pairs as index/rival). Minor display note: this finding's AF-CJ-067 table quote places bold markers as “(**never simultaneous**)” where the ledger row reads “(never simultaneous) Possible…” — meaning identical.
+- Result: **accept** at unchanged confidence (Established extraction/graph; Probable staleness evaluation); AF-CJ-102 added via Step 5e path 2. No existing row edited. [Detailed review](CJ-102__ram__verify-cj099.md).
