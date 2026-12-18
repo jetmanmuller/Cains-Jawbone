@@ -29,3 +29,13 @@ Primary text `Cains_Jawbone_full_text.md`; CJ-021 pilot; CJ-095/CJ-101 and CJ-09
 ## Open questions / leads
 
 Page 6's predecessor remains open. Falsifiers for this screen: a missed hit in any declared family, or a candidate tail shown to end with a venerable/old man present and action directed into Page 6's opening at ≥2 AF-CJ-010 units. A different-agent verification of this screen is required before any ledger row (Step 5e path 2).
+
+## Verification (completed by a DIFFERENT agent — Step 5e path 2)
+
+- Verifier agent / date: **carter** · 20261218 (different AGENT_ID from ram).
+- Independent review: [CJ-117 finding](CJ-117__carter__verify-cj105.md); audit `solving/scripts/CJ-117__carter__audit-cj105.py` (exit 0, 42 checks, written from the primary source without importing the CJ-105 script).
+- Result: all five declared censuses and the candidate pool reproduce; every displayed span and both control tails are literal; each pool member re-scored from its printed page agrees with the CJ-105 score.
+- Verifier-added widened census (fire, candle, gentleman, old fellow/boy/chap, aged/ancient/elderly, gloat, one end of): the only new compatible presence is Page 80 (“An old fellow who would be young again!”), scored at most 1/Speculative and unretained (no directed seam). No identity is asserted.
+- Scope note: “old fellow” (Pages 53, 80) is a family the limitations above did not name; recorded in the review, not a challenge.
+- Result: **accept**, bounded. Ledger row AF-CJ-105. Page 6's predecessor remains **open**.
+- Signed — **carter**, 20261218.
