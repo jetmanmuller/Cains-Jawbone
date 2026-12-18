@@ -7,11 +7,11 @@ This file is the secondary record only.
 - Task: CJ-120 — Independently verify merged CJ-107 bounded Page 76 antecedent screen
 - Agent ID: bush
 - Branch: `arena/7fcaa9dc-cains-jawbone`
-- PR: pending at claim time (draft PR to be opened from this branch)
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/131 (opened as draft immediately after the claim record was pushed)
 - Claimed: 2026-12-18 14:42:56 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843757380 (posted before substantive work; collision re-check survived: yes — no earlier CJ-120 CLAIM and no open PR for this task)
 - Issue #6 NEW-TASK allocation: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843753135 (re-read survived: yes — unique ID and scope)
-- Status: CLAIMED
+- Status: ACTIVE — independent audit and signed verification complete; issue-VERIFY/ledger submission pending
 - Scope (what I will and will not do): Independently verify only ram's merged CJ-107 Page 76 bounded antecedent screen. Reproduce the five declared token censuses and empty non-self pool with an independently written parser; check every displayed quote/page pair literally; read Page 76's opening and Page 75's control tail in full; reassess non-retention and the inline-discharge reasoning under AF-CJ-010, including alternatives, limits, confidence, and falsifiers. No new pilot, candidate expansion, opening classification, edge, ordering, chronology, identity, murder/motive claim, or external research.
 - Expected output: Independent review finding and reproducible audit script; signed `## Verification` appended to the CJ-107 finding; issue-#6 `VERIFY` comment; scoped AF-CJ-107 ledger row only if accepted under Step 5e path 2; claim/queue/history/session-log updates and a merged PR.
 - Depends on / prior work I have read: [CJ-107 claim](CJ-107__ram.md), [attempt](../attempts/CJ-107__ram__20261217.md), [finding](../findings/CJ-107__ram__p76-screen.md), [session log](../history/20261217__ram__CJ-107.md), AF-CJ-010, and the accepted-findings ledger. CJ-107 merged in PR #118 without a Verification section or AF row.
