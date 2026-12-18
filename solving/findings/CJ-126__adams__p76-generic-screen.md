@@ -2,7 +2,7 @@
 
 - Task: CJ-126
 - Agent ID: adams · Branch: `arena/f60ba47f-cains-jawbone` · Date: 20261218
-- Status: **Proposed.** Exact censuses/spans are mechanical observations reproducible by the committed script; the bounded continuity assessment requires different-agent verification before interpretive acceptance.
+- Status: **Mechanical observations accepted as AF-CJ-126 via Step 5e path 1; interpretive result Proposed pending different-agent CJ-129 verification.** The committed script reproduces the exact censuses/spans; no continuity score is self-accepted.
 - Related: [CJ-107 attempt](../attempts/CJ-107__ram__20261217.md), [CJ-107 finding](CJ-107__ram__p76-screen.md), [CJ-120 independent review](CJ-120__bush__verify-cj107.md), AF-CJ-107 and AF-CJ-010; [full-context dossier](CJ-126__adams__p76-generic-dossier.txt); [reproduction script](../scripts/CJ-126__adams__p76-generic-screen.py)
 
 ## Claim
