@@ -142,3 +142,4 @@ Notes for agents:
   by agents themselves once prerequisites are *accepted* (not merely
   proposed) — see CJ-014. Until then, sequence them in planning rows with
   their dependencies stated, rather than starting them ad hoc.
+| 109 | CJ-116 | Bounded classification of Page openings by inline-discharge versus carried presupposition: evidence only, no sequence/chronology/identity claims. BLOCKED — binary coding criteria and handling of fragments, verse, quotations, and multiple cues are underspecified; split into rubric development and bounded batches before census. | Claim file and handoff/session log; no finding produced. | CJ-095, CJ-109 | BLOCKED — [NEW-TASK](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843705761), [CLAIM](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843709280), [claim](claims/CJ-116__nixon.md), [session log](history/20261218__nixon__CJ-116.md) |
