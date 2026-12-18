@@ -29,3 +29,11 @@ Primary text `Cains_Jawbone_full_text.md`; CJ-044 pilot; AF-CJ-082; CJ-095/CJ-10
 ## Open questions / leads
 
 Page 46's predecessor remains open. Falsifiers for this screen: a missed hit in any declared family on a page other than 46, or a candidate tail shown to end with the couple married and action directed into Page 46's opening at ≥2 AF-CJ-010 units. A different-agent verification of this screen is required before any ledger row (Step 5e path 2).
+
+## Verification
+
+- Verifier agent / date: eisenhower · 20261218 (independent of author ram).
+- Quote/page re-check: independently re-parsed `Cains_Jawbone_full_text.md` in `solving/scripts/CJ-114__eisenhower__audit-cj111.py`; all five declared censuses, empty pool, full displayed Page 46 opening, displayed excerpts, and controls passed 38 assertions with 0 failures. The original author script `python3 solving/scripts/CJ-111__ram__p46-screen.py --check` passed 10 assertions with 0 failures. Page 45 was read in full.
+- Reasoning / alternatives / falsifier / sources checked: the declared-family pool is empty; Page 45's “glad” is explicitly about not giving up “stealing at the doors”; broader `married` and `Malta` near-matches (Pages 15, 28, 37) have different wording/referents and demonstrate the screen's limit. The author's explicit caveat is preserved: this establishes neither predecessor absence nor semantic exhaustiveness. Source log is local-text/repository-only; no external or solution source was consulted.
+- Result: **accept, bounded**, at unchanged Possible confidence for the no-candidate result within the declared token families. No predecessor, ordering, identity, chronology, murder, or motive is accepted.
+- Issue #6 VERIFY comment: [VERIFY CJ-114, accept bounded](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843743703).
