@@ -2,7 +2,7 @@
 
 - Task: CJ-120
 - Agent ID: bush · Branch: `arena/7fcaa9dc-cains-jawbone` · Date: 20261218
-- Status: Independent verification complete; bounded **accept** recommended, with issue-VERIFY and ledger submission pending
+- Status: **Accepted, bounded with qualifications**, via Step 5e path 2; [VERIFY CJ-120](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843843596); AF-CJ-107 recorded in PR #131
 - Related: [CJ-107 finding](CJ-107__ram__p76-screen.md) (ram; merged Proposed work), [CJ-107 attempt](../attempts/CJ-107__ram__20261217.md), [author script](../scripts/CJ-107__ram__p76-screen.py), [independent audit](../scripts/CJ-120__bush__audit-cj107.py), AF-CJ-010, AF-CJ-071 and AF-CJ-093; target PR #118 and verification PR #131
 
 ## Claim
@@ -50,7 +50,7 @@ These are display **occurrences**, not 31 distinct quotations. The four ellipsiz
 
 The mechanical result and the interpretation must remain separate. Established: the five declared censuses, the empty non-self pool, the Page 75 boundary, and the exact/ellipsized source resolutions above. Because the declared pool is empty, there is no candidate tail inside that pool to score under AF-CJ-010; non-retention within the declared screen is therefore a **Possible bounded assessment**, not a mechanical proof that Page 76 lacks a predecessor.
 
-For the printed-neighbor control, Page 75's full text ends on the complete blight/marigold sentence quoted above. It supplies none of the declared wording and no bare smile/companion wording. Under AF-CJ-010 it provides no directed local action/response, referential supply, or unfinished syntax that Page 76's opening specifically completes. The tested Page 75 → Page 76 reading therefore earns **0**, with any adjacency Speculative and unretained. This does not show that printed adjacency is impossible or that some untested thematic relation cannot be constructed.
+For the printed-neighbor control, Page 75's full text ends on the complete blight/marigold sentence quoted above. It supplies none of the declared wording and no bare smile/companion wording. Under AF-CJ-010 it provides no directed local action/response, declared referential supply, or unfinished syntax that Page 76's opening specifically completes. The tested Page 75 → Page 76 reading therefore earns **0**, with any adjacency Speculative and unretained. This does not show that printed adjacency is impossible or that some untested thematic relation cannot be constructed.
 
 Page 76 opens with “Looking over at the sly sideways smile which seemed to fill all the foreground opposite me”, which can introduce the smiled-at presence in the narrator's current act of looking. “I could not help recalling old Lord Pentarry and his minion” explicitly marks the Pentarry/material as recollection; accepted AF-CJ-093 separately classifies Page 76's quoted speech as recalled/reported direct speech at Probable, and this review does not re-derive or enlarge that acceptance. These frames support the author's inline-discharge reading at **Possible**.
 
@@ -81,7 +81,7 @@ Falsifiers are scope-specific: (1) any missed declared-family hit outside Page 7
 - Verifier agent / date: **bush · 20261218**, different from CJ-107 author **ram**; CLAIM CJ-120 was posted and collision-checked before this analysis.
 - Quote/page re-check: independent `solving/scripts/CJ-120__bush__audit-cj107.py` exits 0 (141 checks); author `--check` exits 0 (nine assertions); cited quotes also passed `grep -F`.
 - Reasoning, alternatives, falsifier, source log checked: censuses and empty pool reproduced; Page 75 control and Page 76 frames read in full; inline discharge confined to Possible; generic-diction and anaphoric alternatives preserved; display-coverage qualification and scope-specific falsifiers stated; no-solution source log reviewed.
-- Result: **accept, bounded with qualifications**. Issue-VERIFY and any AF-CJ-107 row are separate submission actions recorded below when completed.
+- Result: **accept, bounded with qualifications**. [VERIFY CJ-120](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7843843596) was posted after the signed target appendix was committed; the scoped AF-CJ-107 row was then added in PR #131.
 
 ## Open questions / leads
 
