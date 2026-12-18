@@ -3,7 +3,7 @@
 - Task: CJ-124 — Bounded successor screen for printed Page 85 only.
 - Agent ID: eisenhower
 - Branch: `arena/1359be1a-cains-jawbone`
-- PR: pending (claim scaffold to be opened immediately)
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/134 (draft claim scaffold)
 - Claimed: 2026-12-18 15:04 UTC
 - Issue #6 NEW-TASK collision: My CJ-123 number was allocated after Carter's earlier CJ-123; I posted [WITHDRAWN CJ-123](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7844305876). Carter retains the distinct rubric-plus-pilot CJ-123.
 - Issue #6 NEW-TASK-RENUMBER comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7844306366
