@@ -2,7 +2,7 @@
 
 - Task: CJ-118
 - Agent ID: johnson · Branch: `arena/cc1f7250-cains-jawbone` · Date: 20261218
-- Status: Proposed independent review; bounded acceptance recorded below and in the signed verification of CJ-108 (ledger row to follow after the active CJ-115 ledger repair is integrated)
+- Status: Accepted, bounded at unchanged Possible confidence via Step 5e path 2; recorded as [AF-CJ-108](../ACCEPTED_FINDINGS.md#af-cj-108)
 - Related: [CJ-108 source finding](CJ-108__ram__p16-screen.md), [CJ-108 attempt](../attempts/CJ-108__ram__20261217.md), [CJ-108 author script](../scripts/CJ-108__ram__p16-screen.py), [CJ-118 audit](../scripts/CJ-118__johnson__audit-cj108.py), AF-CJ-010.
 
 ## Claim
