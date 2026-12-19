@@ -5,8 +5,8 @@
   "date": "20261219",
   "source": "Cains_Jawbone_full_text.md",
   "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
-  "entry_count": 407,
-  "pages_with_sections": 80,
+  "entry_count": 516,
+  "pages_with_sections": 100,
   "categories": {
    "FRAME": "narrating act, tense, addressee or present situation of the telling",
    "GENDER": "gender marker applied to the speaker (strength noted per entry)",
@@ -3614,6 +3614,836 @@
      "layer": "scene",
      "quote": "I somewhat foolishly said to Henry, who gave a slack ear to me",
      "note": "Henry present, inattentive (“slack ear”)."
+    }
+   ]
+  },
+  "81": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker pushes a man (“the victim”) out of a window after pulling up his socks; cannot decode his last words; “I was no detective”.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I pulled up his socks for him, and heaved outward with all my strength. The window was no more dark. The fool, with any luck, was dead.",
+     "note": "Commits a killing by defenestration (strength needed: “all my strength”).",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "No, I could make nothing of that. But, thank goodness, I was no detective.",
+     "note": "Self-description: not a detective; cannot decode “Quails and Arty and Fakes”."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "The victim, for that I must now reluctantly call him, blocked all the sweet air from the window.",
+     "note": "Reluctant to call the man “victim”: a first-time or squeamish killer register."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "A babbled o’ green fields (sorry, even in retrospect the habit is catching)",
+     "note": "Habit of quotation (“the habit is catching”), with a Shakespearean deathbed tag; apologises to the reader."
+    }
+   ]
+  },
+  "82": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense (with present asides); a dog Bartholomew paws the speaker's ankles; “the third dog I had had in London”; Lapsang; addresses “you” about Henry; the Poet Laureate on Cain.",
+   "entries": [
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "Bartholomew pawed my ankles even, but I am not superstitious, to ladder danger, desiring sweet biscuits. They were so bad for him. He was the third dog I had had in London.",
+     "note": "Owner of a succession of London dogs; Bartholomew paws the speaker's ankles “to ladder danger” (stockings implied — see GENDER).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "Bartholomew pawed my ankles even, but I am not superstitious, to ladder danger",
+     "note": "A dog's paws risk laddering the speaker's stockings: a feminine-register reading in a 1934 setting (men's socks do not “ladder”); not conclusive.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "KIN",
+     "layer": "reflection",
+     "quote": "It was the first dog I noticed, and at the very beginning. You might have thought it strange for me to say these things, but you never knew Henry.",
+     "note": "Dogs numbered “first … third” as life markers; addresses a “you” who never knew Henry (Henry is past: “knew”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "gazing at the steaming Lapsang before me, I became lost in reverie",
+     "note": "Drinks Lapsang souchong tea."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I had looked upon carnal, bloody and unnatural acts.",
+     "note": "Witness (not stated actor) of violent acts; Hamlet's closing phrase."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I felt as if great asses of mice were pressing down on my head, with all the cold weight of my certainty.",
+     "note": "Head-pressure sensation; “asses of mice” (cf. Page 88 “mice were dancing on my little slab”, echo only)."
+    }
+   ]
+  },
+  "83": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a flower-seller in a London café/restaurant; English identity queried (“For I was, was I not?”); wants to learn Spanish; a sign brings Henry “cat-like”; an old man and a daughter-like companion.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Oh, to be in England ; how unquotable he had become. For I was, was I not? I must learn Spanish one of these days, only for that slow sweet name’s sake.",
+     "note": "Affirms being in England (with a doubt); wishes to learn Spanish for a name's sake (the “slow sweet name” unresolved)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I paused to pass my tongue over the dew distilled by the red rose, the sole survivor, and made a sign which brought Henry cat-like to me over the floor.",
+     "note": "Henry answers a sign “cat-like … over the floor” (a pet-like or servant-like movement; also the speaker tongues dew from a rose)."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "I paused to pass my tongue over the dew distilled by the red rose",
+     "note": "Licks dew from a flower: animal-coded gesture, but an affected human one is available.",
+     "strength": "weak"
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "The hoarse newsboys with their shouting of the late night final, as of accomplished mal de mer, disturbed me a little.",
+     "note": "Urban evening setting (late-night newspaper final)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Here the old man dropped some metallic object and his companion retrieved it with daughterly swiftness.",
+     "note": "Observes “the old man” and a daughter-like companion nearby."
+    }
+   ]
+  },
+  "84": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense; wishes “she” would explain why “the deceased wished us to know each other”; watches Barbara (yellow one-piece, tawny curls, bronze legs) by a pool; Alistair and his mother.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I wish she would tell me more. I wish she would give me some hint as to why the deceased wished us to know each other.",
+     "note": "Introduced to a woman at a dead person's wish; present tense."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "The tawny curls of her are springes to catch woodcocks, and more than woodcocks. She waves a towel capriciously, take it or leave it, at me.",
+     "note": "Barbara's curls as snares and a towel waved at the speaker: an attraction cue toward a girl; conventional male reading, not conclusive.",
+     "strength": "weak"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Auroral imbibitious have set Alistair on young uncertain feet once more, and he’s handsomely taken the Dagenham bus en route for the converted oast-house where his mother lives.",
+     "note": "Knows Alistair (a young drinker) and his mother's oast-house home."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Sitting here, stung by those wild gold waspish eyes, I wonder terribly. I wonder dreadfully. I do think it is a pity.",
+     "note": "Unsettled by the woman's “wild gold waspish eyes” (cf. Page 20 “golden eyes”, echo only)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "What would I do now, if the other leaned across and said what the blind sailor said?",
+     "note": "Imagines a declaration from “the other”."
+    }
+   ]
+  },
+  "85": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense retrospect at the end of “all the weary business”; schoolboy nickname puns on Kipling's “whiskified objectionable”; drives Henry home; an unlimited supply of “the stuff”.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "Often as a schoolboy they had guyed my name to a whiskified objectionable one. Whiskified objectionable was Kipling. And I blubbed with my face in the mackintoshes. But I thanked heaven that their childish jibe was true. I was still going strong.",
+     "note": "Schoolboy nickname derived from the speaker's name; the page glosses the key phrase as Kipling's (by general knowledge the “whiskified objectionable” figure in a Kipling school story is a drunken-sounding name); the name is not stated.",
+     "strength": "strong"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "memory",
+     "quote": "Often as a schoolboy they had guyed my name",
+     "note": "“as a schoolboy” — explicit: the speaker was a boy.",
+     "strength": "strong"
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I had, it occurred to me, been something of an automaton.",
+     "note": "Self-description: automaton-like."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "reflection",
+     "quote": "But wasn’t I thrusting my head, when bent on such a business in this street, into the twin mouths of two lions, of Mycroft’s brother and of the pale but multitudinous Blake?",
+     "note": "In a street associated with the great consulting detective's brother's brother (i.e. the fictional sleuth) and with a Blake: detective-fiction setting (street unresolved)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I put Henry’s keenness a few inches below the withered salt-cellar. I drove Henry home, and left him.",
+     "note": "Handles Henry's “keenness” at table and drives Henry home: Henry as an object or a passenger (both readings kept)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "A dog barked and mourned from the next room, but I could have all the stuff I wanted for ever.",
+     "note": "Unlimited “stuff” (drug) now available; a dog mourning next door."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "The murderer that is to be hung next day, how does he sleep? I only knew that all the weary business was ended.",
+     "note": "Self-comparison to a condemned murderer at the end of the business."
+    }
+   ]
+  },
+  "86": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense with present asides; employs “Caroline Jasmine” for “my guest”/“my patient”; a “tool I have used, and shall use again”; Mithradates inoculation; a “ravishing correspondent”; opens a verse quotation.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "That should be, I thought, a consolation for my patient.",
+     "note": "Calls the guest “my patient”: medical self-positioning.",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "Just because a tool I have used, and shall use again, turned, as it were, under my hand last week and said it?",
+     "note": "A human “tool” used and to be used again (present tense): manipulator of persons."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Next day I let Caroline Jasmine---what a name!---do her very damnedest for my guest.",
+     "note": "Sets “Caroline Jasmine” to work on a male guest (“What a man!”)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "Surely such a confirmed old tub-thumper would not have had the wit to think out the Mithradates inoculation for himself, and put it into practice?",
+     "note": "Thinks in toxicological terms (mithridatism) about a poison victim's resistance."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Also my ravishing correspondent would have told me.",
+     "note": "A “ravishing” female correspondent (cf. Page 54 Miss Doncaster's letter, echo only)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "I found myself thinking with a strange weakness of the poet’s lines :",
+     "note": "Introduces a verse quotation that continues at the top of a later page.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "87": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Opens with the verse tail “Of the old bold mate of Henry Morgan”; present-tense scene by “the little bay”; a Byzantine-beauty guest, Sanders, the dead man's letter.",
+   "entries": [
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Of the old bold mate of Henry Morgan.",
+     "note": "Verse tail (the “Henry” here is Henry Morgan of the poem, not the speaker's Henry).",
+     "strength": "strong"
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "My guest has, I think, a Byzantine beauty, as of a golden snake. Is she, or is she not, a little pale about the Gills?",
+     "note": "Present tense; a female guest."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I follow his gaze and see, as Henry saw when he was at home in Woodstock, twisted trees in front of the thick-windowed little house",
+     "note": "Henry once “at home in Woodstock”; a bayside house."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "She has let me see the original of the dead man’s letter. It is funny, it is rather fearful, to feel a wet skeleton hand putting hers into mine.",
+     "note": "Given the dead man's original letter; the dead man “puts” her hand into the speaker's (a bequest-introduction, cf. Page 84 “the deceased wished us to know each other”, echo only)."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "My guest has, I think, a Byzantine beauty, as of a golden snake.",
+     "note": "Appraises a woman's beauty; conventional male reading, not conclusive.",
+     "strength": "weak"
+    }
+   ]
+  },
+  "88": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; listens to “him” (stepson, third son); St. Wigbert's day and “Augustus … a chubby lad”; “a lot of good Tate”; a couple's first quarrel about distemper; “my little slab”.",
+   "entries": [
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "I did not entirely understand ; but I had a lot of good Tate.",
+     "note": "Consoled by sugar (“Tate”, cf. Page 48) when not understanding: pet/child reading; adult sweet-tooth alternative.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "I don’t know why, but I felt that mice were dancing on my little slab.",
+     "note": "“my little slab” (a sleeping-slab or a tombstone; cf. Page 82 “asses of mice … on my head”).",
+     "strength": "weak"
+    },
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "It was St. Wigbert’s day, I was told, and Augustus, I remembered, was a chubby lad. I was getting quite clever in that way.",
+     "note": "Day-date cue (St. Wigbert's day, 13 August by general calendar knowledge) and a chubby lad “Augustus” recalled; no self-naming."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I had got a little sick, too, of the way they went on ; like that Tom and Flora’s Jasmine.",
+     "note": "Knows Tom, Flora and Jasmine (named cats/people on Pages 22/46/79, echo only)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I always liked to listen to him.",
+     "note": "Attached listener to “him”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Yet I knew they’d get over that. I had.",
+     "note": "Has got over a first quarrel of his/her own."
+    }
+   ]
+  },
+  "89": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a moor, collops and Spey Royal; “I would give the rogue a chance”; a forger whose “signatures were his business”; the speaker's “panache” beneath the lips.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "Personally, as far as my stomach went, I could not love the deer so much, loved I not on a moor, with concomitant Spey Royal to drown the taste.",
+     "note": "Dislikes venison unless on a moor with Spey Royal whisky."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "speech",
+     "quote": "“Have you a good memory?” I asked. “Intermittent but long,” he answered. That signed his death warrant. Well, signatures were his business.",
+     "note": "The speaker's own question seals a forger's death warrant: judge-and-executioner stance.",
+     "strength": "strong"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I also had flaunted the panache---it lay at that moment beneath my lips---to the public without ever having been satisfied with it.",
+     "note": "A “panache” (plume) beneath the lips = a moustache reading (male); a literal feather in a dish is the alternative.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "The gold was being cleared out of the light ; the remaining silver was, how shall I say?, unsatisfactory.",
+     "note": "Gold/silver cleared from the light (cf. Page 62 “dissociate the last of the gold from the silver”, echo only)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "But even a momentary separation from anyone to whom one has just been introduced is almost unbearable.",
+     "note": "Maxim on new acquaintance (cf. Page 53 introduction, echo only)."
+    }
+   ]
+  },
+  "90": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a soigné restaurant with glacial parquet; an old gentleman with a deer-stalker; a distant dog's howling; Whistler's jibe to Oscar taken personally; endeavour “in the future”.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "reflection",
+     "quote": "You will, Oscar, you will. Whistler’s jibe I had always taken personally.",
+     "note": "Takes Whistler's “You will, Oscar, you will” personally: either the speaker is an Oscar, or the speaker identifies with a wit who steals others' phrases; both readings kept.",
+     "strength": "strong"
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Was all my endeavour to be in the future? Would I never do anything in the present? It all seemed so fatuous.",
+     "note": "Self-doubt about acting rather than planning."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I considered within myself what such an obvious hermit could be doing among the brilliant lights of this notoriously soigné place.",
+     "note": "Setting: a fashionable, notoriously soigné restaurant with glacial parquet."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "Gathering a fungus in the other golden ruin before me",
+     "note": "Eats (a mushroom in a dish)."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "A dog was patently sorrowing in the distance. The two had their heads close together. The poor brute’s howling bothered me, and I was glad when it ceased.",
+     "note": "Disturbed by a dog's howling (cf. Page 85 “A dog barked and mourned from the next room”, echo only).",
+     "strength": "weak"
+    }
+   ]
+  },
+  "91": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker's name is that of Newbolt's admiral and Shakespeare's sergeant; student nickname “the Smiler with the Knife”; capitalises the third letter; the “Blue Rocket” poison; a Black Museum with Cadaver Charlie's eyeball.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "In my youth I had been worried that I bore the same name as Newbolt’s admiral and Shakespeare’s sergeant, and it had irked me when, in my student days, I had been known as the Smiler with the Knife. Afterwards I found it better in practice to capitalise my third letter.",
+     "note": "Name shared by Newbolt's admiral and Shakespeare's sergeant; third letter capitalised (a Mac/Mc-type surname by the clue's logic); student nickname “the Smiler with the Knife” (a Chaucer phrase).",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "The Blue Rocket was still going down next day ; in fact, I knew too much to let it go up. It even seemed to be succeeding.",
+     "note": "Administers “the Blue Rocket” (a folk name of aconite) with expert knowledge.",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "The snowy-banded, dilettante, delicate-handed? At least I was the last. I would not say at last I was the least.",
+     "note": "Claims to be “delicate-handed” (a Tennyson epithet for a priest): fine manual skill."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I tried to interest him in my little Black Museum, and indeed elicited a frisson with the preserved eyeball of the well-known and respected Cadaver Charlie.",
+     "note": "Keeps a private “Black Museum” of crime relics."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "It looked, though, as if Henry had been playing about with this exhibit. I would have to take steps.",
+     "note": "Henry tampers with the exhibit; the speaker will discipline him."
+    }
+   ]
+  },
+  "92": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; indulgence now versus earlier days; oysters; a great aunt's bombazine knee and nursery stories; a watch as mentor; closes with a verse quotation.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "My earlier days had been so different. There hadn’t been the comfort, the sense of indulgence, or of adventure, that there was now.",
+     "note": "Earlier life poorer in comfort and adventure."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "Cascading down the bombazine of my great aunt’s knee, what futility! When all her desire had been to give me a lap.",
+     "note": "Childhood with a great aunt (bombazine = mourning dress) who wanted the speaker on her lap: child or small pet reading."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "memory",
+     "quote": "When all her desire had been to give me a lap. What frustration of her, and incidentally of myself, when to be nursed by her and to submit to her stories had meant access to that secret caddis-hoard of Devona or of minty humbugs.",
+     "note": "Nursed on a lap for access to sweets: a child's memory in the plain reading; lap-animal reading available.",
+     "strength": "weak"
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I bit into the last of the oysters and someone carried away the shells.",
+     "note": "Eats oysters (served)."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "My eyes had groped foolishly at the barren moon of the near-by clock, and then fallen away. My watch must be my mentor.",
+     "note": "Weak eyes cannot read a clock; relies on a watch (cf. Pages 74/75 eyes, echo only)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Yet now my heart leaps, O beloved!",
+     "note": "Verse “my” belongs to the quoted poem.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "93": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Opens with a verse tail (“I’m dying to-night”); past-tense; two literary tags; an aching head with “Bunny and Perry” debating; suspects “the erstwhile cleanser of my old headgear” and “the other”.",
+   "entries": [
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "But M’Cullough he died in the sixties, and---well,\n                I’m dying to-night. . . .",
+     "note": "Verse tail: “I’m dying” is the poem's speaker, not the narrator.",
+     "strength": "strong"
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I knew, after arguing it out from one side of my aching head to another---those little Bunny and Perry, Pro and Con, had been at it hammer and tongs on the centre court between the two lobes of my brain",
+     "note": "Aching head; internal debate personified as tennis players (cf. Page 97, echo only)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "that if I had no tangible proof against the erstwhile cleanser of my old headgear, I had merely a thistledown of semi-conviction against the other.",
+     "note": "Weighs proof against two suspects, one a former hat-cleaner (the speaker owns “old headgear”): investigator stance."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "Had not the author of Wails of a Tayside Inn said of them that they were the living poems and that all the rest were dead?",
+     "note": "Literary allusion habit (a comic misnaming of the Longfellow title)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Anyway their hour had come and was now over ; just but emphatically over, and I could not be sorry.",
+     "note": "Unregretful at the ending of “their hour”."
+    }
+   ]
+  },
+  "94": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; sees “my own name through the window, printed there in great letters”; a last night of farm labour; Colonel Anthony commemorated; Henry waiting; children.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "scene",
+     "quote": "And I tell you I found it awe-inspiring enough to actually see my own name through the window, printed there in great letters for the gaze of all and sundry. With a blush I concentrated again on Henry",
+     "note": "The speaker's own name appears printed in great letters outside a window (a shop sign, poster or hoarding); the name is not given; the speaker blushes.",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "Agriculture was to take back her own, it seemed, and I rejoiced to have my last night of the bent broad back.",
+     "note": "Ends a stint of farm labour (“bent broad back”): a broad-backed labourer self-image."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "It was here, of course, they commemorated Colonel Anthony every year. Good luck to him.",
+     "note": "Location: a place that commemorates “Colonel Anthony” yearly (unresolved)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Really I didn’t like the children. A little he and she bounced in, half settling on my side like sparrows",
+     "note": "Dislikes children; two children settle beside the speaker."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "How could I concentrate? And Henry was waiting for me.",
+     "note": "Henry waits for the speaker."
+    }
+   ]
+  },
+  "95": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the Café Royal; “Holy Mr. Herbert”; gives “my swan a drink” (ink), takes up a pen and writes “him” a full account of “the horrid act”, neglecting “my contact with his infancy”.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "Leda and Hebe, I gave my swan a drink, and then drew a sheet of notepaper towards me. I took up my pen, after having laid it down again and again, and, seeing that the ink was sufficient, plunged in.",
+     "note": "Fills a pen (a “swan” — Swan was a fountain-pen make, general knowledge) and writes a confession-letter; the writer-with-a-pen role (cf. Page 1 “Aquarius”, echo only).",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "In clear terse phrase, utterly neglecting my contact with his infancy, I told him all, hour by hour, day by day, from the inception to the culmination of the horrid act.",
+     "note": "Confesses “the horrid act” in full to a man the speaker knew in his infancy (cf. Page 70 “babbled at me knee”, echo only).",
+     "strength": "strong"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "utterly neglecting my contact with his infancy",
+     "note": "Older-generation link to the addressee."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I knew, of course, that if I got there in five minutes I would have double the time for my by no means suburban hops at the Café Royal",
+     "note": "Frequents the Café Royal (London) for “hops” (drinks or dances)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I felt so much at one with Holy Mr. Herbert. Or Mr. Haddock did he call himself?",
+     "note": "Identifies with “Holy Mr. Herbert” (George Herbert / A. P. Herbert's Haddock pun)."
+    }
+   ]
+  },
+  "96": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense in a tea-room (Golden Tips, Loganberry Kiss); awaiting “the possible her”; Catharine at the altar; a war memory “outside Jifjaffa” reading an Ode to the Padre; Scots tag.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "While I am waiting for it, and for the possible her, I study the only literature before me. What is a Loganberry Kiss?",
+     "note": "Present tense; waits for a woman in a tea-room with a sundae menu (cf. Pages 43/47/63, echo only)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "The whole business reminds me of the time we lay outside Jifjaffa, and the Padre said to me : “I would rather have written that poem than take castor oil in the morning.” I had been reading him my Ode on the Intimations of Immorality in Early Childhood.",
+     "note": "War service (“we lay outside Jifjaffa” — a Sinai place-name, general knowledge) with a Padre; writes verse (an Ode).",
+     "strength": "strong"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "memory",
+     "quote": "the time we lay outside Jifjaffa, and the Padre said to me",
+     "note": "Encamped with a Padre on campaign: a soldier reading (male in a 1914–18 context); a nurse reading is possible but weaker.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "Now I think I will try a cup of what they insolently call Golden Tips, a find young Tippy Tea.",
+     "note": "Tea connoisseur (source spelling “find”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "How vividly, whenever I adventure on stew now, I remember the stew we had that night.",
+     "note": "Stew as a memory trigger."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "It gars me grue, if I may be permitted the expression.",
+     "note": "Scots idiom used self-consciously (cf. Page 43 Scots speech, echo only)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "It is strange to think that Catharine is even at this moment turning a Somerset in front of the altar.",
+     "note": "Knows a Catharine being married at this moment."
+    }
+   ]
+  },
+  "97": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; wakes to “Bunny and Perry” tennis talk; “a thing I had never done before”; looks at Henry, feels sick, takes two pills; tennis-to-rowing venue; Dorset verse; John Ayrton.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "That was the day when I was going to do a thing I had never done before. I looked at Henry, and felt a little sick. I took two pills.",
+     "note": "A first-ever deed planned for the day; nausea; self-medicates with two pills.",
+     "strength": "strong"
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I had too soon---perhaps I did not want to go even so quickly as my ordered slowness---exchanged a tennis venue for a rowing one.",
+     "note": "Moves from a tennis venue to a rowing one, under “ordered slowness” (medical or self-imposed pace)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I was not in Dorset ; but I murmured to myself that Ellen Brine of Allenburn would never mwore return.",
+     "note": "Not in Dorset; quotes a Dorset-dialect poem."
+    },
+    {
+     "cat": "SELF",
+     "layer": "memory",
+     "quote": "I had never at school looked upon him as in any sort a healer. I had, infact, never heard of John Ayrton then.",
+     "note": "Schooldays recalled; “John Ayrton” (Paris) a medical name learned later (source spelling “infact”)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Oeuvre ton ame et ton oreille au son de ma mandoline : pour toi j’ai fait, pour toi, cette chanson cruelle et caline.",
+     "note": "French song lines: the “ma/j’ai” belong to the song.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "98": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; pays “him” slowly to study his face; present-tense medical judgement of him; a “sedulous ape” departs; thinks of May; sunset over the Quarry hills.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "He stood and looked down at me ; but I was not to be hurried. The money changed hands slowly ; for I wished to be able to describe him.",
+     "note": "Pays a man (or is paid) while memorising his face for later description: witness-minded."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "He seems to have had a great confidence in the opinion of his physicians. I am glad, however, that he made up his mind at the last to some definite course of action, and acted under proper medical advice. But there were doctors and doctors, I would have to think seriously of that.",
+     "note": "Judges a man's relation to “his physicians”, “doctors and doctors”: medical-world insider or sceptic."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "My heart dilated as soon as the sedulous ape had got out from me.",
+     "note": "Relief at the departure of a “sedulous ape” (an imitator, a Stevenson phrase)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Whom should I trust with that? I thought of May. May be. May be not.",
+     "note": "Considers trusting “May” (cf. Pages 71/80, echo only)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "Sunset was already reddish-purple above the Quarry hills, like a bruise on the breast of the evening.",
+     "note": "Setting: sunset above the “Quarry hills” (unresolved)."
+    }
+   ]
+  },
+  "99": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a woman with a mauve love-knot; “she wasn’t the one I’d killed”; a dry shampoo “on the old chest”; “three more left”.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I was old enough to remember her ; she wasn’t the one I’d killed.",
+     "note": "Admits a killing of a woman (“the one I’d killed”), distinguishing her from another woman remembered; “old enough to remember her” places the speaker's age relative to Jasmine.",
+     "strength": "strong"
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "I had had a dry shampoo that morning, a thing I adored, especially on the old chest. Rather a waste of time, though, as it turned out.",
+     "note": "A dry shampoo “on the old chest” (chest fur of a dog is one reading; a human's chest hair or an idiom another).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I had had a dry shampoo that morning, a thing I adored",
+     "note": "Adores grooming (dry shampoo): feminine-register in 1934 if human; neutral if animal.",
+     "strength": "weak"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "Suddenly I felt that I had put my foot in it. Still I had three more left.",
+     "note": "“three more left” — feet (four-legged reading) or chances/attempts; both readings kept."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "Still I had three more left.",
+     "note": "After putting “my foot in it”, three feet remain: a four-footed animal reading; idiomatic alternative (three more attempts).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "as Jasmine might so easily have called them. I was old enough to remember her",
+     "note": "Remembers Jasmine (named on Pages 22/46/86/88, echo only)."
+    }
+   ]
+  },
+  "100": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense; a dying speaker who “cannot” get up; worked for “the old dead” as Henry did; a gloating woman; Scotland Yard; farewell to Henry; the page ends mid-word.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "If I could get up, as, believe me, I cannot, I would have a thing to say to her.",
+     "note": "Immobile, dying (present tense); addresses the reader (“believe me”).",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "I dimly guess why the old dead so wanted this. I had worked for him, Henry had worked for him.",
+     "note": "Employed by “the old dead” alongside Henry."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "You know not how ill’s all here, about my heart ; but I know.",
+     "note": "Heart failing (Shakespearean tag applied to the self)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Henry, I feel it, is for the first and last time getting out of hand. Good-bye, Henry. He drops awa. . . . .",
+     "note": "Henry slips from the speaker's hand at death (object or companion reading); the page ends mid-word.",
+     "strength": "strong"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "She lolls over at me gloating, her mouth blood-tinted on the puma freckle of her beauty.",
+     "note": "Watched by a gloating woman; no self-gender cue beyond the adversarial female (weak).",
+     "strength": "weak"
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Here I shake off the bur o’ the world, man’s congregation shun.",
+     "note": "Dying self-statement via a Shakespearean phrase."
     }
    ]
   }
