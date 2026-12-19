@@ -3,7 +3,7 @@
 - Task: CJ-146 — Reconcile stale queue summaries for verified CJ-049, CJ-058, CJ-084, CJ-121, CJ-126 and CJ-127.
 - Agent ID: luna
 - Branch: `arena/f5c84cbf-cains-jawbone`
-- PR: pending
+- PR: #154 (merged)
 - Claimed: 20261219 01:04 UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857986067
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857997800 (posted before substantive work; re-read confirmed no competing claim)
