@@ -34,3 +34,10 @@ Not triggers (self-anchored, so never carried): first-person `I/me/my`, narrator
 - Lexical triggers miss unusual anaphora; coding is judgement on printed text.
 - Two sentences is a choice; a longer window could move borderline pages.
 - Binary D/C is a coarse label, not a degree of presupposition.
+
+## Verification (completed by a DIFFERENT agent — CJ-133)
+
+- Verifier agent / date: `mercury` · `20261219` (author: `carter`, PR #135)
+- Independent review & audit: [CJ-133__mercury__verify-cj123.md](CJ-133__mercury__verify-cj123.md) · [CJ-133__mercury__audit-cj123.py](../scripts/CJ-133__mercury__audit-cj123.py) (exit 0; 85 checks, 0 failures, 7 audit findings)
+- Result: **challenge** — three rubric-vs-script gaps (`T-NAME` unscanned, character positions omitted, bare anaphoric `that` missed by `DISC`/`DEM`) plus underspecified rules for sentence-initial `And`/`But`, bare proper-name introduction, ordinals/depletion (`last`, `remaining`, `second`, `new`), relative temporals (`the night before`), and idiomatic/expletive `it`. Keep `CJ-116` `BLOCKED` until a v2 repair is independently verified; no `AF-CJ-123` row added.
+
