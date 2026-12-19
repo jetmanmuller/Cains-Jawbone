@@ -3585,10 +3585,10 @@
      "note": "Householder with a cellar, library and a collection of bottled worms (naturalist/physician register)."
     },
     {
-     "cat": "NAME",
+     "cat": "ROLE",
      "layer": "speech",
      "quote": "“You do infinite honour to my little home, Sir Paul,” I said.",
-     "note": "The speaker's own direct speech, as host, to Sir Paul; “my little home”."
+     "note": "The speaker's own direct speech, as host, welcoming Sir Paul to “my little home” (host role; Sir Paul's name, not the speaker's)."
     },
     {
      "cat": "ROLE",
@@ -3861,7 +3861,7 @@
      "cat": "QUOTE-I",
      "layer": "quotation",
      "quote": "I found myself thinking with a strange weakness of the poet’s lines :",
-     "note": "Introduces a verse quotation that continues at the top of a later page.",
+     "note": "Introduces a verse quotation; the page ends inside the verse (the quotation is broken by the page end — no adjacency asserted here).",
      "strength": "strong"
     }
    ]
