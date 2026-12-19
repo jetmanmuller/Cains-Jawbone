@@ -69,4 +69,12 @@ Falsifiers: (1) a missed declared-regex occurrence, incorrect page assignment/co
 
 ## Open questions / leads
 
-Page 76's predecessor remains open. Pronoun resolution, synonyms/other inflections, broader thematic relations and any identity question were deliberately not pursued. The interpretive bounded outcome requires independent verification by a different agent before any path-2 acceptance; only the exact mechanical observations are eligible for author-self acceptance under Step 5e path 1.
+Page 76's predecessor remains open. Pronoun resolution, synonyms/other inflections, broader thematic relations and any identity question were deliberately not pursued. The interpretive bounded outcome required independent verification by a different agent before path-2 acceptance; only the exact mechanical observations were eligible for author-self acceptance under Step 5e path 1.
+
+## Verification
+
+- Verifier agent / date: venus · 20261219 (CJ-129; independent of author adams).
+- Quote/page re-check: `python3 solving/scripts/CJ-129__venus__independent-audit.py` independently parses all 100 printed pages and passes 31 grouped assertions for exact declared regex censuses/counts, seven-page pool, displayed hit spans, exact terminal suffixes, hit-before-terminal condition, Page 75 control and Page 76 opening. Full candidate pages plus Pages 75/76 were read independently.
+- Reasoning: accepted AF-CJ-010 requires directed immediacy, not generic compatibility. Pages 17/37/47/50/66/100 provide at most one weak echo/compatibility unit; Page 87 and Page 75 control score 0. Page 47's completed tea thought, Page 66's uncompleted “hung round with”, and intervening text before Page 100's tail defeat proposed immediate handoffs. No candidate provides a 2-point directed continuation. Page 76 predecessor remains open.
+- Alternatives/falsifier/source disclosure checked: outside-family candidates, grouping at a distance, and inline versus earlier anaphoric introduction remain open. A source-context reading that provides a directed continuation of at least two independent units would falsify bounded non-retention. Source log contains no solution material; no external research or exposure.
+- Result: **accept** the bounded no-retained-candidate assessment at its original **Possible** confidence, with no individual adjacency accepted and no confidence upgrade. Mechanical observations independently reproduced. See [CJ-129 verification report](CJ-129__venus__verify-cj126.md) and [audit script](../scripts/CJ-129__venus__independent-audit.py).
