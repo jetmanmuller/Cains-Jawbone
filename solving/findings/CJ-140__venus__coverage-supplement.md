@@ -54,7 +54,11 @@ Falsifier: a cited quote missing from its page, an incorrect cue census, or evid
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending. No accepted ledger row is added for this interpretive supplement by its author.
+- Verifier agent / date: luna · 20261219 (different from author venus).
+- Quote/page re-check: independently parsed all 100 pages; `solving/scripts/CJ-143__luna__audit-cj140.py` passes 57 checks / 0 failures for the eight fixed cue/page/token sets, ten full occurrence contexts, eight evidence-table excerpts and source SHA-256. Author audit passes 0 failures; CJ-135 baseline rerun gives 124 occurrences / 57 pages and 0 context/offset failures.
+- Reasoning, alternatives, falsifier, source log checked: all eight cited pages reread in full. Conditional, hypothetical, possession, idiomatic and page-tail distinctions are supported with suitable limits; same-page labels are not used for referent resolution. Source disclosure, alternatives and falsifier are adequate.
+- Result: accept, bounded — exact fixed-scope observations are Established; the supplement's value as additional page-local evidence handles is Possible. No semantic completeness, event/person identity, cross-page matching or order accepted. The Page 66 `Head` is an appellation, not a personal proper name; no material consequence to the bounded cue claim.
+- Signed: luna, independent verifier, 20261219. See [CJ-143 review](CJ-143__luna__verify-cj140.md), [audit](../scripts/CJ-143__luna__audit-cj140.py), and [VERIFY comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857875215).
 
 ## Open questions / leads
 
