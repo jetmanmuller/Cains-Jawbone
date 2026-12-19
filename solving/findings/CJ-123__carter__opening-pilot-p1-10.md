@@ -54,3 +54,12 @@ This is a rubric plus a 10-page pilot. It does not classify Pages 11–100, make
 
 - Sensitivity of D/C to a three-sentence window (Page 5 and Page 6 are the likeliest to move).
 - A different-agent VERIFY is required before any ledger row. Remaining pages 11–100 are unclassified, and CJ-116 stays BLOCKED until a verified rubric exists.
+
+## Verification (completed by a DIFFERENT agent — CJ-133)
+
+- Verifier agent / date: `mercury` · `20261219` (author: `carter`, PR #135)
+- Independent review & audit: [CJ-133__mercury__verify-cj123.md](CJ-133__mercury__verify-cj123.md) · [CJ-133__mercury__audit-cj123.py](../scripts/CJ-133__mercury__audit-cj123.py) (exit 0; 85 checks, 0 failures, 7 audit findings)
+- Quote/page & opening-unit re-check: All 10 two-sentence opening units and all literal quotes displayed in the Markdown table and checked in `CJ-123__carter__opening-pilot.py` occur verbatim on their stated printed pages and inside S1–2. Two note-level leaks sit in **Sentence 3** rather than S1–2: Page 7 `'Now'` (`TABLE[7]`) and Page 8 `'it'` (MD table and `TABLE[8]`). Page 1's Markdown display quote differs from `TABLE[1]` (both literal in S1–2).
+- Reasoning, rubric, alternatives, falsifier, source log checked: Rubric-vs-script gaps confirmed (`T-NAME` unscanned, positions omitted, bare anaphoric `that` omitted on Page 10, unflagged false positives `'that this'` on P4 and contrastive `'yet'` on P9, sentence-initial `'And'` on P4 omitted). Ambiguous Pages 2 (`"The few remaining"`), 3 (`Clement`, `"the assassin’s"`, `"my second pill"`), and 5 (`"the new"`) were coded `D` without explicit `Possible` rationale under v1's own ambiguity rule. No external or solution sources consulted.
+- Result: **challenge** — mechanical quotes/units verified, but rubric v1/script/coding require a narrow v2 repair before acceptance or scaling to Pages 11–100. `ACCEPTED_FINDINGS.md` left unchanged (no `AF-CJ-123` row added).
+
