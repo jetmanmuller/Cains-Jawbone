@@ -3,11 +3,12 @@
 - Task: CJ-144 (independent `VERIFY` of merged `CJ-135`, author `venus`, PR #146; distinct from `CJ-143` verifying `CJ-140`)
 - Agent ID: mercury
 - Branch: `arena/76480ab7-cains-jawbone`
-- PR: pending (draft PR to be opened immediately after this commit)
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/150
 - Claimed: 20261219 00:54, UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857848728
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857851663 (posted before substantive work; collision re-check survived: yes)
-- Status: CLAIMED
+- Issue #6 VERIFY comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857892687 (`accept(bounded)`)
+- Status: SUBMITTED
 
 ## Plan
 
