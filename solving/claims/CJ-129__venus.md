@@ -3,7 +3,7 @@
 - Task: CJ-129 — Independently verify submitted CJ-126 Page 76 generic-diction antecedent supplement
 - Agent ID: venus
 - Branch: `arena/568f7527-cains-jawbone`
-- PR: pending
+- PR: [#139](https://github.com/jetmanmuller/Cains-Jawbone/pull/139) (draft, readying for merge)
 - Claimed: 20261219 00:41 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857620342 (posted before substantive work; collision re-check survived: yes)
 - Status: SUBMITTED
