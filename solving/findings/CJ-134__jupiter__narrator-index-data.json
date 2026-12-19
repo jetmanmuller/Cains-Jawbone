@@ -5,8 +5,8 @@
   "date": "20261219",
   "source": "Cains_Jawbone_full_text.md",
   "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
-  "entry_count": 201,
-  "pages_with_sections": 40,
+  "entry_count": 303,
+  "pages_with_sections": 60,
   "categories": {
    "FRAME": "narrating act, tense, addressee or present situation of the telling",
    "GENDER": "gender marker applied to the speaker (strength noted per entry)",
@@ -2050,6 +2050,782 @@
      "layer": "scene",
      "quote": "Long she was ; but I did not linger to pay court to her.",
      "note": "Passes Long Ditton (“Thames Ditton’s sister”) without stopping: route through Surrey."
+    }
+   ]
+  },
+  "41": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker is married to Henry and speaks of “my husband’s training”; an adventurous youth; London shopping; closes with Henry's favourite verse quotation.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "memory",
+     "quote": "But it was not till my marriage with Henry that old Charles Goodfellow dared to hint that I was going gay.",
+     "note": "Married to Henry: in the 1934 register a wife; “going gay” = living fast.",
+     "strength": "strong"
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "my marriage with Henry",
+     "note": "Spouse: Henry.",
+     "strength": "strong"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "But it was still the first dog, I couldn’t help realising that, after my husband’s training.",
+     "note": "“my husband” — explicit: the speaker is a wife.",
+     "strength": "strong"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "after my husband’s training",
+     "note": "Trained by the husband (in what, unstated); “the first dog” as an occasion marker (cf. Page 11 “second dog”, echo only)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "memory",
+     "quote": "I looked back on my own youth ; I had been about a bit, as they say ; sometimes, to catch a whale, I had cast a sprat over the windmill.",
+     "note": "Self-described adventurous, unconventional youth."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Poor lonely little Bat.",
+     "note": "Pities “little Bat” (a dog named Bart appears on Pages 15/82; echo only)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "had I a mind to go there, I could now get moled and isled on the Selfridget side, though by no means in Bond Street. When I said means, I meant of course lawful ones.",
+     "note": "London shopping register (Selfridges / Bond Street); insists on “lawful” means."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Then I remembered Henry’s favourite quotation :",
+     "note": "Introduces a verse quotation (shipboard ballad); first-person wording in the verse belongs to the poem.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "42": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Opens mid-verse (continuation of an embedded quotation); the speaker addresses “you”, admires a tall woman's voice and “envied Henry”, and studies figures moving in a brown surface.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I assure you I had not seen her enter  but suddenly I was electrically aware that she was sitting near me.",
+     "note": "Addresses a “you”; double space before “but” is in the source."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I had let Henry guide me.",
+     "note": "Guided by Henry."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "reflection",
+     "quote": "She was very tall ; sometimes, I think, tallness is an excellent thing in women.",
+     "note": "Appraises women's stature; conventional male register, not conclusive.",
+     "strength": "weak"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "Her voice purred in my quick ears ; I thought of a jaguar on a lean bough, and envied Henry.",
+     "note": "Envies Henry in relation to the woman (reading: as her companion); attraction cue.",
+     "strength": "weak"
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "my quick ears",
+     "note": "Acute hearing (cf. Page 14 “My ears were becoming attuned”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "The surface was clear brown, and I discerned white figures within ; stars, and a little heart, mirabile dictu, were moving inside.",
+     "note": "Reads figures in a brown liquid surface (tea-leaf or drink reading; object unresolved)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Then I,\n                as was meet…",
+     "note": "Verse “I” at the page top belongs to the quoted poem, not to the narrator.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "43": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense at a table of named sundaes near “the Dawn”; Ecky's reported speech gives Ecky's name, not the speaker's; the speaker's income depends on a steady hand and on “Aquarius”.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "This is good. She accepts Lover’s Delight from me. She has spoken very little ; but she urges me to make trial of a Banana Split.",
+     "note": "Present tense; a woman opposite accepts a sundae from the speaker."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "speech",
+     "quote": "Alexander’s my name. They ca’d me Ecky when I was a boy. Eh, Ecky! Ye’re a awfu’ old man. Emotional stuff.",
+     "note": "Scots-dialect words of/about Ecky (Alexander) passing to the Dawn; the self-naming is Ecky's, not the narrator's (the narrator comments “Emotional stuff”).",
+     "strength": "strong"
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "I almost wish I took it. The hard stuff, I mean ; but it would ruin my hand.",
+     "note": "Abstains from hard liquor to protect the hand (cf. Page 17 “bad for the hand”)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "Where would my income be if Aquarius were to turn Gemini?",
+     "note": "Income depends on a steady single hand; “Aquarius” is the name of the pen on Page 1 (echo recorded, no page link asserted) — a livelihood by the pen/hand."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I have only known her a few minutes ; but I hate to think she would change",
+     "note": "New acquaintance with the woman opposite who speaks of “a doctor friend of hers”."
+    }
+   ]
+  },
+  "44": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; Hodge smokes St. Bruno; the speaker follows “Henry’s problem” (second wife's brother, burned marriage certificate) and recalls a fonda in Vera Cruz.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I sometimes wish, and I wished then, that I had the gift of telling, or at least of following, a story vividly.",
+     "note": "Self-described poor story-teller/follower."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "memory",
+     "quote": "Smells meant a lot to me ; I was back in a twinkling at the old fonda in Vera Cruz, and almost saw the young fruit merchant laying down his guitar and wiping the blood off the strings with a kenspeckle handkerchief.",
+     "note": "Has been in Vera Cruz (Mexico); smell-triggered memory of a bloody scene."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "But I must, I felt, at all costs get back to Henry. The position was this : the second wife’s brother had begun to suspect.",
+     "note": "Following Henry's predicament (a second wife; a half-burned marriage certificate)."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "Hodge, in the luxury of his first St. Bruno, kept on exacerbating the corner of my eye by fingering his sebaceous arrangement.",
+     "note": "Hodge (with a wen, as on Page 26) distracts the speaker."
+    }
+   ]
+  },
+  "45": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; an observer unsure of Henry's name who has watched “the doctor leading the old man up the garden” many times; lives alone in a building of flats and eavesdrops at doors.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "I had seen Henry---surely I had heard him called so---bending innocently over an innocent corpse of his own making.",
+     "note": "An onlooker who knows Henry only by overheard name."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "And I had also seen the doctor leading the old man up the garden, not once or twice, but many times.",
+     "note": "Has repeatedly watched “the doctor” lead “the old man up the garden” (cf. Page 29's “I led the old mineralogist up the garden”, echo only)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "But one was so helpless alone in a great building of many flats : I was glad I had not given up stealing at the doors.",
+     "note": "Lives/stays alone in a block of flats; habitually “steals at the doors” (eavesdrops)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I stayed myself with devilled Epicam and Royans aux Achard, levered into me with Peter Barleys and washed down and out, foul thought, with Villacabras.",
+     "note": "Elaborate solitary meal (tinned delicacies; a drink)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "I remembered that when Hélène told him of her attachment he gave up brandy. And took to absinthe.",
+     "note": "Knows the history of “that half Pole, half Frenchman” and Hélène."
+    }
+   ]
+  },
+  "46": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; family purity and an island ancestry with a “Maltese” rumour; the speaker detests being called “Hal”; killed a Tom “in the matter of Jasmine”; given a chop.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "I could have told---it was bad that day---how I detested being called Hal. It was she that did it.",
+     "note": "The speaker is called “Hal” by “she” and detests it.",
+     "strength": "strong"
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I had always been rather a stickler for purity in family life.",
+     "note": "Self-description: stickler for family purity."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "reflection",
+     "quote": "That scandalous rumour of a Maltese landing on our island and seducing an ancestress of mine---or was it an ancestor?---from the path of duty, I never had and never would believe.",
+     "note": "Island ancestry threatened by “a Maltese”: readable as a breed-purity joke (Maltese dog) or as a human Maltese sailor; the speaker is unsure of the ancestor's sex.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "KIN",
+     "layer": "reflection",
+     "quote": "an ancestress of mine---or was it an ancestor?",
+     "note": "Island-born lineage (“our island”)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "If I had had a real education, instead of just listening to him",
+     "note": "No formal education; learned by listening to “him”."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "memory",
+     "quote": "Some Tom, not the one I killed in the matter of Jasmine, had done that, I gathered.",
+     "note": "The speaker killed “Tom” in the matter of Jasmine (a cat on Page 22): a tom-cat killed by an animal is one reading; a man named Tom another.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "He was enthusiastic and provided a chop for me",
+     "note": "Fed a chop by “him”."
+    }
+   ]
+  },
+  "47": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense; Babs and “the figure opposite me”; a verandah memory of tropical heat (“even in England”); tea and sundae names; “Henry does not like it at all”.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "But, looking across at the figure opposite me, I realise that it is actually she and not Babs that has got me.",
+     "note": "Present tense; smitten by the woman opposite rather than by Babs."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "memory",
+     "quote": "We were sitting in the verandah in the dead, hot, close air, gasping and praying that the black-blue clouds would let down and bring the cool. I always think of that, even in England.",
+     "note": "Has lived through a tropical hot season abroad (verandah, awaited rains); now in England."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "she is strong enough to wean me from my thoughts of Orange Pekoe to a Special Orange Supreme.",
+     "note": "Tea drinker (Orange Pekoe) tempted to a sundae."
+    },
+    {
+     "cat": "KIN",
+     "layer": "reflection",
+     "quote": "Got me, that is a terrible conjunction of two little words ; Henry does not like it at all.",
+     "note": "Henry as an arbiter of usage (present tense)."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "it is actually she and not Babs that has got me",
+     "note": "Attraction to a woman; conventional male reading, not conclusive.",
+     "strength": "weak"
+    }
+   ]
+  },
+  "48": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; hoards sugar under the gas fire; “a sad dog”; Ecky nearly falls on the speaker's nose; “he” calls “her” Crataegus Oxyacantha (hawthorn = May).",
+   "entries": [
+    {
+     "cat": "SPECIES",
+     "layer": "reflection",
+     "quote": "I had always thought that Tate essentially meant sugar. This I liked almost next to anything, though mostly not at once, but under the gas fire and pulled out when there was nobody else.",
+     "note": "Hides sugar under the gas fire and retrieves it when alone: a pet's or child's habit; alternative: eccentric adult.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "But I didn’t think he would tast so good ; I preferred the sugar one.",
+     "note": "Prefers “the sugar one” (Tate) — “tast” is the source spelling."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "reflection",
+     "quote": "I became convinced that I must be a sad dog ; I tried to remember all the times when one of the other sex had preoccupied me, and we had been oblivious of all else.",
+     "note": "“a sad dog” is a rake idiom but literal if the speaker is a dog; “one of the other sex” leaves the speaker's sex unstated.",
+     "strength": "weak"
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "When I greeted him he nearly fell on my nose.",
+     "note": "Ecky, drunk, nearly falls on the speaker's nose: low stature or face-forward greeting (animal reading possible).",
+     "strength": "weak"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I met Ecky that evening, he was very happy ; but just about all in.",
+     "note": "Acquainted with Ecky (named on Page 43 as Alexander, echo only)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I knew it by the way he laughed, and I too rolled about.",
+     "note": "Shares the joke physically (“rolled about”)."
+    }
+   ]
+  },
+  "49": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense with habitual present; the speaker is “a simple soul”, dazed, developing “a yen for Henry” at first introduction; closes with a Blake-style verse quotation.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I always feel a bit dazed on these occasions, and was so then.",
+     "note": "Habitually dazed “on these occasions”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I am a simple soul, and I must confess that I was rather thrilled.",
+     "note": "Self-description: simple; thrilled."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I was developing a bit of a yen for Henry, though this was my first introduction to him.",
+     "note": "Attraction (“yen”) to a fascinating man at first meeting; a female reading is conventional, not conclusive.",
+     "strength": "weak"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "this was my first introduction to him",
+     "note": "First meeting with Henry on this page's occasion."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "And I was still alone ; I could hardly expect otherwise in the circumstances.",
+     "note": "Alone in the circumstances."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "I echoed the words of the poet :",
+     "note": "Introduces verse; its wording is the poet's.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "50": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Opens with a verse line; the speaker states a method of narration (“I begin at the beginning … and go straight through to the end”) and watches “wonderful hands” at work with strange pens over a will; one unmarked first-person stage quotation.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "reflection",
+     "quote": "I sat quite still ; neither in life nor letters will I consent to jump about. I begin at the beginning, even if you think it prosy of me to say so, and go straight through to the end.",
+     "note": "Writer's self-description of narrative method (“in … letters”), addressed to “you”."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "And the wonderful hands at the opposite side of the table were at work with a caseful of strange pens.",
+     "note": "Watches a penman at work over “the will” across a table."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "To be born, or at any rate bred, in a handbag, whether it had handles or not, seems to me to display a contempt for the ordinary decencies of family life that reminds one of the worst excesses of the French Revolution.",
+     "note": "From general literary knowledge, a grande dame's speech in the 1895 comedy quoted on Pages 18/28/34; the “me” is Probable embedded quotation (unverified against a primary text in this run).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I wondered if I should succeed in hurting the girl. But think of her no more.",
+     "note": "Intends to hurt “the girl”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "It is a marvellous gift, I always think.",
+     "note": "Admires the penman's gift."
+    }
+   ]
+  },
+  "51": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; passing through a cricket village raising a hat; “another man’s work”; a favourite author on death; a slowed heartbeat; Whitman-like first-person lines at the close.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "As I was not staying, but only passing through, I raised my hat to the eleven that played All England for a thousand guineas",
+     "note": "Raises a hat: male convention of the period.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "After all, I was doing another man’s work for him.",
+     "note": "Doing “another man’s work” (deputising); the phrase also implies the speaker is a man (weak)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "I began to remember what my favourite author had called him. He had called him lovely and soothing, and delicate. He had called him cool-enfolding and a dark mother.",
+     "note": "Favourite author's epithets for death (American free-verse poet, general literary knowledge): reading habit."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I sat on the grass, and counted a distinct ninety between each beat of my heart. I would have to go slow. Each beat, I saw, puffed out of my breast like purple smoke from an exhaust.",
+     "note": "Altered bodily state: very slow perceived heartbeat, visual hallucination."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "I dance with the dancers and drink with the drinkers. The echoes ring with our indecent calls, I pick out some low person for my dearest friend.",
+     "note": "Closing first-person lines from the same poet; not the narrator's own statement.",
+     "strength": "moderate"
+    }
+   ]
+  },
+  "52": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a lost-innocence reflection; the speaker receives a young man, explains an “object”, gives him papers, coffee and Westphalian-ham sandwiches, and conducts an “interview”.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "At that moment it seemed incredible that I had ever been an innocent child, gambolling among the daisies, and thinking, if I thought of it at all, that the grave would be as little as my bed.",
+     "note": "Self-image: innocence long lost to “the quicksands of crime”."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I explained my object, and told him to sit down and make himself comfortable with the papers.",
+     "note": "Directs a young man to papers for a purpose."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "till the end of my interview, and even after",
+     "note": "The encounter is “my interview”."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "Coffee and sandwiches of Westphalian ham pleased him too obviously. Why cucumber sandwiches?",
+     "note": "Provides coffee and ham sandwiches (host)."
+    }
+   ]
+  },
+  "53": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker is introduced to a drunk “well-fed swine” recognised as Sir Paul Trinder; “I am not good at faces”.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "The old fellow’s face seemed vaguely familiar, though I am not good at faces.",
+     "note": "Self-description: poor at faces."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "He was obviously in drink, and none the worse for that : the better indeed for my purpose.",
+     "note": "Has a “purpose” served by the man's drunkenness."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "this well-fed swine that had just been introduced to me",
+     "note": "Newly introduced to Sir Paul Trinder."
+    }
+   ]
+  },
+  "54": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; horticulture; a letter from Miss Doncaster sending “the old man” to take the speaker's advice and asking him to “pestle a poisoned poison”; smokes a Nestor.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I was feeling about as good as man could feel that day.",
+     "note": "“as man could feel” — generic idiom, weakly male.",
+     "strength": "weak"
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "Green blood, as I considered before breakfast, I delighted to conserve.",
+     "note": "Horticulturist (“Everything horticultural … was lovely”)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I received a letter from Miss Doncaster over the crumbs of toast and the last clear smear of marmalade, telling me that the old man would be coming to-day, on her advice to take mine.",
+     "note": "Gives advice professionally (“to take mine”); correspondent Miss Doncaster."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "To pestle a poisoned poison behind his crimson lights. That was a nice thing to ask of a comparative stranger.",
+     "note": "Asked, as a comparative stranger, to poison the old man."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I lit a Nestor and considered her letter once more.",
+     "note": "Smokes Nestor cigarettes."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I admit that she had stirred me strangely.",
+     "note": "Stirred by Miss Doncaster; attraction reading conventional.",
+     "strength": "weak"
+    }
+   ]
+  },
+  "55": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a journey past the Old Mill at Bramley; first cigarette of the day; smells heard as a chord.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "I had groped for my first cigarette of the day, eyes hardly open, a few miles on.",
+     "note": "Smoker; travelling (“a few miles on”)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "memory",
+     "quote": "The picture of the Old Mill at Bramley, with its medlar tree overhanging the water, its octagonal brick dovecot, and its sweet water grape vine, had not detained me the day before.",
+     "note": "Passed Bramley's Old Mill the day before."
+    },
+    {
+     "cat": "BODY",
+     "layer": "reflection",
+     "quote": "The two smells, of the medlar and the vine, had been the two notes of a chord, venetian red and peridot, that bit one ear gently and the other hard",
+     "note": "Synaesthetic perception of smells as sounds/colours (cf. Page 44 “Smells meant a lot to me”, echo only)."
+    }
+   ]
+  },
+  "56": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; a sleepless night of recapitulation; childhood at Mrs. Larkin's school with “uncanny powers”; a servant girl burns the sausages.",
+   "entries": [
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "Heaven knew I would have been in bed, had not my head been surcharged with too perilous a stuff for sleep. I spent those six hours in an agony of recapitulation.",
+     "note": "Six sleepless hours recapitulating."
+    },
+    {
+     "cat": "SELF",
+     "layer": "memory",
+     "quote": "Even as a tiny toddler, at old Mrs. Larkin’s school, when I was technically a mixed infant, I had shown signs of possessing these uncanny powers.",
+     "note": "Schooled as an infant at Mrs. Larkin's; claims “uncanny powers” (voyant and audient)."
+    },
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "In fact Mrs. Larkin might have called me Clare, so both voyant and audient was I.",
+     "note": "Hypothetical nickname “Clare” (pun on clairvoyant/clairaudient); not a given name."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "There was that silly girl of mine bursting into pang in the sausage, just like Pippa, as she always did.",
+     "note": "Keeps a servant girl (“that silly girl of mine”) who cooks sausages."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "For a long time I sat and mused, looking into vacancy across the table.",
+     "note": "Seated at a table, awaiting breakfast."
+    }
+   ]
+  },
+  "57": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; “my people” knew the old Armadale Castle; knows nothing of boats; shares Westphalian ham while “he” reads of cruise ships.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Some of my people had known the old Armadale Castle well enough, doubtless ; but that wasn’t the boat that went to South Africa.",
+     "note": "Family (“my people”) associated with Armadale Castle (a Skye seat and a liner's name; the page keeps both senses)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I knew nothing at all about boats.",
+     "note": "Ignorance of boats."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "Over the Westphalian ham, which I contrived to share, he read bits of paper about Hilary and the Amazon",
+     "note": "Contrives to share “his” Westphalian ham (dependant at table)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Not that I really liked to think about meat, though we were alone again.",
+     "note": "Alone again with “him”."
+    }
+   ]
+  },
+  "58": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker's name is a month (“my name month”); Henry's third and fourth victims; a stranger talks Browning.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "scene",
+     "quote": "Considering it was my name month, I wasn’t having too much luck.",
+     "note": "The speaker's name is the name of a month; the page's “Nuts in May” and “Be not a Freud” leave the month unstated.",
+     "strength": "strong"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Henry, though a bit on the spectacular side---to fly the viscera of his third, of the old family lawyer, at his small flagstaff, a little argued the exhibitionist---was sane enough.",
+     "note": "Judges Henry's third killing (old family lawyer)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Henry was in desperate case, and this other was short-sighted enough not to realise that I should care.",
+     "note": "Cares about Henry's fate."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "this stranger, to judge by the over-vague conversation he began to force on me",
+     "note": "A stranger forces conversation on the speaker (who had also met “the agriculturist” and “the brats”)."
+    }
+   ]
+  },
+  "59": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; lights a smoke (“a kea”); doses an old man with Gelsemium at breakfast; a detective-sergeant's visit; Trinder about; “divine Xenocrate”.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "What was it I held in my fingers? Looked at in one way it could just be a kea. I would give the bird a phoenix chance. I lit a match, and the consequences soothed me.",
+     "note": "Smokes (the object is personified as a bird)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I put, at petit déjeuner, the cast-iron old object on Gelsemium semper-virens.",
+     "note": "Doses an old man with gelsemium at breakfast (poisoner-host)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "By the by, I had a visit on that day from a detective-sergeant about a poor fellow who had died strangely.",
+     "note": "Visited by police about a strange death."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "My slight experience of detective-sergeants is that they have a manner ; but no plural.",
+     "note": "Little prior experience of police."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "It pleasured me, however, I must confess, to think that I was in a position, though the opportunity was unlikely, to entertain divine Xenocrate with an account of it all.",
+     "note": "Wishes to recount the affair to a woman styled “divine Xenocrate”."
+    }
+   ]
+  },
+  "60": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; orders Charles to make a Lover's Delight; photographs the result of a killing from folding steps; Henry is “my peerless investigator”.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I ordered Charles to spare no expense in confecting that Sundae known as Lover’s Delight for my companion.",
+     "note": "Gives orders to a Charles (waiter/assistant) for a sundae (name as on Page 43, echo only)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I climbed down from the short flight of folding steps upon which I had secured my inevitable heliographic record of success.",
+     "note": "Photographs (“heliographic record”) the scene of “success” from folding steps: a camera-user by habit (“inevitable”).",
+     "strength": "strong"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "I gave the huddle farewell, and forbade Henry, my peerless investigator, to pursue the matter further.",
+     "note": "Henry is the speaker's investigator, under the speaker's orders."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I had sufficient knowledge to realise that I had succeeded.",
+     "note": "Claims the knowledge to judge success."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I believed in letting a man have a bit in.",
+     "note": "Maxim about treating a man (companion)."
     }
    ]
   }
