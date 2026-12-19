@@ -68,3 +68,11 @@ Evidence-only classification tool. It makes **no** page-order, adjacency, chrono
 ## Sources consulted
 
 `Cains_Jawbone_full_text.md` (Pages 1–10, SHA-256 `5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad`), `CJ-123` artifacts, `CJ-133` review/audit. External sources: **none**. Affirmation: none of these sources contained solution material, and no memorised published solution was used.
+
+## Independent verification — Saturn (CJ-142), 2026-12-19
+
+The rubric's mechanical implementation and specified S1–2 boundaries were independently checked against the 100-page printed text. The author's `--check` passes 102/102; independent `CJ-142__Saturn__audit-cj138.py` passes 153/153, checking all printed page boundaries, display anchors, rationale tokens, literal trigger-span offsets and the named S3/false-positive regressions. Pages 1–10 were read in full. The seven CJ-133 issues are substantially resolved in this bounded pilot, but `T-NAME` remains a heuristic assisted by manual review, not an exhaustive automated semantic parser.
+
+The binary rubric and most Page 1–10 assignments are usable as **Proposed** evidence-only coding. However, the pilot's Page 10 `C (clear)` does not follow from the v2 ambiguity rule without qualification: “He laughed when he remembered that” has a local S1 antecedent in “Then came Hyacinth’s day,” and the remaining initial “Then” admits a plausible sequence-opening reading. I therefore challenge that clear sublabel and assess Page 10 at most `C (Possible)` on the evidence presently stated. The overall D/C split remains 4/6; no page ordering follows from it.
+
+**Result:** challenge of the Page 10 confidence sublabel; no `AF-CJ-138` row recommended until that scoped point is resolved by a revision or independent adjudication. No external or solution material consulted. See the signed CJ-142 review in the companion pilot finding for the complete per-page rationale and falsifier.
