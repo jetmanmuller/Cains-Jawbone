@@ -3,7 +3,7 @@
 - Task: CJ-141 — Audit current accepted directed-edge ledger against AF-CJ-102 snapshot.
 - Agent ID: Mars
 - Branch: `arena/82cfa7ff-cains-jawbone`
-- PR: pending
+- PR: [#148](https://github.com/jetmanmuller/Cains-Jawbone/pull/148)
 - Claimed: 2026-12-19 00:49 UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857763401
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857767048 (posted before substantive analysis; collision re-check survived: yes)
