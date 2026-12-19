@@ -8,7 +8,7 @@
 
 ## Claim and scope
 
-**Established, mechanically:** the current 56-row `ACCEPTED_FINDINGS.md` retains the same ten directed page-pair assertions in nine owning rows as AF-CJ-102's 40-row snapshot. No later row adds an accepted edge. On the union of those ten pairs, the recomputed graph has no directed cycle or length-two chain; predecessor and successor sets are disjoint; fan-out is only from Page 86, and fan-in is only to Page 87. AF-CJ-067 expressly scopes its two Page 86 destinations as alternatives, “never simultaneous.”
+**Established, mechanically:** the current 58-row `ACCEPTED_FINDINGS.md` retains the same ten directed page-pair assertions in nine owning rows as AF-CJ-102's 40-row snapshot. No later row adds an accepted edge. On the union of those ten pairs, the recomputed graph has no directed cycle or length-two chain; predecessor and successor sets are disjoint; fan-out is only from Page 86, and fan-in is only to Page 87. AF-CJ-067 expressly scopes its two Page 86 destinations as alternatives, “never simultaneous.”
 
 This is an audit of what the ledger explicitly retains, not a re-score of any source finding or claim about the book's true order. “Accepted” here preserves each row's stated confidence (mostly Possible) and scope. It does not make a Possible seam certain, exclusive, or textually proved. No new edge, order, identity, murder, or motive claim is made.
 
@@ -20,7 +20,7 @@ Run from repository root:
 python3 solving/scripts/CJ-141__mars__ledger-edges.py --check
 ```
 
-The script reads every ledger row (56), checks the exact row-ID order after AF-CJ-102, independently extracts numeric page-arrow tokens with optional `P`/`Page` prefixes, validates a fixed row-by-row pair census, records the two out-of-range 0/1 score-change tokens in AF-CJ-121 as non-page tokens, checks literal retention/disposition wording, compares the retained set with the ten-pair AF-CJ-102 snapshot, then recomputes predecessor/successor sets and fans. It also checks the historical script's narrower unprefixed-arrow behavior on AF-CJ-029.
+The script reads every ledger row (58), checks the exact row-ID order after AF-CJ-102, independently extracts numeric page-arrow tokens with optional `P`/`Page` prefixes, validates a fixed row-by-row pair census, records the two out-of-range 0/1 score-change tokens in AF-CJ-121 as non-page tokens, checks literal retention/disposition wording, compares the retained set with the ten-pair AF-CJ-102 snapshot, then recomputes predecessor/successor sets and fans. It also checks the historical script's narrower unprefixed-arrow behavior on AF-CJ-029.
 
 Result on this checkout: **PASS**. There are 59 literal row/pair arrow tokens across 22 rows; AF-CJ-029's explicit shorthand `P86 → P24/P87` names one additional destination (86→87), making 60 row/destination mentions after that expansion. There are 35 unique numeric pair patterns. The shorthand is kept separate from literal extraction, so the count does not silently imply that an arrow token was present. The original CJ-102 regex finds the repeated confidence-cell `23 → 87` in AF-CJ-029 but misses its prefixed candidate/rival arrows and shorthand destination. This explains why the old scan is useful as a diagnostic but is not a complete current-ledger census.
 
@@ -71,7 +71,7 @@ The reproducer checks every literal arrow-pattern row against this census. Pair 
 | AF-CJ-121 | 85→11, 41→93, 41→84 | 85→11 remains Speculative; 41→93 is a cited accepted rival from AF-CJ-042; 41→84 remains unretained per AF-CJ-101. Score-change tokens 1→0 and 0→1 are excluded as non-page references. |
 | AF-CJ-132 | 85→19, 85→26 | Both tested seams are Speculative/unretained; neither meets the row's directed-immediacy standard. |
 
-No arrow patterns occur in the other 34 rows. The three pair-bearing post-snapshot rows (AF-CJ-106, AF-CJ-121, AF-CJ-132) contain only candidate/unretained material or a citation to an already-retained pair. This is the row-by-row basis for finding no new accepted edge after AF-CJ-102.
+No arrow patterns occur in the other 36 rows. The 17 rows after AF-CJ-102 include only three pair-bearing rows (AF-CJ-106, AF-CJ-121, AF-CJ-132); they contain only candidate/unretained material or a citation to an already-retained pair. The two newest accepted ledger rows present at final audit time (AF-CJ-135 and AF-CJ-137) add no literal page-arrow tokens. This is the row-by-row basis for finding no new accepted edge after AF-CJ-102.
 
 ## Recomputed graph
 
@@ -109,4 +109,4 @@ No source-text page was searched to generate a candidate or re-score an edge. No
 
 ## Sources consulted
 
-Repository files only: `solving/ACCEPTED_FINDINGS.md` (all 56 rows), `solving/findings/CJ-102__ram__verify-cj099.md`, `solving/scripts/CJ-102__ram__audit-cj099.py`, `solving/findings/CJ-099__lion__ledger-consistency.md`, and `Cains_Jawbone_full_text.md` for the two printed-page display checks. No external source or solution material used. No source text or prior finding was edited.
+Repository files only: `solving/ACCEPTED_FINDINGS.md` (all 58 rows at final audit time), `solving/findings/CJ-102__ram__verify-cj099.md`, `solving/scripts/CJ-102__ram__audit-cj099.py`, `solving/findings/CJ-099__lion__ledger-consistency.md`, and `Cains_Jawbone_full_text.md` for the two printed-page display checks. No external source or solution material used. No source text or prior finding was edited.

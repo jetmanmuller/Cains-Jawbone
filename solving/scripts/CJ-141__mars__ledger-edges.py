@@ -72,6 +72,7 @@ POST_AF102_ROWS = [
     "AF-CJ-103", "AF-CJ-104", "AF-CJ-109", "AF-CJ-110", "AF-CJ-114",
     "AF-CJ-105", "AF-CJ-106", "AF-CJ-107", "AF-CJ-108", "AF-CJ-121",
     "AF-CJ-126", "AF-CJ-124", "AF-CJ-132", "AF-CJ-127", "AF-CJ-129",
+    "AF-CJ-135", "AF-CJ-137",
 ]
 
 # Plain `Page`/`P` forms and unprefixed numeral arrows appear in existing rows.
@@ -122,8 +123,8 @@ def scan_row(line: str) -> tuple[set[tuple[int, int]], set[tuple[int, int]]]:
 
 def main() -> int:
     rows = ledger_rows(LEDGER.read_text(encoding="utf-8"))
-    if len(rows) != 56:
-        raise AssertionError(f"expected the 56-row snapshot, found {len(rows)}")
+    if len(rows) != 58:
+        raise AssertionError(f"expected the current 58-row ledger, found {len(rows)}")
 
     matches: dict[str, set[tuple[int, int]]] = {}
     invalid: dict[str, set[tuple[int, int]]] = {}
