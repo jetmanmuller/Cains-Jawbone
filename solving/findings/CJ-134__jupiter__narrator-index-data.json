@@ -1,0 +1,1307 @@
+{
+ "meta": {
+  "task": "CJ-134",
+  "agent": "jupiter",
+  "date": "20261219",
+  "source": "Cains_Jawbone_full_text.md",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "entry_count": 102,
+  "pages_with_sections": 20,
+  "categories": {
+   "FRAME": "narrating act, tense, addressee or present situation of the telling",
+   "GENDER": "gender marker applied to the speaker (strength noted per entry)",
+   "NAME": "the speaker's own name, nickname, initials, namesake or form of address",
+   "ROLE": "occupation, profession, employment or social role of the speaker",
+   "KIN": "kinship, household, pet, servant, friend or companion relationship stated as the speaker's own",
+   "BODY": "age, health, physical feature or bodily state of the speaker",
+   "HABIT": "distinctive possession, consumption, taste or routine of the speaker",
+   "SELF": "self-characterisation of temperament, competence, origin or class",
+   "SPECIES": "clause bearing on whether the speaker is human (recorded as a reading, not a conclusion)",
+   "QUOTE-I": "first-person wording that belongs to an embedded quotation or another speaker, not to the narrator"
+  },
+  "layers": {
+   "scene": "current narrative action or situation of the telling",
+   "memory": "recalled past, explicitly or implicitly earlier than the page's present",
+   "speech": "direct speech or reported words of a character",
+   "quotation": "embedded literary quotation (marked or unmarked)",
+   "reflection": "general commentary, opinion or habit statement by the narrator",
+   "hypothetical": "wish, plan, conditional or imagined action"
+  },
+  "strength_scale": {
+   "strong": "explicit gendered/species noun or address applied to the speaker, or an unambiguous self-statement",
+   "moderate": "conventional but not conclusive marker (e.g. gendered grooming act, marriage talk in a 1934 register)",
+   "weak": "echo or convention that admits an ordinary alternative reading"
+  },
+  "frozen_census": {
+   "1": {
+    "pronouns_total": 13,
+    "present_forms": 2,
+    "past_forms": 0
+   },
+   "2": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "3": {
+    "pronouns_total": 13,
+    "present_forms": 1,
+    "past_forms": 5
+   },
+   "4": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 0
+   },
+   "5": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "6": {
+    "pronouns_total": 17,
+    "present_forms": 0,
+    "past_forms": 7
+   },
+   "7": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "8": {
+    "pronouns_total": 18,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "9": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "10": {
+    "pronouns_total": 7,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "11": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "12": {
+    "pronouns_total": 16,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "13": {
+    "pronouns_total": 14,
+    "present_forms": 1,
+    "past_forms": 5
+   },
+   "14": {
+    "pronouns_total": 7,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "15": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "16": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "17": {
+    "pronouns_total": 8,
+    "present_forms": 4,
+    "past_forms": 1
+   },
+   "18": {
+    "pronouns_total": 12,
+    "present_forms": 4,
+    "past_forms": 1
+   },
+   "19": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "20": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "21": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "22": {
+    "pronouns_total": 16,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "23": {
+    "pronouns_total": 13,
+    "present_forms": 9,
+    "past_forms": 0
+   },
+   "24": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "25": {
+    "pronouns_total": 15,
+    "present_forms": 1,
+    "past_forms": 4
+   },
+   "26": {
+    "pronouns_total": 9,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "27": {
+    "pronouns_total": 9,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "28": {
+    "pronouns_total": 18,
+    "present_forms": 2,
+    "past_forms": 5
+   },
+   "29": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "30": {
+    "pronouns_total": 8,
+    "present_forms": 3,
+    "past_forms": 0
+   },
+   "31": {
+    "pronouns_total": 13,
+    "present_forms": 1,
+    "past_forms": 5
+   },
+   "32": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "33": {
+    "pronouns_total": 14,
+    "present_forms": 2,
+    "past_forms": 5
+   },
+   "34": {
+    "pronouns_total": 14,
+    "present_forms": 2,
+    "past_forms": 5
+   },
+   "35": {
+    "pronouns_total": 6,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "36": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "37": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "38": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "39": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "40": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "41": {
+    "pronouns_total": 17,
+    "present_forms": 0,
+    "past_forms": 8
+   },
+   "42": {
+    "pronouns_total": 13,
+    "present_forms": 1,
+    "past_forms": 4
+   },
+   "43": {
+    "pronouns_total": 13,
+    "present_forms": 2,
+    "past_forms": 2
+   },
+   "44": {
+    "pronouns_total": 10,
+    "present_forms": 1,
+    "past_forms": 6
+   },
+   "45": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "46": {
+    "pronouns_total": 12,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "47": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 0
+   },
+   "48": {
+    "pronouns_total": 16,
+    "present_forms": 1,
+    "past_forms": 3
+   },
+   "49": {
+    "pronouns_total": 13,
+    "present_forms": 3,
+    "past_forms": 6
+   },
+   "50": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "51": {
+    "pronouns_total": 20,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "52": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "53": {
+    "pronouns_total": 8,
+    "present_forms": 1,
+    "past_forms": 1
+   },
+   "54": {
+    "pronouns_total": 9,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "55": {
+    "pronouns_total": 7,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "56": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "57": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "58": {
+    "pronouns_total": 4,
+    "present_forms": 0,
+    "past_forms": 0
+   },
+   "59": {
+    "pronouns_total": 10,
+    "present_forms": 1,
+    "past_forms": 2
+   },
+   "60": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "61": {
+    "pronouns_total": 7,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "62": {
+    "pronouns_total": 15,
+    "present_forms": 1,
+    "past_forms": 3
+   },
+   "63": {
+    "pronouns_total": 12,
+    "present_forms": 5,
+    "past_forms": 0
+   },
+   "64": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 1
+   },
+   "65": {
+    "pronouns_total": 12,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "66": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "67": {
+    "pronouns_total": 19,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "68": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "69": {
+    "pronouns_total": 22,
+    "present_forms": 1,
+    "past_forms": 10
+   },
+   "70": {
+    "pronouns_total": 16,
+    "present_forms": 1,
+    "past_forms": 6
+   },
+   "71": {
+    "pronouns_total": 18,
+    "present_forms": 0,
+    "past_forms": 7
+   },
+   "72": {
+    "pronouns_total": 15,
+    "present_forms": 1,
+    "past_forms": 5
+   },
+   "73": {
+    "pronouns_total": 9,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "74": {
+    "pronouns_total": 6,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "75": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "76": {
+    "pronouns_total": 11,
+    "present_forms": 1,
+    "past_forms": 4
+   },
+   "77": {
+    "pronouns_total": 13,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "78": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "79": {
+    "pronouns_total": 17,
+    "present_forms": 0,
+    "past_forms": 6
+   },
+   "80": {
+    "pronouns_total": 15,
+    "present_forms": 1,
+    "past_forms": 0
+   },
+   "81": {
+    "pronouns_total": 7,
+    "present_forms": 1,
+    "past_forms": 2
+   },
+   "82": {
+    "pronouns_total": 18,
+    "present_forms": 1,
+    "past_forms": 9
+   },
+   "83": {
+    "pronouns_total": 8,
+    "present_forms": 1,
+    "past_forms": 1
+   },
+   "84": {
+    "pronouns_total": 11,
+    "present_forms": 8,
+    "past_forms": 0
+   },
+   "85": {
+    "pronouns_total": 16,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "86": {
+    "pronouns_total": 15,
+    "present_forms": 2,
+    "past_forms": 3
+   },
+   "87": {
+    "pronouns_total": 6,
+    "present_forms": 3,
+    "past_forms": 0
+   },
+   "88": {
+    "pronouns_total": 12,
+    "present_forms": 0,
+    "past_forms": 9
+   },
+   "89": {
+    "pronouns_total": 10,
+    "present_forms": 0,
+    "past_forms": 2
+   },
+   "90": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "91": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "92": {
+    "pronouns_total": 11,
+    "present_forms": 0,
+    "past_forms": 3
+   },
+   "93": {
+    "pronouns_total": 9,
+    "present_forms": 1,
+    "past_forms": 4
+   },
+   "94": {
+    "pronouns_total": 15,
+    "present_forms": 0,
+    "past_forms": 0
+   },
+   "95": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 4
+   },
+   "96": {
+    "pronouns_total": 14,
+    "present_forms": 2,
+    "past_forms": 1
+   },
+   "97": {
+    "pronouns_total": 14,
+    "present_forms": 0,
+    "past_forms": 9
+   },
+   "98": {
+    "pronouns_total": 8,
+    "present_forms": 1,
+    "past_forms": 3
+   },
+   "99": {
+    "pronouns_total": 8,
+    "present_forms": 0,
+    "past_forms": 5
+   },
+   "100": {
+    "pronouns_total": 14,
+    "present_forms": 5,
+    "past_forms": 2
+   }
+  }
+ },
+ "pages": {
+  "1": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Opening frame page: the speaker writes in the present, prospectively, by the sea.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I sit down alone at the appointed table and take up my pen to give all whom it may concern an exact account of what may happen.",
+     "note": "The speaker is writing; the account is prospective (“what may happen”); alone at “the appointed table”; addressee “all whom it may concern”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Call me nervous, call me fey, if you will",
+     "note": "Self-characterisation offered to a “you”; the wording echoes a famous novel opening but names no name."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "this little pen, this mottled black and silver Aquarius, with its nib specially tempered to my order in Amsterdam, is greedy",
+     "note": "Distinctive possession: a pen called Aquarius, nib made to order in Amsterdam."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "It has not had much work since it flew so nimbly for the dead old man.",
+     "note": "The pen previously did much work “for the dead old man”: the speaker wrote for/on behalf of a now-dead old man (secretary, amanuensis, or author — unresolved)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "As I watch the sea, Casy Ferris passes with down-dropped eyes.",
+     "note": "Present-tense vantage overlooking the sea; a passer-by (Casy Ferris) and her father are visible."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I think she is rash ; but it is none of my business.",
+     "note": "Stance of detached onlooker toward Casy Ferris's marriage day (“to-day is the day”; “St. Lazarus-in-the-Chine is full”)."
+    }
+   ]
+  },
+  "2": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense narration; London setting named; companion Henry present.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "London is like that ; it accepts the wanderer home with a sort of warm indifference.",
+     "note": "The speaker counts as a returning “wanderer” to London (reading of the generalisation as self-referential: Possible)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I plunged for the last time. The few remaining figures and letters swam as they came up to me. Then I took them in.",
+     "note": "The speaker is reading/absorbing “figures and letters” that “came up” — an act of plunging and taking in (object unresolved: a document, a bath, a drink)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I felt I was getting my money’s worth.",
+     "note": "The speaker has paid for the present experience."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "quotation",
+     "quote": "I recalled the stark phrases : Which swept an hundred thousand souls away ; yet I alive.",
+     "note": "The speaker recalls a plague-narrative quotation (the “I alive” belongs to the quoted writer, who “had strangely died to-day” per the next sentence) — a reading habit, not the speaker's own state."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "yet I alive",
+     "note": "First person inside an embedded quotation; not the narrator's self-description.",
+     "strength": "strong"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Where was Henry? Ah, he was standing by her",
+     "note": "Henry is the speaker's companion/associate, looked for in the room."
+    }
+   ]
+  },
+  "3": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker is under instructions from Clement and taking pills.",
+   "entries": [
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "At my meeting with Clement yesterday, he had been quite specific",
+     "note": "Associate named Clement gives the speaker specific instructions (walking average, “full ration of the assassin’s wonderful substance”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I felt excellent as I took my second pill.",
+     "note": "Pill-taking routine (second pill of the day)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "full ration of the assassin’s wonderful substance, a little act of justice at the end of less than a week, and then the glorious stuff galore for ever",
+     "note": "The pills are a ration of “the assassin’s wonderful substance”, promised in unlimited supply after “a little act of justice” (Clement's words as recalled)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "they had always been very good to me, what with Austin Freeman, Oppenheim and Mary Roberts Rinehart",
+     "note": "Reader of detective/thriller fiction published by “the major half of a publishing firm”; “Hodder … what a sweet name for a village!”."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "My signs are a rain-proof coat, good shoes.",
+     "note": "Walking kit as the speaker's identifying “signs”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "No friend of mine takes his ease in my chair. I have no chair.",
+     "note": "Self-description as chairless/solitary; present tense."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "O my mother was loath to have her go away, all the week she thought of her",
+     "note": "Verse-like recalled lines (“And then there was a forgotten line”); the “my mother” belongs to the quoted text, not necessarily to the speaker.",
+     "strength": "moderate"
+    }
+   ]
+  },
+  "4": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense scene at a table with a dish (“this piled abomination”) and a woman (“she”) opposite; one explicit memory of Henry on stage.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "now that this piled abomination is actually before me",
+     "note": "A disliked dish is before the speaker; a woman tells the speaker “to mash all with a spoon” — the speaker is being served/instructed at table."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I remember clearly, perhaps because I ought to have my wits about me for another purpose",
+     "note": "The speaker has an undisclosed “other purpose” requiring alertness."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "She tells me to mash all with a spoon. If she had said a mashie.",
+     "note": "Pun on the golf club “mashie”: a golfing register (weak habit cue)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "But she is so beautiful. Can I suspect her?",
+     "note": "The speaker is attracted to and suspicious of the woman (“she”) opposite."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "Sir Weedon, once saw Henry taking the part of Lesurques",
+     "note": "Henry, known to the speaker, once acted the stage part of Lesurques."
+    }
+   ]
+  },
+  "5": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker is irritated by a talker while Henry is busy at the ruined lighthouse.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I incontinently powdered my nose.",
+     "note": "Face-powdering, a conventionally feminine grooming act in the period register; not conclusive (could be ironic).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "I hated my eye for being caught by what didn’t concern me : the powerful grip of the new young man.",
+     "note": "The speaker's eye is caught by a young man's grip; reading as attraction is Speculative.",
+     "strength": "weak"
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "my doctor uncle in the war had been just the reverse",
+     "note": "Kin: an uncle who was a doctor, in the war."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "I always used Bisto myself",
+     "note": "Domestic cooking habit (gravy powder), said in reply to talk of Cerebos (salt)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Henry, the angel, was plying his intended fifth with Emperor’s Peg",
+     "note": "Affectionate epithet for Henry (“the angel”); the speaker wants to “attend to poor Henry”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "It was really the way he took it for granted that I would rather hear him talking about Cerebos and Cerebos and Cerebos or something than attend to poor Henry that irritated me beyond endurance.",
+     "note": "Temperament: irritated by a bore; loyalty to Henry."
+    }
+   ]
+  },
+  "6": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; smoking, drug failure, gardening with foxgloves, courtship of “the dear girl”, childhood illness in “this very house”.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "I set fire to one end of him, gloatingly, and my nerves benefited.",
+     "note": "Smokes (the lit object is personified: “that venerable”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "Electric Febrifuge may be ; but bad for life’s fitful fever. Its active ingredient had finally let me down.",
+     "note": "A drug/remedy the speaker relies on (“Electric Febrifuge”) has failed."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I was nothing if not generous.",
+     "note": "Self-characterisation (ironic context: “I started my fellow garden enthusiast on the foxgloves”)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I started my fellow garden enthusiast on the foxgloves.",
+     "note": "Gardener: has a “fellow garden enthusiast”; foxglove (digitalis) is the plant offered."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "reflection",
+     "quote": "If we did decide---and that weighed with a girl---she would not have to change the initials on her parti-panties.",
+     "note": "The speaker contemplates marrying “the dear girl”; in the 1934 register this reads as a male suitor. Also a NAME cue: the speaker's surname initial matches hers.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "NAME",
+     "layer": "reflection",
+     "quote": "she would not have to change the initials on her parti-panties",
+     "note": "The girl's initials would be unchanged by marriage to the speaker: the speaker's initial(s) equal hers."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "I thought of the old spare-room in this very house, where Mrs. Gay used to lie upon her visits. When I was ill, I was put there",
+     "note": "The speaker is in a house known since childhood (“this very house”); Mrs. Gay was a visitor; childhood illness there."
+    },
+    {
+     "cat": "BODY",
+     "layer": "memory",
+     "quote": "I used of course to have nightmares of the Speckled Band, and awfully scream down the house.",
+     "note": "Childhood nightmares (Speckled Band) in the spare-room with the bell-wire."
+    }
+   ]
+  },
+  "7": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; reading Conrad; self-styled investigator/judge without powers.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "I had gone to sleep the night before after rereading Typhoon. It had always struck me as a remarkable work.",
+     "note": "Reads/rereads Conrad's Typhoon (contrast the same page's “I had always found Conrad unreadable”)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "But I had always found Conrad unreadable, as far from English as the Poles, and did not mean to try again.",
+     "note": "Contradicts the preceding admiration for Typhoon on the same page; recorded as printed."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "reflection",
+     "quote": "I had investigated ; but who would believe an investigator who had not stirred from Baker Street? I was a judge, but with no sombre little cap, and no machinery to make my judgements effective.",
+     "note": "Self-image: an armchair investigator and a powerless “judge” (figurative; no office claimed)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "scene",
+     "quote": "Would I be comforted by a Jew’s lime and the concomitant odour? I tried, and felt relieved.",
+     "note": "Consumes a “Jew’s lime” (object unresolved; the odour suggests something lit or drunk)."
+    }
+   ]
+  },
+  "8": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; examining “the body before me” with a glass; a scene with “she”, “he” and Mr. Hall.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "I investigated the body before me with the aid of a powerful glass. At least I always thought of it as powerful, because I never could quite understand how it worked.",
+     "note": "Examines a “body” through a “glass” whose working the speaker does not understand (magnifying glass or drinking glass; unresolved)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Could I be developing a green-eyed streak?",
+     "note": "Self-suspected jealousy."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I wished for the hundredth time I had a better brain.",
+     "note": "Self-deprecation about intelligence."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "I loathed bows myself",
+     "note": "Taste: dislikes bows (said of “she … wearing the same bow”)."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I measured the distance carefully with my eye : a good forty inches, I made it.",
+     "note": "Estimates a forty-inch distance by eye."
+    }
+   ]
+  },
+  "9": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker is an academic (mineralogy at Peebles University) awaiting a man summoned by bell.",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "memory",
+     "quote": "my assistant Charles Day had deputised for me in my lectures on mineralogy at Peebles University",
+     "note": "Occupation: lectures on mineralogy at Peebles University; has an assistant, Charles Day."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "The finger causing it was, I knew, the index of a most skilful hand, one I had commanded, one that would pluck me from embarrassment, and yet one I vaguely distrusted.",
+     "note": "Has commanded (employed) the skilful hand now ringing the bell; expects rescue from “embarrassment”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Really, if the lower orders don’t set us a good example, what on earth is the use of them?",
+     "note": "Class stance: speaks of “the lower orders” as a separate class."
+    },
+    {
+     "cat": "BODY",
+     "layer": "memory",
+     "quote": "when I was returning after a fortnight’s absence",
+     "note": "A fortnight away from lecturing (reason not given)."
+    }
+   ]
+  },
+  "10": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; garden walk with a laughing “him”; a bet between “he” and “she”; the speaker's mother and mistress mentioned.",
+   "entries": [
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "Ear-drops, as my mother had called them, I never could abide ; probably because I belonged to the other side of the family.",
+     "note": "Mother's vocabulary; the speaker aligns with “the other side of the family”."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "My mistress wore them ; was it for that that I had begun to tire of her already?",
+     "note": "“My mistress” — either a lover or (if the speaker is an animal/servant) a female owner/employer; unresolved."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "They went back two days and formulated their bet, till I could have howled.",
+     "note": "“howled” — ordinary exasperation idiom or a canine cue; the page gives no further animal marker.",
+     "strength": "weak"
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "The latter’s way of expressing himself seemed to me childish ; why should we, of all people, use singular for plural and plural for singular?",
+     "note": "“we, of all people” — the speaker belongs to a group with a reason to be precise about number (unresolved)."
+    }
+   ]
+  },
+  "11": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; grieving in Henry's absence; recalled dialect wording introduced by “it ran through my head”.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Tears came to my eyes. I was, I supposed, an emotional old fool.",
+     "note": "Self-description: emotional, old."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I was, I supposed, an emotional old fool.",
+     "note": "Age cue: “old”."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "memory",
+     "quote": "which were my true friend Ravager, which were always good to me since we was almost pups, and never minded of my short legs",
+     "note": "Recalled wording (“it ran through my head”): the speaker and Ravager were “almost pups” together and the speaker has “short legs”. If the words are the speaker's own, this is a canine self-description; alternative: the speaker is recalling another's dialect speech or a text.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "BODY",
+     "layer": "memory",
+     "quote": "never minded of my short legs",
+     "note": "Physical: short legs (inside the recalled wording)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "my true friend Ravager",
+     "note": "Friend named Ravager (within the recalled wording)."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "Henry had taught me a little of his trade, and this, curiously enough, was what had struck.",
+     "note": "Pupil of Henry in “his trade” (unnamed)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "If Henry had been there he could have told me what to do. His great voice, tuned and broken at the capstan bar, would have breezily put me right.",
+     "note": "Dependence on Henry; Henry has a sailor's voice (“capstan bar”)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "But there was no need for me to weep just at the end of the second dog, nor would I.",
+     "note": "Time/occasion marker “the end of the second dog” (a watch at sea, or a second dog of a series; unresolved)."
+    }
+   ]
+  },
+  "12": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; headache and aspirin; a vis-à-vis bent over documents; closes with an embedded verse quotation.",
+   "entries": [
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I rubbed my eyes and massaged my temples with pronated finger-tips. Then I fumbled two aspirin tablets into my mouth",
+     "note": "Headache remedy: two aspirin."
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I had a very bad head.",
+     "note": "Bad head (headache or hangover)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "It is a very ungentlemanly thing to read a private cigarette case.",
+     "note": "Judges by a gentleman's code (applies to the speaker's own temptation to read the case; weak male-register cue)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I would get, I felt, what I wanted from this man.",
+     "note": "Has business with the man bowed over documents."
+    }
+   ]
+  },
+  "13": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Opens mid-verse (continuation of an embedded quotation); then the speaker colours his/her cheeks; Henry stoops over “the other body”.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "Then against a possible invasion of my privacy, I touched my white cheeks until they blushed.",
+     "note": "Pinching cheeks to produce colour: a conventionally feminine grooming act, but also readable as nervous gesture or illness-pallor; the “white cheeks” are a bodily cue.",
+     "strength": "weak"
+    },
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "I touched my white cheeks until they blushed.",
+     "note": "Pale complexion."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Really this sort of thing was native to me in a way.",
+     "note": "Claims native aptitude for “this sort of thing” (the situation with the bodies)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "reflection",
+     "quote": "On the whole, I thought I would have as much nerve as my dear hero.",
+     "note": "Has a “dear hero” whose nerve is a benchmark (Henry is the man acting on the page)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "Alas! my Rintrah, bring the lovely jealous",
+     "note": "“my” inside the opening verse quotation; not the narrator.",
+     "strength": "strong"
+    }
+   ]
+  },
+  "14": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker overhears a woman (“May”) and her companion; Henry obeys the speaker's sign; childhood memory with Janetta Sheringham and John.",
+   "entries": [
+    {
+     "cat": "BODY",
+     "layer": "scene",
+     "quote": "My ears were becoming attuned, and for the first time I heard clearly what the woman was saying",
+     "note": "Hearing adjusting to overhear."
+    },
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "At my sign, Henry stooped and made all clean again.",
+     "note": "Henry acts at the speaker's sign (the speaker directs Henry)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "The voice was like and yet not like that of Janetta Sheringham. How we had laughed that day in the hay field when John sat on the buttered rolls",
+     "note": "Childhood/youth companions Janetta Sheringham and John; hay-field picnic games."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "After all it was none of my business.",
+     "note": "Onlooker stance (same formula as Page 1)."
+    }
+   ]
+  },
+  "15": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker's native land is England (Pope); a namesake who wrote a letter about the lightning-struck lovers; dog Bart.",
+   "entries": [
+    {
+     "cat": "NAME",
+     "layer": "memory",
+     "quote": "And my namesake wrote a letter, in which he said that Sarah’s left eye was injured, and there appeared a black spot on her breast.",
+     "note": "The speaker shares a name with the writer of a letter describing the deaths of John Hewit and Sarah Drew (lightning, barley field). The writer is male (“he”). Identification of the letter-writer is left to allusion work; the page itself distinguishes him from “Alexander, the only noteworthy Pope”."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "Alexander, the only noteworthy Pope of my native land, was demonstrably affected.",
+     "note": "Native land = the land of the poet Pope, i.e. England."
+    },
+    {
+     "cat": "KIN",
+     "layer": "hypothetical",
+     "quote": "if sitting at the familiar table with Bart chewing at my moccasins, I could have broadcast it all",
+     "note": "A dog or pet named Bart chews the speaker's moccasins at “the familiar table”; possession: moccasins."
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "Now, I considered, in my dear Lyons it would be coming of age hours",
+     "note": "Affection for “my dear Lyons” (a city or a tea-shop; unresolved)."
+    }
+   ]
+  },
+  "16": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; the speaker blackens his/her own eyebrows while two children watch; Bill's nickname for them; Henry “ready to love”.",
+   "entries": [
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "At last the two little horrors ceased in their shrill claim and counter-claim for sweaty quasi-transparencies of colour, and goggled at me while I put black to mine.",
+     "note": "The speaker applies black to his/her own eyebrows (“One’s eyebrows were one’s own”): a conventionally feminine make-up act in the period register.",
+     "strength": "moderate"
+    },
+    {
+     "cat": "GENDER",
+     "layer": "memory",
+     "quote": "Bill always called them two dark flapper moons.",
+     "note": "Bill's name for the speaker's eyebrows uses “flapper” (a young woman of the 1920s).",
+     "strength": "moderate"
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "Though I did remember a case---Aunt Mary’s, to be precise---when it was not so.",
+     "note": "Kin: Aunt Mary (whose eyebrows were lost “after the explosion”)."
+    },
+    {
+     "cat": "KIN",
+     "layer": "memory",
+     "quote": "Bill always called them",
+     "note": "Intimate named Bill."
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "Should I make an effort and go back to Henry? He was ready to love. That at least was obvious.",
+     "note": "Henry as a possible lover the speaker might “go back to”."
+    }
+   ]
+  },
+  "17": {
+   "first_person": true,
+   "tense": "present",
+   "note": "Present-tense running commentary from a seat between “the Moon” and “the Dawn” (two named places); a beautiful woman takes the chair opposite.",
+   "entries": [
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "I am conveniently situated, with the Moon on the one hand and the Dawn on the other.",
+     "note": "Present-tense vantage between two establishments named the Moon and the Dawn."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "I’ve never tried the stuff myself ; bad for the hand.",
+     "note": "Has never tried “the stuff” (what young Sawnie visits the Moon for); the speaker's “hand” must be protected — an occupation needing a steady hand (unnamed)."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "I remember I once received seven pounds of Lapsang from Grace. Or the Moning, very choice, delicate flavour.",
+     "note": "Tea connoisseur (Lapsang, Moning); acquaintance named Grace."
+    },
+    {
+     "cat": "GENDER",
+     "layer": "scene",
+     "quote": "My heart turns over a little in my breast and then re-settles. She is very beautiful. Why should I think her beauty somewhat sinister? Because, perhaps, marriage is in the air?",
+     "note": "Emotional response to a beautiful woman with marriage “in the air”; a male reading is conventional but not stated.",
+     "strength": "weak"
+    },
+    {
+     "cat": "SELF",
+     "layer": "scene",
+     "quote": "I’m sorry.",
+     "note": "Sympathy for “young Sawnie … with a perfectly grey face”."
+    }
+   ]
+  },
+  "18": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense interview with a hired man; closes with three present-tense sentences that read as an unmarked stage quotation (“I have never met any really wicked person before …”).",
+   "entries": [
+    {
+     "cat": "ROLE",
+     "layer": "scene",
+     "quote": "But would I have called him to me had it not been for money?",
+     "note": "The speaker has summoned a man and is paying him (employer/client)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "The chapter on the fall of the rupee you may omit. It is somewhat too sensational.",
+     "note": "Addresses a “you” about chapters of a text (the speaker is directing a reader or copyist)."
+    },
+    {
+     "cat": "NAME",
+     "layer": "reflection",
+     "quote": "He would be, even to start with, for a course of soup, and then another of dishes, as my namesake said, and another of birds.",
+     "note": "The speaker's namesake is quoted on dinner courses (identity left to allusion work)."
+    },
+    {
+     "cat": "QUOTE-I",
+     "layer": "quotation",
+     "quote": "I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else.",
+     "note": "Present-tense first person at the page end; from general literary knowledge these are a young woman's lines in a well-known 1895 comedy, so the “I” is Probable embedded quotation rather than the narrator's own voice (unverified against a primary text in this run).",
+     "strength": "moderate"
+    }
+   ]
+  },
+  "19": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; family origin cue (McCrimmons); a man pulls the speaker's ears and the speaker “made a low noise”.",
+   "entries": [
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "I, rather surprisingly, liked music. Surprisingly, that is, to anyone who did not know that my people came from the same place as the McCrimmons, that famous race of hereditary music makers.",
+     "note": "Family origin: the McCrimmons' country (hereditary pipers; a Hebridean/Highland origin is the conventional reading)."
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "So I pulled his sleeve. He pulled my ears, and said it was Wotton",
+     "note": "Ear-pulling and sleeve-pulling exchange; readable as a pet, a child, or playful adult intimacy.",
+     "strength": "weak"
+    },
+    {
+     "cat": "SPECIES",
+     "layer": "scene",
+     "quote": "I made a low noise and at once knew I had done the wrong thing.",
+     "note": "“a low noise” (growl?) for which the speaker is rebuked; alternative: a human murmur.",
+     "strength": "weak"
+    },
+    {
+     "cat": "KIN",
+     "layer": "scene",
+     "quote": "He twiddled the polished knob and Mr. Hall came into the room again.",
+     "note": "Same household/scene furniture as Page 8 (knob; Mr. Hall) — recorded as a page-local echo only."
+    }
+   ]
+  },
+  "20": {
+   "first_person": true,
+   "tense": "past",
+   "note": "Past-tense; morning routine by the river Mole; literary musing; closes “we two”.",
+   "entries": [
+    {
+     "cat": "HABIT",
+     "layer": "memory",
+     "quote": "Nor had either had anything to do with my waking, my strong tea, and my first pill. That all happened by the Mole",
+     "note": "Morning routine: strong tea and “my first pill”; location by the Mole (where “the oldest brass in England” is)."
+    },
+    {
+     "cat": "SELF",
+     "layer": "reflection",
+     "quote": "The best I had done seemed to me blank and suspicious, my great thoughts as I supposed them, were they not in reality meagre?",
+     "note": "Self-doubt about the quality of own thoughts/work."
+    },
+    {
+     "cat": "HABIT",
+     "layer": "reflection",
+     "quote": "Next day I would have to pay for all I had had of solace, and for all I would have later.",
+     "note": "Consumes a “solace” that must be paid for (readable with the pill routine)."
+    },
+    {
+     "cat": "FRAME",
+     "layer": "scene",
+     "quote": "We have circled and circled till we have arrived home again, we two.",
+     "note": "Present-perfect close: the speaker is one of “we two” who have come home again."
+    }
+   ]
+  }
+ }
+}
