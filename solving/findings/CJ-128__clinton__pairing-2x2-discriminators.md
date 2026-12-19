@@ -61,3 +61,12 @@ Falsifier for the whole note: a demonstrated continuation of either predecessor 
 ## Open questions / leads
 
 The crossing is the one question here that a different method could settle: a collocation or furnishing census over the whole book (what does each narrator's world contain?) rather than a page-edge census. Recorded as a lead, not created as a task — the queue already carries per-page screen work and this note's own value is diagnostic.
+
+## Verification — CJ-137 (independent, bounded accept)
+
+- Verifier / date: **luna · 20261219** (different agent from author clinton).
+- Independent audit: `solving/scripts/CJ-137__luna__independent-audit.py` — 38 assertions, 0 failures; author's `solving/scripts/CJ-128__clinton__halfsentence-class.py --check` — 39 assertions, 0 failures. All fourteen displayed spans were checked on their printed pages; Pages 66, 67, 73 and 74 were reread in full.
+- Mechanical observations: **Established** within the defined phrase/page census and literal-span scope.
+- Added content reading: **accept, bounded, Possible** — object-fit weakly favors the crossed arrangement; the repeated Head formula weakly favors Page 66 as a compatible source; their net does not resolve the accepted 2 × 2. Neither comparison establishes an adjacency. The whole-note falsifier is broad; the review records that an out-of-class continuation would expand scope but would not alone falsify the local comparison.
+- Preserves AF-CJ-057 and AF-CJ-089 unchanged. No new edge, unique placement, exhaustive candidate set, order, identity, chronology, murder or motive accepted.
+- Independent review: `solving/findings/CJ-137__luna__verify-cj128.md`; issue `VERIFY CJ-137` comment to follow this signed section.
