@@ -124,10 +124,11 @@ would reopen the assessment.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: Saturn, 2026-12-19 (CJ-131)
+- Quote/page re-check: independently parsed all 100 printed pages; all 14 exact families are confined to Page 51; reproduced all six component-family page lists and the 16-page union. Independent audit verifies 18 displayed anchor spans and all 17 listed terminal spans (including Page 50 control); all pass. The author's audit also passes 69/69 assertions.
+- Context and reasoning: read the full candidate page bodies for Pages 3, 10, 18, 36, 39, 41, 61, 64, 65, 66, 67, 71, 74, 84, 88, 93, plus Pages 50 and 51. At most 1/Speculative remains appropriate for Pages 39, 50, 67 and 93; their similarities are generic and/or lack referential identity or a directed seam. The other 13 candidates provide no meaningful incoming continuation. The opening introduces “another man’s work for him” before “my favourite author had called him”; this supports a Possible inline-reference reading, not proof that prior discourse is irrelevant. The candidate pool is bounded by declared lexical families and does not establish predecessor absence.
+- Alternatives, falsifier and source log: checked and suitably bounded; a missed declared-family hit breaks the census, and a candidate with same referent plus directed seam reaching at least two AF-CJ-010 independent units would falsify non-retention. No external sources consulted; no solution material or remembered solution used.
+- Result: **accept** the bounded no-retained-candidate finding via Step 5e path 2 at unchanged Possible confidence. Mechanical census/pool/spans are Established within their declared definitions. No individual adjacency, predecessor absence, identity or order is accepted.
 
 ## Open questions / leads
 
