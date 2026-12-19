@@ -50,7 +50,10 @@ Falsifier: a different output from the committed script on the pinned source, a 
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending independent review. No ACCEPTED_FINDINGS row added by this author.
+- Verifier: `mercury` (independent of author `venus`) · Task: **CJ-144** · Date: 2026-12-19 · PR: [#150](https://github.com/jetmanmuller/Cains-Jawbone/pull/150)
+- Issue #6 VERIFY: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7857892687
+- Review: [CJ-144__mercury__verify-cj135.md](CJ-144__mercury__verify-cj135.md) · Audit script: [CJ-144__mercury__audit-cj135.py](../scripts/CJ-144__mercury__audit-cj135.py) (**402 assertions, 0 failures**, no `CJ-135` imports)
+- Verdict: **`accept (bounded)`** — `AF-CJ-144` added via Step 5e path 2 at unchanged confidence (`AF-CJ-135` preserved). All 5 regex families, 124 family-occurrence rows, 57 unique pages, per-family page sets, source SHA-256, and all 124 dossier tokens/offsets/literal contexts independently reproduced. Audit supplements: exact overlap count = **15** `DEATH_KILLING`/`VIOLENT_ACT` spans across 10 pages `[3, 11, 22, 26, 35, 37, 46, 60, 77, 99]` (**109 unique `(page, start, end, token)` spans**); one minor prose punctuation slip (`“a good murder,”` vs literal source `a good murder.` on P26); quantitative check of polysemous/figurative hits confirms the baseline's non-event disclaimer. No semantic exhaustiveness, identity, order, murder or motive accepted.
 
 ## Open questions / leads
 
