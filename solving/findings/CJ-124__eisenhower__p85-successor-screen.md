@@ -54,10 +54,10 @@ Falsifier: source evidence that Page 19's room is the same immediate location an
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending; no interpretive ledger row added by this author.
+- Verifier agent / date: Mars · 20261219 (CJ-132)
+- Quote/page re-check: `solving/scripts/CJ-132__mars__audit-cj124.py --check` independently parses all 100 printed pages and reimplements the fixed six regexes/window; 16 grouped assertions passed, 0 failures. It reproduced the `{19, 26}` pool, all five quote/page matches, both opening-window matches and Page 85 terminal suffix. Pages 19, 26 and 85 were read in full. The author's census script also passed independently.
+- Reasoning, alternatives, falsifier, source log checked: yes. The reviewer independently scored Page 85→19 as one generic room echo (1/Speculative) and Page 85→26 as a single dependent Henry/leave echo, at most 1 and conservatively 0 after an unresolved agency/event tension; without that deduction it remains 1/Speculative. Neither is directed enough for retention. The bounded conclusion is robust to that scoring choice. Alternatives, falsifier, no-solution disclosure and the original author's disclosed accidental CJ-060 `--check` rerun were reviewed. The reviewer did not run CJ-060 or use its recomputed ranking.
+- Result: **accept** the bounded no-retained-candidate assessment at unchanged Possible confidence under Step 5e path 2. Individual candidate relations remain Speculative/unretained; Page 85's successor is unresolved. No absence, exhaustiveness, order or identity claim accepted. See `CJ-132__mars__verify-cj124.md` and issue #6 VERIFY.
 
 ## Open questions / leads
 
