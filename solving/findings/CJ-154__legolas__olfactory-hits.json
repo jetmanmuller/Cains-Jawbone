@@ -1,0 +1,19 @@
+{
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages_covered": [
+    1,
+    25
+  ],
+  "pattern": "\\b(?:smell(?:s|ed|ing)?|scent(?:s|ed|ing)?|odor(?:s|ous)?|odour(?:s|ous)?|fragrance(?:s)?|fragrant|stink(?:s|ing|y|ier|iest)?|whiff(?:s|ed|ing)?|perfume(?:s|d|ing)?|aroma(?:s|tic)?|reek(?:s|ed|ing)?|stench(?:es)?|redolent)\\b",
+  "flags": "IGNORECASE",
+  "offset_convention": "1-based start and 1-based inclusive end within the page body after the heading",
+  "hits": [
+    {
+      "page": 7,
+      "start_1based": 636,
+      "end_1based_inclusive": 640,
+      "token": "odour",
+      "context": "…uld I be comforted by a Jew’s lime and the concomitant odour? I tried, and felt relieved. Someone had advised me, a…"
+    }
+  ]
+}
