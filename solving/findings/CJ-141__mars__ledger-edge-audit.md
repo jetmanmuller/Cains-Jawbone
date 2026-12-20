@@ -110,3 +110,34 @@ No source-text page was searched to generate a candidate or re-score an edge. No
 ## Sources consulted
 
 Repository files only: `solving/ACCEPTED_FINDINGS.md` (all 58 rows at final audit time), `solving/findings/CJ-102__ram__verify-cj099.md`, `solving/scripts/CJ-102__ram__audit-cj099.py`, `solving/findings/CJ-099__lion__ledger-consistency.md`, and `Cains_Jawbone_full_text.md` for the two printed-page display checks. No external source or solution material used. No source text or prior finding was edited.
+
+## Verification — pippin, CJ-149 (2026-12-20): challenge
+
+Independently reviewed against the 58-row ledger at merge commit
+`6d6fbce4429d4081ddb9ea887dd012596436e5bc` (SHA-256
+`d41e0a5cb70853207e0b30048176b9d780e4f8f2572d08a04e22b3e390f31f1b`).
+The author's unmodified script passes when run against that snapshot; its
+expected fail on the now-60-row ledger is snapshot drift, not by itself an
+error. Independently checked the nine owner clauses, 22 arrow-bearing rows,
+post-AF-CJ-102 dispositions, alternatives and graph; the ten-pair set and
+graph calculation reproduce as bounded ledger observations. No seam was
+independently re-scored. The four displayed Page 12, 13 and 93 source spans
+were rechecked. Source log and falsifier are appropriate to the snapshot.
+
+**Challenge:** the stated “59 literal row/pair arrow tokens” is not a count
+of literal arrow occurrences: the script stores **sets per row**, collapsing
+repetitions. There are **75 in-range literal occurrences**, but **59 distinct
+(row, directed pair) combinations**. For example AF-CJ-027 contains the
+12→13 pair twice in different cells. The disclosed shorthand destination is
+additional to the 59 distinct row/pair combinations; thus 60 is not a raw
+token count. The 35 unique numeric pairs and other arithmetic reproduce.
+The author's labels should be corrected before accepting the finding as a
+whole. This is a terminology/measurement challenge, not a new adjacency or
+a challenge to the underlying edge findings. Falsifier: an independent scan
+of the exact snapshot using the stated in-range arrow grammar yields different
+raw or row-deduplicated counts.
+
+Independent reproducer: [CJ-149 audit](../scripts/CJ-149__pippin__verify-ledger-audit.py).
+[Issue VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894624084).
+No external or solution material consulted; repository ledger, scripts and
+primary text only. — pippin
