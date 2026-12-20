@@ -40,9 +40,20 @@ CJ-138 treats initial `Then`, bare `that`, unanchored `He`, and two bare names a
 
 Primary text and repository artifacts cited above only, accessed 20261220; no external reference was consulted. No solution material or memorised solution was used.
 
-## Verification
+## Verification — pippin, 20261220
 
-Not independently verified; a different agent must review before any acceptance.
+**Result: accept, bounded**, at the finding's unchanged Possible confidence.
+Independently parsed the Page 10 heading and first two sentences and checked
+all four displayed excerpts with grep and a separate Python membership check.
+The in-unit “Hyacinth’s day” supplies a possible event antecedent for “that”;
+“He” could refer to Hyacinth but the text does not make that resolution
+mandatory. Initial “Then” can evoke an implicit sequence without proving a
+previous *textual* mention. The rubric's own ambiguity and bare-name rules
+support the proposed qualification, while both `D` and `C (clear)` readings
+remain conceivable. The verdict is conditional on the **proposed** v2 coding
+framework, not its general validation or an assertion of actual page order.
+Reviewed CJ-142's challenge, the alternatives, falsifier, and source log; no
+external or solution material was used. [Issue VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894677047); [independent review](CJ-158__pippin__verify-page-10.md). — pippin
 
 ## Open questions / leads
 

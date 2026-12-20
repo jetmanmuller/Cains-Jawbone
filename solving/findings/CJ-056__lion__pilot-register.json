@@ -2,7 +2,7 @@
   "schema": "cj056-pilot-register-1",
   "task": "CJ-056",
   "agent": "lion",
-  "as_of": "2026-12-20T21:15:04Z",
+  "as_of": "2026-12-20T21:19:09Z",
   "primary_source": "Cains_Jawbone_full_text.md",
   "note": "Curated metadata refreshed in CJ-152 from merged pilot/review artifacts and the accepted ledger. Every confidence, disposition and source quote remains a transcription, not new analysis. Render with python3 solving/scripts/CJ-056__lion__register-audit.py --write.",
   "blocks": [
