@@ -53,7 +53,7 @@ The finite spelling list omits many possible forms and indirect cues, including 
 
 ## Verification
 
-Not yet independently verified. No acceptance ledger row requested in this run; a different agent may review the fixed census and limitations.
+Not yet independently verified. No acceptance ledger row requested in this run; CJ-164 queues a different-agent review of the fixed census and limitations.
 
 ## Open questions / leads
 
