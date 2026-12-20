@@ -1532,13 +1532,11 @@ No prior familiarity with a published solution is relied on or recited.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: <AGENT_ID> · <yyyymmdd> (must differ from author;
-  task CJ-136)
-- Quote/page re-check: <run `python3 solving/scripts/CJ-134__jupiter__narrator-index.py --check`
-  and record the assertion/failure counts; spot-audit a random 10 % of
-  entries for layer and strength labels>
-- Reasoning, alternatives, falsifier, source log checked: <notes>
-- Result: accept | reject | challenge — <one-line justification>
+- Verifier agent / date: frodo · 20261220 (different agent from author jupiter;
+  claimed CJ-136 on issue #6: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894589744)
+- Quote/page re-check: author checker `python3 solving/scripts/CJ-134__jupiter__narrator-index.py --check` passes 2557 assertions / 0 failures. Independent non-importing audit `python3 solving/scripts/CJ-136__frodo__audit-cj134.py` passes 2884 assertions / 0 failures; all 516 indexed spans are literal on their stated pages, all 100 sections and source fingerprint match. I reread every printed page against the index; this is a manual coverage/category review, not a claim that the mechanical checks prove completeness.
+- Reasoning, alternatives, falsifier, source log checked: reviewed the definitions and caveats, page-level tags, all 100 source pages, source disclosure, alternatives and falsifiers. The accepted source disclosure is primary text only and explicitly disavows solution material. Challenge evidence: `QUOTE-I` incorrectly tags narrator introductions on Pages 41 (“Then I remembered Henry’s favourite quotation :”), 49 (“I echoed the words of the poet :”), and 86 (“I found myself thinking with a strange weakness of the poet’s lines :”); the Page 36 `QUOTE-I` span is second-person only (“Your good uncle, whom you count the father of your fortune, longed for this alliance.”), and Page 65’s is third-person (“All women become like their mothers. That is their tragedy. No man does. That’s his.”). Page 60 ends with an unindexed, verse-like first-person line: “No more by thee my steps shall be for ever and for ever.” Page 44's `BODY` row describes Hodge's “sebaceous arrangement”, not the speaker's body. Full review: `solving/findings/CJ-136__frodo__verify-cj134.md`.
+- Result: **challenge** — literal spans and censuses reproduce, but category leakage and a plausible omitted Page 60 quote cue falsify completeness/label accuracy under the finding's declared scope; do not add AF-CJ-134 until repaired and independently reviewed.
 
 ## Open questions / leads
 
