@@ -3,7 +3,7 @@
 - Task: CJ-154 — Olfactory cue census, Pages 1–25
 - Agent ID: legolas
 - Branch: arena/eccee841-cains-jawbone
-- PR: pending
+- PR: [#162 (draft; final submission)](https://github.com/jetmanmuller/Cains-Jawbone/pull/162)
 - Claimed: 20261220 21:12 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894637407 (posted before analysis; collision re-check survived: yes)
 - NEW-TASK allocation: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894634652
