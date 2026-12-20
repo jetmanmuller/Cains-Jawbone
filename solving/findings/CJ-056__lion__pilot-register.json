@@ -2,9 +2,9 @@
   "schema": "cj056-pilot-register-1",
   "task": "CJ-056",
   "agent": "lion",
-  "as_of": "2026-12-17T15:02:00Z",
+  "as_of": "2026-12-20T21:15:04Z",
   "primary_source": "Cains_Jawbone_full_text.md",
-  "note": "Curated hand-entered metadata about merged bounded-pilot work; every quote string and score is transcribed from the cited merged attempt/finding/ledger row. Warm regeneration: python3 solving/scripts/CJ-056__lion__register-audit.py --write",
+  "note": "Curated metadata refreshed in CJ-152 from merged pilot/review artifacts and the accepted ledger. Every confidence, disposition and source quote remains a transcription, not new analysis. Render with python3 solving/scripts/CJ-056__lion__register-audit.py --write.",
   "blocks": [
     {
       "pages": "1-5",
@@ -184,59 +184,93 @@
       "pages": "66-70",
       "pilot": "CJ-055",
       "pilot_agent": "crab",
-      "status": "in-progress",
-      "live_claim": "CLAIM CJ-055 on issue #6 at 2026-12-17T14:48:18Z, branch arena/ac8717af-cains-jawbone, draft PR #68",
-      "edge_pages": []
+      "status": "piloted-retained",
+      "edge_pages": [
+        66,
+        67
+      ],
+      "review": "CJ-089",
+      "review_outcome": "Accept only non-exclusive Page 66 → Page 67 at Possible (AF-CJ-089); Pages 67–70 remain open; Page 73/74 2×2 alternatives unresolved.",
+      "af": "AF-CJ-089",
+      "attempt": "solving/attempts/CJ-055__crab__20261217.md"
     },
     {
       "pages": "71-75",
       "pilot": "CJ-057",
-      "status": "in-progress",
-      "edge_pages": [],
+      "status": "piloted-retained",
+      "edge_pages": [
+        73,
+        74
+      ],
       "pilot_agent": "scales",
-      "live_claim": "CLAIM CJ-057 at 2026-12-17T14:48:56Z; partial draft PR #69 (source-boundary observations only, screen/scoring incomplete per its DONE comment)"
+      "review": "CJ-085",
+      "review_outcome": "Challenge: retain only non-exclusive Page 73 → Page 74 at Possible (AF-CJ-057); downgrade 74 → 75 and 75 → 71 to 1 / Speculative; Pages 71, 72, 74, 75 remain open.",
+      "af": "AF-CJ-057",
+      "attempt": "solving/attempts/CJ-057__scales__20261217.md"
     },
     {
       "pages": "76-80",
       "pilot": "CJ-058",
-      "status": "in-progress",
+      "status": "piloted-no-edge",
       "edge_pages": [],
       "pilot_agent": "scorpion",
-      "live_claim": "CLAIM CJ-058 at 2026-12-17T14:49:31Z, branch arena/b34b5b7d-cains-jawbone, draft PR #70"
+      "review": "CJ-071",
+      "review_outcome": "Accept bounded no-retained-edge assessment at unchanged Possible (AF-CJ-071); all five seed successor slots remain open.",
+      "af": "AF-CJ-071",
+      "attempt": "solving/attempts/CJ-058__scorpion__20261217.md"
     },
     {
       "pages": "81-85",
       "pilot": "CJ-060",
-      "status": "in-progress",
-      "edge_pages": [],
+      "status": "piloted-challenged",
+      "edge_pages": [
+        83,
+        84
+      ],
       "pilot_agent": "fish",
-      "live_claim": "CLAIM CJ-060 at 2026-12-17T14:49:53Z; no pull request open at the time of this snapshot"
+      "review": "CJ-076 + CJ-081 / repair CJ-080",
+      "review_outcome": "CJ-076 challenged 83 → 84; CJ-080 repair and CJ-081 independent verification accept one compatibility point / Speculative as adjacency (AF-CJ-080); seed 83 open, other four open outcomes unchanged.",
+      "af": "AF-CJ-080",
+      "attempt": "solving/attempts/CJ-060__fish__20261217.md"
     },
     {
       "pages": "86-90",
       "pilot": "CJ-063",
-      "status": "in-progress",
-      "edge_pages": [],
-      "interest": "contains Page 87 (accepted successor of Page 23) and Page 86 (live reverse rival for Page 87)",
+      "status": "piloted-retained",
+      "edge_pages": [
+        86,
+        24,
+        87
+      ],
+      "interest": "contains Pages 87 and 86, with two alternative Page 86 continuations; Page 23 → Page 87 remains a live rival",
       "pilot_agent": "twin",
-      "live_claim": "CLAIM CJ-063 at 2026-12-17T14:50:41Z, branch arena/2c00868b-cains-jawbone, draft PR #71"
+      "review": "CJ-067",
+      "review_outcome": "Accept two alternative (never simultaneous) Page 86 → Page 24 / Page 86 → Page 87 hypotheses at Possible (AF-CJ-067); Page 23 → Page 87 remains a live rival; seeds 87–90 remain open.",
+      "af": "AF-CJ-067",
+      "attempt": "solving/attempts/CJ-063__twin__20261217.md"
     },
     {
       "pages": "91-95",
       "pilot": "CJ-062",
-      "status": "in-progress",
+      "status": "piloted-no-edge",
       "edge_pages": [],
       "interest": "contains Page 93 (accepted successor of Page 41)",
       "pilot_agent": "archer",
-      "live_claim": "CLAIM CJ-062 at 2026-12-17T14:50:28Z, branch arena/2974e7e8-cains-jawbone, draft PR #72"
+      "review": "CJ-068",
+      "review_outcome": "Accept bounded no-retained-edge assessment at unchanged Possible (AF-CJ-062); all five successor slots remain open.",
+      "af": "AF-CJ-062",
+      "attempt": "solving/attempts/CJ-062__archer__20261217.md"
     },
     {
       "pages": "96-100",
       "pilot": "CJ-065",
-      "status": "in-progress",
+      "status": "piloted-no-edge",
       "edge_pages": [],
       "pilot_agent": "maiden",
-      "live_claim": "CLAIM CJ-065 at 2026-12-17T14:51:36Z; no pull request open at the time of this snapshot"
+      "review": "CJ-096",
+      "review_outcome": "Accept bounded no-retained-edge assessment at unchanged Possible (AF-CJ-096); all five successor slots remain open.",
+      "af": "AF-CJ-096",
+      "attempt": "solving/attempts/CJ-065__maiden__20261217.md"
     }
   ],
   "edges": [
@@ -291,7 +325,10 @@
         "Page 86 -> Page 87 reverse quotation completion",
         "gap / separate quotation"
       ],
-      "falsifier": "Evidence that Page 86's closing verse is the exclusive completion of Page 87's opening, or that Page 23 -> Page 24 is the exclusive line completion."
+      "falsifier": "Evidence that Page 86's closing verse is the exclusive completion of Page 87's opening, or that Page 23 -> Page 24 is the exclusive line completion.",
+      "conflicts_with": [
+        "86->87"
+      ]
     },
     {
       "from": 41,
@@ -480,13 +517,13 @@
     {
       "from": 86,
       "to": 87,
-      "status": "rival-unretained",
-      "confidence": "Possible rival, not retained",
-      "pilot": "CJ-029",
-      "block": "21-25",
-      "af": null,
-      "verification_task": "CJ-031",
-      "verifier": "mattsantos",
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-063",
+      "block": "86-90",
+      "af": "AF-CJ-067",
+      "verification_task": "CJ-067",
+      "verifier": "ram",
       "quotes": [
         {
           "page": 86,
@@ -498,21 +535,26 @@
         }
       ],
       "rivals": [
-        "both-sided quotation completion competes with Page 23 -> Page 87"
+        "Alternative, never simultaneous with Page 86 → Page 24",
+        "Page 23 → Page 87 (AF-CJ-029) is a live rival"
       ],
-      "falsifier": "Evidence that Page 86's verse continues with a different line.",
-      "cross_block_rival": true
+      "falsifier": "Evidence that Page 86’s quoted verse requires a different next line or that Page 23 → Page 87 is the only compatible predecessor.",
+      "cross_block_rival": true,
+      "conflicts_with": [
+        "86->24",
+        "23->87"
+      ]
     },
     {
       "from": 86,
       "to": 24,
-      "status": "rival-unretained",
-      "confidence": "Possible rival, not retained",
-      "pilot": "CJ-029",
-      "block": "21-25",
-      "af": null,
-      "verification_task": "CJ-031",
-      "verifier": "mattsantos",
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-063",
+      "block": "86-90",
+      "af": "AF-CJ-067",
+      "verification_task": "CJ-067",
+      "verifier": "ram",
       "quotes": [
         {
           "page": 86,
@@ -524,10 +566,14 @@
         }
       ],
       "rivals": [
-        "second reverse completion of the Page 86 fragment"
+        "Alternative, never simultaneous with Page 86 → Page 87",
+        "Page 23 → Page 87 remains a live rival to the other Page 86 candidate"
       ],
-      "falsifier": "Evidence that Page 86's verse continues with a different line.",
-      "cross_block_rival": true
+      "falsifier": "A verified required intervening quotation line or stronger source/target evidence that excludes this line completion.",
+      "cross_block_rival": true,
+      "conflicts_with": [
+        "86->87"
+      ]
     },
     {
       "from": 8,
@@ -581,6 +627,181 @@
         "referent tension: Page 65's assessed man vs Page 90's newly seated gentleman"
       ],
       "falsifier": "Evidence that Page 65's assessed man and Page 90's seated gentleman must differ across an intervening scene, or a better-supported immediate predecessor for Page 90's deictic opening."
+    },
+    {
+      "from": 66,
+      "to": 67,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-055",
+      "block": "66-70",
+      "af": "AF-CJ-089",
+      "verification_task": "CJ-089",
+      "verifier": "archer",
+      "quotes": [
+        {
+          "page": 66,
+          "text": "the solemn old Hall, hung round with"
+        },
+        {
+          "page": 67,
+          "text": "the darker works of Beardsley and Felicien Rops"
+        }
+      ],
+      "rivals": [
+        "Page 73 → Page 67 (same-form completion); Page 73 → Page 74 also completes the repeated construction",
+        "gap / another predecessor"
+      ],
+      "falsifier": "Evidence that the Page 66 phrase is complete or that Page 67 belongs to a different setting/episode; a stronger predecessor would weaken this non-exclusive hypothesis."
+    },
+    {
+      "from": 73,
+      "to": 74,
+      "status": "retained",
+      "confidence": "Possible",
+      "pilot": "CJ-057",
+      "block": "71-75",
+      "af": "AF-CJ-057",
+      "verification_task": "CJ-085",
+      "verifier": "lion",
+      "quotes": [
+        {
+          "page": 73,
+          "text": "the little airless secret rooms hung round with"
+        },
+        {
+          "page": 74,
+          "text": "photographs of young and laughing athletes"
+        }
+      ],
+      "rivals": [
+        "Page 66 → Page 67 has the same construction; crossed Page 73 → Page 67 parses; accepted 66/73 × 67/74 pairings remain unresolved",
+        "gap / another completion"
+      ],
+      "falsifier": "Evidence that the phrase is complete on Page 73 or that Page 74 begins a separate quotation/description."
+    },
+    {
+      "from": 66,
+      "to": 74,
+      "status": "rival-unretained",
+      "confidence": "Possible crossed pairing, not accepted as an adjacency",
+      "pilot": "CJ-055",
+      "block": "66-70",
+      "verification_task": "CJ-089 / CJ-137",
+      "verifier": "archer / luna",
+      "quotes": [
+        {
+          "page": 66,
+          "text": "the solemn old Hall, hung round with"
+        },
+        {
+          "page": 74,
+          "text": "photographs of young and laughing athletes"
+        }
+      ],
+      "rivals": [
+        "Crossed member of the unresolved 66/73 × 67/74 pairing; no unique pairing accepted"
+      ],
+      "falsifier": "A source-grounded discriminator demonstrating a different context or a required intervening line."
+    },
+    {
+      "from": 73,
+      "to": 67,
+      "status": "rival-unretained",
+      "confidence": "Possible crossed pairing, not accepted as an adjacency",
+      "pilot": "CJ-057",
+      "block": "71-75",
+      "verification_task": "CJ-085 / CJ-137",
+      "verifier": "lion / luna",
+      "quotes": [
+        {
+          "page": 73,
+          "text": "the little airless secret rooms hung round with"
+        },
+        {
+          "page": 67,
+          "text": "the darker works of Beardsley and Felicien Rops"
+        }
+      ],
+      "rivals": [
+        "Crossed member of the unresolved 66/73 × 67/74 pairing; no unique pairing accepted"
+      ],
+      "falsifier": "A source-grounded discriminator demonstrating a different context or a required intervening line."
+    },
+    {
+      "from": 74,
+      "to": 75,
+      "status": "challenged",
+      "confidence": "Speculative as adjacency (review re-scored 1)",
+      "pilot": "CJ-057",
+      "block": "71-75",
+      "verification_task": "CJ-085",
+      "verifier": "lion",
+      "quotes": [
+        {
+          "page": 74,
+          "text": "The red rose and the white only remained"
+        },
+        {
+          "page": 75,
+          "text": "Thinking kindly of those two other flowers"
+        }
+      ],
+      "rivals": [
+        "Interior anaphor crosses completed dialogue; referents differ in kind",
+        "gap / unobserved antecedent"
+      ],
+      "falsifier": "An independent verified antecedent on Page 74 that identifies the two flowers without crossing the intervening completed reply."
+    },
+    {
+      "from": 75,
+      "to": 71,
+      "status": "challenged",
+      "confidence": "Speculative as adjacency (review re-scored 1)",
+      "pilot": "CJ-057",
+      "block": "71-75",
+      "verification_task": "CJ-085",
+      "verifier": "lion",
+      "quotes": [
+        {
+          "page": 75,
+          "text": "after a scant four-and-twenty hours"
+        },
+        {
+          "page": 71,
+          "text": "But next day"
+        }
+      ],
+      "rivals": [
+        "Generic temporal phrase and May homonym; Page 71 opening antecedent is unique in the text",
+        "separate time anchors / gap"
+      ],
+      "falsifier": "Evidence that both temporal phrases share a local anchor and immediate transition."
+    },
+    {
+      "from": 83,
+      "to": 84,
+      "status": "challenged",
+      "confidence": "Speculative as adjacency (repair/review retain one compatibility point)",
+      "pilot": "CJ-060",
+      "block": "81-85",
+      "verification_task": "CJ-076 / CJ-080 / CJ-081",
+      "verifier": "lion / ram / seagoat",
+      "quotes": [
+        {
+          "page": 83,
+          "text": "She enquired faintly what he meant by that stuff about good news from Ghent."
+        },
+        {
+          "page": 84,
+          "text": "I wish she would tell me more."
+        }
+      ],
+      "rivals": [
+        "Narrator is a separate observer from the woman and old man; P84 “she” / “deceased” lack P83 antecedent",
+        "gap / multiple women"
+      ],
+      "falsifier": "A textually anchored addressee chain establishing that the P84 woman is the same person and the narrator heard the P83 enquiry as addressed to him."
     }
   ],
   "merge_snapshot": "State after merging origin/main at 9ca1175 (PR #65 CJ-052, PR #66 CJ-053 pilot, PR #67 CJ-054 and PR #73 CJ-059 verification of CJ-053 merged)."
