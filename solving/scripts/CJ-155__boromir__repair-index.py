@@ -6,6 +6,7 @@ import hashlib
 import importlib.util
 import io
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -90,6 +91,7 @@ def main():
         assert DATA.read_text(encoding='utf-8') == encoded, 'successor data differs from bounded transformation'
     else:
         DATA.write_text(encoded, encoding='utf-8')
+    sys.dont_write_bytecode = True
     spec = importlib.util.spec_from_file_location('cj134_checker', ROOT / 'solving/scripts/CJ-134__jupiter__narrator-index.py')
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
