@@ -40,7 +40,16 @@ Repository-only historical ledger and CJ-141/CJ-149 artifacts, accessed 20261220
 
 ## Verification
 
-No independent verification of this successor yet. CJ-149 is an independent check of the original discrepancy, not a review of this new script.
+**pippin, 20261220 — accept, bounded.** I authored the prior CJ-149
+challenge, but not this successor. Re-ran CJ-156's script against the
+hash-checked historical blob; independently implemented a left/right-of-arrow
+scanner and compared every match span with the disclosed canonical regex,
+then separately reproduced 75 / 59 / 35 / 22 and the exclusions. The
+AF-CJ-027 repeated pair, AF-CJ-029 shorthand and AF-CJ-121 score transitions
+were checked against the pinned rows. The shorthand adds one row/destination
+combination, not a literal arrow or new global pair. Alternatives, limits,
+falsifier and source log checked; no new narrative or ledger-edge claim.
+The review is of this snapshot, not current main. [Independent script](../scripts/CJ-161__pippin__verify-cj156.py); [review](CJ-161__pippin__verify-cj156.md); [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894736448). — pippin
 
 ## Open questions / leads
 
