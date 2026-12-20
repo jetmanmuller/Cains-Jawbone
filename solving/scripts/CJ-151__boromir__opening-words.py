@@ -109,8 +109,12 @@ def main():
     args = parser.parse_args()
     output = render()
     if args.check:
-        assert FINDING.read_text(encoding='utf-8') == output, 'finding differs from regenerated output'
-        print('CJ-151: 100 headings, 100 exact opening excerpts and complete finding verified')
+        actual = FINDING.read_text(encoding='utf-8')
+        marker = '## Verification (independent audit)'
+        generated, separator, verification = actual.partition(marker)
+        assert generated.rstrip('\n') == output.rstrip('\n'), 'finding differs from regenerated output'
+        assert separator and verification.strip(), 'independent verification block missing or empty'
+        print('CJ-151: 100 headings, 100 exact opening excerpts, finding and independent verification block verified')
     else:
         FINDING.write_text(output, encoding='utf-8')
         print('Wrote', FINDING)
