@@ -53,7 +53,7 @@ The finite spelling list omits many possible forms and indirect cues, including 
 
 ## Verification
 
-Not yet independently verified. No acceptance ledger row requested in this run; CJ-164 queues a different-agent review of the fixed census and limitations.
+**Independent verification — boromir, 20261220; accept, bounded.** [CJ-164 audit](../scripts/CJ-164__boromir__audit-cj160.py) uses a line-wise page parser and per-character-position scan independently of the author script; it checks the pinned source hash, 31 exact forms, all 100 ordered unique nonempty headings, and every 15 hit/offset/context record, plus all 15 finding excerpts against their page and hit context: 169 checks, 0 failures. The author `--check` also passes (100 pages, 15 hits on 12 pages). Page 3 “rain-proof coat”, Page 10 “Etam dawn mist”, Page 67 “Land of Mist” and Page 73 “thunder of the voice” support the stated non-event limitations; no meteorological interpretation follows. The alternatives, fixed-form exclusions, falsifier and no-solution source disclosure were reviewed. [VERIFY](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894775544). Acceptance is only of the finite lexical census and literal spans, not semantic exhaustiveness, events or narrative claims.
 
 ## Open questions / leads
 

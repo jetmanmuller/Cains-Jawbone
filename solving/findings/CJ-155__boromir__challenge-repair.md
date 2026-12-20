@@ -45,7 +45,20 @@ Only `Cains_Jawbone_full_text.md` and repository artifacts. No external referenc
 
 ## Verification
 
-Author check: `python3 solving/scripts/CJ-155__boromir__repair-index.py --check` verifies the precise transformation from fingerprinted original data and regenerated rendered index, and runs the original CJ-134 literal-span and frozen-census checker (2,528 assertions, 0 failures). This does not validate inherited semantics. A different agent must independently review these corrections and limitations; no acceptance is claimed.
+### Author mechanical check
+
+`python3 solving/scripts/CJ-155__boromir__repair-index.py --check` verifies the precise transformation from fingerprinted original data and regenerated rendered index, and runs the original CJ-134 literal-span and frozen-census checker (2,528 assertions, 0 failures). This does not validate inherited semantics.
+
+### Independent verification — CJ-159
+
+- **Verifier:** legolas, 2026-12-20 (different agent from author boromir).
+- **Independent audit:** `solving/scripts/CJ-159__legolas__audit-cj155.py` parses source headings and page bodies without importing the author checkers; **1,661 assertions, 0 failures**. It independently reproduces the exact seven removals and one addition from pinned CJ-134 data, checks 510/510 successor spans against their printed source pages and rendered index, and verifies 100 ordered sections plus source/original/successor fingerprints.
+- **Page-local review:** literal grep and full page-context checks confirm the seven category corrections (P36, P41, P44, P49, P65, P86, P87). Page 60 “No more by thee my steps shall be for ever and for ever.” is an exact first-person possessive at the page's close. The archaism/inversion permits an unmarked verse/allusion reading, while no quotation mark or verse indentation appears and ordinary narrator prose remains possible. Preserve the author’s `Possible`/weak label.
+- **Scope and result:** `accept`, bounded to the repair. The 509 inherited entries remain Proposed and were not semantically re-audited; this does not accept overall CJ-134 completeness, any narrator grouping or identity, ordering, murder or motive.
+- **Confidence:** established for exact transformations, source spans, structure and the seven local category mismatches; Possible for Page 60's literary layer and for the bounded repair as a whole. No confidence upgrade.
+- **Falsifier/alternatives:** a wrong source fingerprint, additional or missing transformation, nonliteral span, or a strong page-local demonstration that Page 60 is ordinary prose would falsify the corresponding part. Ordinary prose remains an explicit alternative.
+- **Sources:** primary text and repository artifacts only; no external or solution material used.
+- **Issue #6:** [`VERIFY CJ-159 result=accept`](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894800672).
 
 ## Open questions / leads
 
