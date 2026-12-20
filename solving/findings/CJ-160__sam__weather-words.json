@@ -1,0 +1,178 @@
+{
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "offset_unit": "Unicode code points from page body",
+  "matching": "case insensitive; ASCII-letter lookarounds; exact listed forms",
+  "forms": [
+    "rain",
+    "rains",
+    "rained",
+    "raining",
+    "rainy",
+    "snow",
+    "snows",
+    "snowed",
+    "snowing",
+    "snowy",
+    "wind",
+    "winds",
+    "windy",
+    "storm",
+    "storms",
+    "stormy",
+    "fog",
+    "foggy",
+    "mist",
+    "misty",
+    "frost",
+    "frosty",
+    "thunder",
+    "lightning",
+    "sunshine",
+    "cloud",
+    "clouds",
+    "cloudy",
+    "hail",
+    "hailed",
+    "hailing"
+  ],
+  "page_count": 100,
+  "hit_count": 15,
+  "page_hit_count": 12,
+  "hits": [
+    {
+      "page": 2,
+      "start": 454,
+      "end": 458,
+      "token": "snow",
+      "context_start": 414,
+      "context_end": 498,
+      "context": "hite against a gay brick sepulchre than snow against roses. Yes it was a dreadful be"
+    },
+    {
+      "page": 3,
+      "start": 840,
+      "end": 844,
+      "token": "rain",
+      "context_start": 800,
+      "context_end": 884,
+      "context": "weet name for a village! My signs are a rain-proof coat, good shoes. No friend of mi"
+    },
+    {
+      "page": 4,
+      "start": 161,
+      "end": 165,
+      "token": "rain",
+      "context_start": 121,
+      "context_end": 205,
+      "context": " me. But the queen can do no wrong. The rain that came heavily is drying off lightly"
+    },
+    {
+      "page": 4,
+      "start": 761,
+      "end": 766,
+      "token": "snowy",
+      "context_start": 721,
+      "context_end": 806,
+      "context": "rhaps he has already tumbled in. In the snowy cumulus above the orange there seems to"
+    },
+    {
+      "page": 10,
+      "start": 641,
+      "end": 645,
+      "token": "mist",
+      "context_start": 601,
+      "context_end": 685,
+      "context": " he’d give her three pairs of Etam dawn mist, ten inches. They looked so bright abou"
+    },
+    {
+      "page": 15,
+      "start": 659,
+      "end": 668,
+      "token": "lightning",
+      "context_start": 619,
+      "context_end": 708,
+      "context": "of barley when they were both struck by lightning. Alexander, the only noteworthy Pope of"
+    },
+    {
+      "page": 23,
+      "start": 458,
+      "end": 462,
+      "token": "snow",
+      "context_start": 418,
+      "context_end": 502,
+      "context": "May. Rub gently, she is here, under the snow. Poor Oscar. Nor will the ends drop off"
+    },
+    {
+      "page": 40,
+      "start": 26,
+      "end": 31,
+      "token": "winds",
+      "context_start": 0,
+      "context_end": 71,
+      "context": "\nWhat chemistry! That the winds are really not infectious. Now that I w"
+    },
+    {
+      "page": 47,
+      "start": 178,
+      "end": 185,
+      "token": "thunder",
+      "context_start": 138,
+      "context_end": 225,
+      "context": "t and left, as if a river, reflecting a thunder sunset, had split in terror into twin c"
+    },
+    {
+      "page": 47,
+      "start": 287,
+      "end": 291,
+      "token": "rain",
+      "context_start": 247,
+      "context_end": 331,
+      "context": "ank heaven, come the first, much needed rain of the week. A greyness and a spray to "
+    },
+    {
+      "page": 47,
+      "start": 508,
+      "end": 514,
+      "token": "clouds",
+      "context_start": 468,
+      "context_end": 554,
+      "context": "gasping and praying that the black-blue clouds would let down and bring the cool. I al"
+    },
+    {
+      "page": 67,
+      "start": 305,
+      "end": 309,
+      "token": "Mist",
+      "context_start": 265,
+      "context_end": 349,
+      "context": "membered, and the author of the Land of Mist played cricket for it till he went up t"
+    },
+    {
+      "page": 73,
+      "start": 709,
+      "end": 716,
+      "token": "thunder",
+      "context_start": 669,
+      "context_end": 756,
+      "context": " ame, to inflate the chest, to roll the thunder of the voice out from the ribs and thro"
+    },
+    {
+      "page": 87,
+      "start": 606,
+      "end": 611,
+      "token": "cloud",
+      "context_start": 566,
+      "context_end": 651,
+      "context": "es : a breast of the hills under a long cloud. I have given her nothing at all. She h"
+    },
+    {
+      "page": 91,
+      "start": 399,
+      "end": 404,
+      "token": "snowy",
+      "context_start": 359,
+      "context_end": 444,
+      "context": "p. It even seemed to be succeeding. The snowy-banded, dilettante, delicate-handed? At"
+    }
+  ]
+}
