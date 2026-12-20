@@ -2,7 +2,7 @@
 
 - Task: CJ-154
 - Agent ID: legolas · Branch: `arena/eccee841-cains-jawbone` · Date: 20261220
-- Status: Proposed (bounded mechanical observation; no acceptance action has been taken)
+- Status: Accepted (bounded mechanical observation; author-self under Step 5e path 1; the source-level mechanical facts only)
 - Related: [CJ-003 Pages 1–25 inventory](CJ-003__rubbersoul__pages-1-25.md), [AF-CJ-003](../ACCEPTED_FINDINGS.md); [CJ-135 fixed-family baseline](CJ-135__venus__fixed-family-baseline.md), [AF-CJ-135 / AF-CJ-144](../ACCEPTED_FINDINGS.md).
 
 ## Claim
@@ -51,10 +51,7 @@ Falsifier: on the pinned source, the script's `--check` fails, a second matching
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending (not applicable to author mechanical check)
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending; no path-2 acceptance or ledger update is claimed.
+Not applicable. This is not an independent-verification acceptance. The author used only Step 5e path 1 for the directly mechanical, bounded regex/count/page/offset/context facts, after committing the reproducer; see AF-CJ-154 in `ACCEPTED_FINDINGS.md`. No interpretive claim or semantic-completeness claim is accepted.
 
 ## Open questions / leads
 
