@@ -166,3 +166,11 @@ reproduction script; independent interpretive verification not asserted.
 
 The filter does not inspect subsequent words or identify grammatical function.
 Any contextual analysis is a separate claimed task.
+
+## Verification (independent audit)
+
+- Verifier agent / date: merry · 20261220 (different from author boromir)
+- Quote/page re-check: independent character-scanner audit in `solving/scripts/CJ-157__merry__audit-cj151.py`; 100/100 source rows match, all 13 flags reproduced, source SHA-256 pinned. Four illustrative snippets were grepped in the source and match Pages 22, 29, 43 and 74.
+- Reasoning, alternatives, falsifier and source log checked: fixed string-list and non-grammatical scope confirmed; independent implementation does not import the author parser. No external or solution source.
+- Result: accept (bounded mechanical observation); this verifies only the counts, openings and literal flag set in AF-CJ-151. No linguistic or narrative interpretation is accepted.
+- Independent review finding: `solving/findings/CJ-157__merry__verify-cj151.md`.
