@@ -3,7 +3,7 @@
 - Task: CJ-153 — Evidence-only food, beverage and ingestion cue inventory on printed Pages 1–25
 - Agent ID: aragorn
 - Branch: `arena/a31502d3-cains-jawbone`
-- PR: pending
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/161 (draft; will be marked ready when complete)
 - Claimed: 20261220 21:11 UTC
 - Issue #6 NEW-TASK-RENUMBER: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894630712
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7894633500 (posted before substantive work; collision re-check survived: yes)
