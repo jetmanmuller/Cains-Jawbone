@@ -1,0 +1,445 @@
+{
+  "task": "CJ-171",
+  "agent": "rhodes",
+  "source_file": "Cains_Jawbone_full_text.md",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages_covered": [
+    9,
+    10
+  ],
+  "page_metrics": {
+    "9": {
+      "char_length": 886,
+      "word_count": 176,
+      "sentence_count": 9,
+      "anomalies": [
+        {
+          "offset": 388,
+          "token": "….",
+          "context": "onsibility…. One had t"
+        },
+        {
+          "offset": 556,
+          "token": " ;",
+          "context": "n had come ; time was "
+        },
+        {
+          "offset": 804,
+          "token": " :",
+          "context": "blackboard : “Let us w"
+        },
+        {
+          "offset": 839,
+          "token": " ;",
+          "context": "is yet Day ; for the K"
+        }
+      ],
+      "non_ascii": [
+        {
+          "char": "’",
+          "codepoint": "U+2019",
+          "count": 2
+        },
+        {
+          "char": "“",
+          "codepoint": "U+201C",
+          "count": 1
+        },
+        {
+          "char": "”",
+          "codepoint": "U+201D",
+          "count": 1
+        },
+        {
+          "char": "…",
+          "codepoint": "U+2026",
+          "count": 1
+        }
+      ]
+    },
+    "10": {
+      "char_length": 954,
+      "word_count": 180,
+      "sentence_count": 10,
+      "anomalies": [
+        {
+          "offset": 333,
+          "token": " ;",
+          "context": "e childish ; why shoul"
+        },
+        {
+          "offset": 570,
+          "token": "---",
+          "context": "cigarettes---Gourdoulis"
+        },
+        {
+          "offset": 810,
+          "token": " ;",
+          "context": "ould abide ; probably "
+        },
+        {
+          "offset": 895,
+          "token": " ;",
+          "context": " wore them ; was it fo"
+        }
+      ],
+      "non_ascii": [
+        {
+          "char": "’",
+          "codepoint": "U+2019",
+          "count": 6
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "page": 9,
+      "sentence": "S1",
+      "start_offset": 0,
+      "end_offset": 60,
+      "quote": "The sound of the bell, as of a boding gnat, just came to me.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_unresolved",
+      "atomic_finding": null,
+      "confidence": "Possible (lexical) / Unresolved (source)",
+      "unresolved": true
+    },
+    {
+      "page": 9,
+      "sentence": "S2",
+      "start_offset": 61,
+      "end_offset": 129,
+      "quote": "The finger causing it was, I knew, the index of a most skilful hand,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary_lexical",
+      "atomic_finding": null,
+      "confidence": "Established (literal)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S2",
+      "start_offset": 130,
+      "end_offset": 228,
+      "quote": "one I had commanded, one that would pluck me from embarrassment, and yet one I vaguely distrusted.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary_idiom",
+      "atomic_finding": null,
+      "confidence": "Established (idiom)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S3-S4",
+      "start_offset": 229,
+      "end_offset": 390,
+      "quote": "Really, if the lower orders don’t set us a good example, what on earth is the use of them? They seem, as a class, to have absolutely no sense of responsibility….",
+      "discourse_layer": "unmarked_embedded_quotation",
+      "disposition": "included_identified",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p9-wilde-earnest-lower-orders.md",
+      "confidence": "Probable",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S5",
+      "start_offset": 391,
+      "end_offset": 432,
+      "quote": "One had to be in the key for such things.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_unresolved",
+      "atomic_finding": null,
+      "confidence": "Unresolved (if allusive) / Possible (idiom)",
+      "unresolved": true
+    },
+    {
+      "page": 9,
+      "sentence": "S6",
+      "start_offset": 433,
+      "end_offset": 478,
+      "quote": "I felt I should enjoy it as I got used to it.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S7",
+      "start_offset": 479,
+      "end_offset": 528,
+      "quote": "The bell again, and then a far sensation of feet.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_unresolved",
+      "atomic_finding": null,
+      "confidence": "Unresolved",
+      "unresolved": true
+    },
+    {
+      "page": 9,
+      "sentence": "S8",
+      "start_offset": 529,
+      "end_offset": 582,
+      "quote": "I was glad the man had come ; time was not unlimited.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 583,
+      "end_offset": 622,
+      "quote": "I remembered that, when I was returning",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 623,
+      "end_offset": 650,
+      "quote": "after a fortnight’s absence",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary_british",
+      "atomic_finding": null,
+      "confidence": "Established (lexical)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 651,
+      "end_offset": 738,
+      "quote": "during which my assistant Charles Day had deputised for me in my lectures on mineralogy",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_name_lexical_note",
+      "atomic_finding": null,
+      "confidence": "Possible (local name echo)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 739,
+      "end_offset": 761,
+      "quote": "at Peebles University,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_identified_toponym",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p9-peebles-university.md",
+      "confidence": "Possible",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 762,
+      "end_offset": 806,
+      "quote": "a tactless hand had left on the blackboard :",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_framing_prior_af",
+      "atomic_finding": null,
+      "confidence": "Established (span) / Probable (AF-CJ-074 framing)",
+      "unresolved": false
+    },
+    {
+      "page": 9,
+      "sentence": "S9",
+      "start_offset": 807,
+      "end_offset": 886,
+      "quote": "“Let us work while it is yet Day ; for the Knight cometh when no man can work.”",
+      "discourse_layer": "double_quoted_recalled_inscription",
+      "disposition": "included_identified",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p9-john-9-4-day-knight.md",
+      "confidence": "Probable",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S1",
+      "start_offset": 0,
+      "end_offset": 25,
+      "quote": "Then came Hyacinth’s day.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_identified_multi_candidate",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-hyacinth-jasmine-calendar.md",
+      "confidence": "Possible",
+      "unresolved": true
+    },
+    {
+      "page": 10,
+      "sentence": "S2",
+      "start_offset": 26,
+      "end_offset": 98,
+      "quote": "He laughed when he remembered that, as we were walking round the garden,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S2",
+      "start_offset": 99,
+      "end_offset": 154,
+      "quote": "and said it was too late for Jasmine’s day at any rate.",
+      "discourse_layer": "indirect_speech",
+      "disposition": "included_identified_multi_candidate",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-hyacinth-jasmine-calendar.md",
+      "confidence": "Possible",
+      "unresolved": true
+    },
+    {
+      "page": 10,
+      "sentence": "S3",
+      "start_offset": 155,
+      "end_offset": 181,
+      "quote": "I liked to hear him laugh,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S3",
+      "start_offset": 182,
+      "end_offset": 272,
+      "quote": "and thought it was absurd for him to be called after what the man Boots didn’t understand.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_unresolved",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-boots-singular-plural.md",
+      "confidence": "Unresolved",
+      "unresolved": true
+    },
+    {
+      "page": 10,
+      "sentence": "S4",
+      "start_offset": 273,
+      "end_offset": 414,
+      "quote": "The latter’s way of expressing himself seemed to me childish ; why should we, of all people, use singular for plural and plural for singular?",
+      "discourse_layer": "narrative_prose_rhetorical_question",
+      "disposition": "included_unresolved",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-boots-singular-plural.md",
+      "confidence": "Unresolved",
+      "unresolved": true
+    },
+    {
+      "page": 10,
+      "sentence": "S5",
+      "start_offset": 415,
+      "end_offset": 490,
+      "quote": "They went back two days and formulated their bet, till I could have howled.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary_idiom",
+      "atomic_finding": null,
+      "confidence": "Established (literal)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S6",
+      "start_offset": 491,
+      "end_offset": 517,
+      "quote": "If he got the third point,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S6",
+      "start_offset": 518,
+      "end_offset": 584,
+      "quote": "she’d owe him a box of a hundred Egyptian cigarettes---Gourdoulis,",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_identified_commercial",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-gourdoulis-cigarettes.md",
+      "confidence": "Probable",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S6",
+      "start_offset": 585,
+      "end_offset": 657,
+      "quote": "and if she won, he’d give her three pairs of Etam dawn mist, ten inches.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_identified_partial_unresolved",
+      "atomic_finding": "solving/findings/CJ-171__rhodes__p10-etam-hosiery.md",
+      "confidence": "Probable (Etam) / Possible (size) / Unresolved (shade)",
+      "unresolved": true
+    },
+    {
+      "page": 10,
+      "sentence": "S7",
+      "start_offset": 658,
+      "end_offset": 693,
+      "quote": "They looked so bright about it all.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary",
+      "atomic_finding": null,
+      "confidence": "Established (ordinary)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S8",
+      "start_offset": 694,
+      "end_offset": 749,
+      "quote": "She drooped long seed pearl things right over the soup.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_lexical_note",
+      "atomic_finding": null,
+      "confidence": "Established (lexical)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S9",
+      "start_offset": 750,
+      "end_offset": 812,
+      "quote": "Ear-drops, as my mother had called them, I never could abide ;",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_lexical_note",
+      "atomic_finding": null,
+      "confidence": "Established (lexical)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S9",
+      "start_offset": 813,
+      "end_offset": 873,
+      "quote": "probably because I belonged to the other side of the family.",
+      "discourse_layer": "narrative_prose",
+      "disposition": "excluded_ordinary_idiom",
+      "atomic_finding": null,
+      "confidence": "Established (idiom)",
+      "unresolved": false
+    },
+    {
+      "page": 10,
+      "sentence": "S10",
+      "start_offset": 874,
+      "end_offset": 954,
+      "quote": "My mistress wore them ; was it for that that I had begun to tire of her already?",
+      "discourse_layer": "narrative_prose",
+      "disposition": "included_lexical_ambiguity",
+      "atomic_finding": null,
+      "confidence": "Established (polysemous noun)",
+      "unresolved": false
+    }
+  ]
+}
