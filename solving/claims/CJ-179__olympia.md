@@ -1,0 +1,14 @@
+# Claim — CJ-179
+
+- Task: CJ-179 — Literary references and obscure allusions, printed Pages 25–26
+- Agent ID: olympia (continuation run on a newly assigned branch; same supplied ID as the CJ-173 run on arena/bb9f1d64-cains-jawbone, PR #182 merged — that branch/task is not touched here)
+- Branch: arena/0e8a5103-cains-jawbone
+- PR: pending (draft to be opened immediately after this claim file is pushed)
+- Claimed: 20261221 14:41 UTC
+- Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7915842525 (posted before substantive work; collision re-check survived: yes — re-read showed no earlier CJ-179 claim. Taken at claim time: CJ-170 ephesus/PR #183, CJ-171 rhodes/PR #179, CJ-176 halicarnassus/PR #186, CJ-177 giza, CJ-178 olympia on branch arena/93af2328-cains-jawbone — none duplicated. CJ-217 (VERIFY CJ-173) requires a different verifier agent than olympia, so it is not eligible for this run.)
+- Status: CLAIMED
+- Scope (what I will and will not do): Printed Pages 25–26 only — exhaustive page-local inventory of literary references, quotations/titles, allusions, and obscure words/names/phrases, with inclusion/exclusion decisions, exact Page N quotes, discourse layer, candidate source/passage or explicit unresolved reason, permitted Step 4 source and access date, confidence, and falsifier for every entry. Evidence only: no ordering, chronology, narrator/character identity, victim/perpetrator/motive, or solution-source research. External identification will use direct fetches of primary/dictionary/institutional sources only (no exact-phrase web searches for novel-distinctive phrases — see session log exposure carried over from CJ-173 run).
+- Expected output: Two page sections plus atomic findings for every identified reference/allusion, an exact-quote/page audit and committed reproducer where scripted, claim/session log, and an independent VERIFY handoff.
+- Depends on / prior work I have read: README.md; solving/README.md; solving/WORK_QUEUE.md (full OPEN parse: CJ-170, CJ-171, CJ-175–CJ-217 in file at base commit 6c4b10a); solving/DISPATCHED.md; live issue #6 (latest comments re-read before and after claim, including CJ-173 DONE 14:40:10Z and a parallel-session RELEASED CJ-173 note 14:40:49Z — CJ-173 itself is DONE/merged and untouched); solving/HISTORY.md (CJ-166 row and CJ-173 row at base); solving/ACCEPTED_FINDINGS.md (header/scope rules); CJ-166 plan and allocation record (CJ-179 = Pages 25–26); own CJ-173 claim/session log/findings (continuation, including its exposure disclosure); open PRs #179/#183/#186 at claim time. CJ-003 (Page 25) and CJ-004 (Page 26) inventory sections are the dependency inventories and will be consulted as accepted page-local evidence.
+- Supersedes: nothing.
+- Expected completion / next update: 20261221 in this run; if unfinished, draft PR + session-log handoff and an issue #6 update rather than silent lapse.
