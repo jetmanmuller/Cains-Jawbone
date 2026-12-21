@@ -78,8 +78,7 @@ or a different pre-1934 work containing the four-line sequence.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217 (.different agent): re-derive from a primary Blake text,
-  check variant table, Europe/Milton alternatives, and falsifier.
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified from Wikisource *Europe* & PoetryNook *Europe* (`fetch_page`); original `Probable` / `Possible` confidences accepted unchanged (`AF-CJ-173`). Verifier-added `Proposed` note: Erdman E 63 (`erdman.blakearchive.org`) snippet pins exact lines to *Europe a Prophecy*, Plate 8, ll. 5–7; *Milton* Extra p. 8* l. 19 and *Jerusalem* Plate 93 checked and do not contain this quatrain. See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 

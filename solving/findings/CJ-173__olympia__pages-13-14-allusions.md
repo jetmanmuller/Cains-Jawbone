@@ -213,18 +213,14 @@ and are not listed as evidence.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- **Pending — handoff to CJ-217.** Verifier must differ from `olympia`,
-  re-run `python3 solving/scripts/CJ-173__olympia__audit-pages-13-14.py`
-  (expect exit 0), grep-check every displayed quote on its stated page,
-  re-read both complete pages for missed candidates, re-derive the Blake,
-  Newdigate, conduit, barded/chaufroned, and rests identifications from the
-  permitted sources above (not from search snippets), and check the exposure
-  disclosure. Only then add AF-CJ-173 row(s) via Step 5e path 2 with a
-  `VERIFY CJ-217 … result=accept` comment on issue #6, or record a
-  reasoned reject/challenge. Archival note for the verifier: a further
-  Milton-tradition attribution seen in secondary snippets during searching
-  was deliberately **not** relied on above; test it only against a primary
-  Blake text if pursued.
+- **ACCEPTED via independent Step 5e path 2 verification (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** See full review [CJ-217__rhodes__verify-cj173.md](CJ-217__rhodes__verify-cj173.md) and independent audit [CJ-217__rhodes__audit-cj173.py](../scripts/CJ-217__rhodes__audit-cj173.py) (121 assertions PASS, exit 0; author script rerun PASS, 18/18 spans exit 0). All quote/page spans, curly-quote counts (p.13: 0, p.14: 2), 13+9 sentence check-offs, `CJ-003` cross-check, discourse layers, inclusion/exclusion rules, exposure disclosure, and zero-forbidden-URL hygiene confirmed. All six atomic findings independently re-derived from `site:`-restricted primary/dictionary/heritage sources and accepted at unchanged original confidences in `AF-CJ-173`:
+  - [CJ-173__olympia__blake-rintrah-quatrain.md](CJ-173__olympia__blake-rintrah-quatrain.md) — **accept** (`Probable` passage / `Possible` placement; verifier-added `Proposed` note: Erdman E 63 snippet pins *Europe a Prophecy* Plate 8, ll. 5–7; *Milton*/*Jerusalem* checked and ruled out).
+  - [CJ-173__olympia__bloomsbury-place-name.md](CJ-173__olympia__bloomsbury-place-name.md) — **accept** (`Established` London sense / `Possible` literary association).
+  - [CJ-173__olympia__newdigate-fringe.md](CJ-173__olympia__newdigate-fringe.md) — **accept** (`Possible` Newdigate Prize candidate; compound unresolved in `CJ-173`; verifier-added `Proposed` note: pre-1934 `Newgate fringe` attested in *Chambers's* 1908 & Beerbohm 1894, suggesting a possible beard+prize pun).
+  - [CJ-173__olympia__conduit-1597-market-place.md](CJ-173__olympia__conduit-1597-market-place.md) — **accept** (`Possible`, phrase-referent only, no setting claim; verifier-added `Proposed` note: NHLE `1253690` corroboration + bounded rival-conduit check).
+  - [CJ-173__olympia__barded-chaufroned.md](CJ-173__olympia__barded-chaufroned.md) — **accept** (`Established` `barded` / `Probable` `chaufroned`; no quotation claimed).
+  - [CJ-173__olympia__rests-remainder-sense.md](CJ-173__olympia__rests-remainder-sense.md) — **accept** (`Probable` remainder sense; `"dejected flesh"` unresolved).
+- Verifier exposure check: zero new exposure during `CJ-217`; `rhodes`'s prior `CJ-171` Pages 9–10 snippet exposure did not touch Pages 13–14 and is disclosed in `CJ-217__rhodes__verify-cj173.md`. Minor editorial notes (`typically farm-labourer`, `"its teeth"`, leading-dot typo in Blake atomic) recorded without altering original findings. Verifier-added notes remain `Proposed` and are not part of `AF-CJ-173`.
 
 ## Open questions / leads
 

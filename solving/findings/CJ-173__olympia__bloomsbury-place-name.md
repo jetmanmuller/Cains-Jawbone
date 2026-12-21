@@ -60,8 +60,7 @@ page-internal evidence naming a different Bloomsbury.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217: confirm the dictionary sense and the no-literary-work
-  boundary.
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified Wiktionary `Bloomsbury` sense 1 (Camden, London) verbatim and Wikipedia `Bloomsbury` (snippet); no-literary-work boundary confirmed. Accepted unchanged (`Established` / `Possible`, `AF-CJ-173`). See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 
