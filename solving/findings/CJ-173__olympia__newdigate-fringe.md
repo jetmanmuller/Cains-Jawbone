@@ -70,9 +70,7 @@ that “Newdigate” in period usage could not evoke the Prize name.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217: independently test the Prize candidate and seek a
-  permitted period attestation (or non-attestation) of the compound phrase;
-  confirm no forbidden source was relied on.
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified Oxford Faculty of English `prizes-and-studentships` (chunk 1) and Wikipedia `Newdigate Prize`; original `Possible` Prize candidate / unresolved compound accepted unchanged (`AF-CJ-173`). Verifier-added `Proposed` note: pre-1934 `Newgate fringe` (beard under chin/jaw) attested verbatim in *Chambers's Twentieth Century Dictionary* (1908, Wikisource chunk 9) and Max Beerbohm *"A Defence of Cosmetics"* (*The Yellow Book*, 1894, Wikisource chunk 3), plus Wiktionary `Newgate fringe`/`Newgate frill` — supporting a possible beard+prize pun reading without changing `AF-CJ-173`. See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 

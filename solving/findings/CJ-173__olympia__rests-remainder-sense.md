@@ -61,8 +61,7 @@ sense for this construction.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217: re-check the 1828 sense and syntax fit; confirm no
-  literary-source claim is smuggled in for “dejected flesh”.
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified Webster's 1828 `rest` (2nd noun homonym, sense 1) verbatim and syntax after `"among the"`; Wiktionary `rest` uncountable remainder sense cross-checked (snippet); `"dejected flesh"` remains unresolved with no literary claim. Accepted unchanged (`Probable`, `AF-CJ-173`). See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 

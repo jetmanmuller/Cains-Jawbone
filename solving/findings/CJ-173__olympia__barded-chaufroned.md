@@ -81,8 +81,7 @@ term, or a textual witness reading a different word at this point.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217: re-check both dictionary glosses for the exact page
-  spellings and confirm the no-quotation-claim boundary.
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified Wiktionary `barded`, `chamfron`, `chaffron` and DOST `chauffron` (1539) / `chamferon` (1507) verbatim; single-*f* spelling `"chaufroned"` confirmed on Page 14 line 71; no-quotation-claim boundary preserved. Accepted unchanged (`Established` / `Probable`, `AF-CJ-173`). See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 

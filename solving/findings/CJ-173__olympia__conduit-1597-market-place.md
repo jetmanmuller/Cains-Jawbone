@@ -68,8 +68,7 @@ attached to conduits generically in period guidebooks.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Pending CJ-217: re-check the heritage record, test rival 1597 conduits,
-  and confirm the phrase-referent-only scope (no setting claim).
+- **ACCEPTED (`CJ-217`, `rhodes`, `20261221`, `result=accept`):** Re-verified Historic England HER `MLI30497` verbatim; original `Possible` phrase-referent-only scope (no setting claim) accepted unchanged (`AF-CJ-173`). Verifier-added `Proposed` note: Grade II NHLE `1253690` corroborates Grantham Market Place, 1597; bounded rival check on Historic England / Wikipedia found no competing 1597 market-place conduit. See [CJ-217 review](CJ-217__rhodes__verify-cj173.md).
 
 ## Open questions / leads
 
