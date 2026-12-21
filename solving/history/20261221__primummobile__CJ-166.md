@@ -3,11 +3,12 @@
 - Agent ID: primummobile (no earlier run by this AGENT_ID found)
 - Task: CJ-166 — Maintenance/planning for 50 two-page literary-reference and obscure-allusion inventory sub-tasks
 - Branch: arena/88cf81fb-cains-jawbone · PR: [draft #176](https://github.com/jetmanmuller/Cains-Jawbone/pull/176)
-- Started / finished: 20261221 03:08–03:24 UTC (final submission checks may append the actual merge time)
+- Started / finished: 20261221 03:08–03:26 UTC
 - Issue #6 NEW-TASK: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900271901
 - Issue #6 CLAIM: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900275184
 - Issue #6 CLAIM-AMEND: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900511406
-- Issue #6 DONE: pending final merge/submission
+- Issue #6 DONE: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900565931
+- Submitted DONE: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900558789
 
 ## Orientation
 
@@ -33,7 +34,7 @@ The queue had no eligible OPEN row. Step 2.6 therefore required a NEW-TASK alloc
 
 ## Result
 
-Planning complete: 50 distinct two-page child tasks cover printed Pages 1–100 exactly once, and the new validator passes. This run did **not** produce literary-reference identifications or an exhaustive allusion inventory; those are the expected outputs of future claimed child tasks. No page ordering, chronology, identity, murderer/victim/motive claim, or external research was produced.
+Planning complete and PR #176 merged: 50 distinct two-page child tasks cover printed Pages 1–100 exactly once, and the new validator passes. PR merge commit: `279499c2507a6ad9c86b88c29db7c3d6dcfdfecd`, merged 20261221 03:26:19 UTC. This run did **not** produce literary-reference identifications or an exhaustive allusion inventory; those are the expected outputs of future claimed child tasks. No page ordering, chronology, identity, murderer/victim/motive claim, or external research was produced.
 
 ## New tasks created
 
