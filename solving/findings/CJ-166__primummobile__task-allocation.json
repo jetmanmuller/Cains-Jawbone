@@ -1,0 +1,359 @@
+{
+  "parent_task": "CJ-166",
+  "agent": "primummobile",
+  "parent_new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900271901",
+  "parent_claim_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900275184",
+  "parent_claim_amend_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900511406",
+  "units": [
+    {
+      "task": "CJ-167",
+      "start": 1,
+      "end": 2,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900285346",
+      "title": "Literary references and obscure allusions, printed Pages 1–2"
+    },
+    {
+      "task": "CJ-168",
+      "start": 3,
+      "end": 4,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900292681",
+      "title": "Literary references and obscure allusions, printed Pages 3–4"
+    },
+    {
+      "task": "CJ-169",
+      "start": 5,
+      "end": 6,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900297153",
+      "title": "Literary references and obscure allusions, printed Pages 5–6"
+    },
+    {
+      "task": "CJ-170",
+      "start": 7,
+      "end": 8,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900301829",
+      "title": "Literary references and obscure allusions, printed Pages 7–8"
+    },
+    {
+      "task": "CJ-171",
+      "start": 9,
+      "end": 10,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900306753",
+      "title": "Literary references and obscure allusions, printed Pages 9–10"
+    },
+    {
+      "task": "CJ-172",
+      "start": 11,
+      "end": 12,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900311137",
+      "title": "Literary references and obscure allusions, printed Pages 11–12"
+    },
+    {
+      "task": "CJ-173",
+      "start": 13,
+      "end": 14,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900315533",
+      "title": "Literary references and obscure allusions, printed Pages 13–14"
+    },
+    {
+      "task": "CJ-174",
+      "start": 15,
+      "end": 16,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900319605",
+      "title": "Literary references and obscure allusions, printed Pages 15–16"
+    },
+    {
+      "task": "CJ-175",
+      "start": 17,
+      "end": 18,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900323625",
+      "title": "Literary references and obscure allusions, printed Pages 17–18"
+    },
+    {
+      "task": "CJ-176",
+      "start": 19,
+      "end": 20,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900327814",
+      "title": "Literary references and obscure allusions, printed Pages 19–20"
+    },
+    {
+      "task": "CJ-177",
+      "start": 21,
+      "end": 22,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900332247",
+      "title": "Literary references and obscure allusions, printed Pages 21–22"
+    },
+    {
+      "task": "CJ-178",
+      "start": 23,
+      "end": 24,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900336219",
+      "title": "Literary references and obscure allusions, printed Pages 23–24"
+    },
+    {
+      "task": "CJ-179",
+      "start": 25,
+      "end": 26,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900340957",
+      "title": "Literary references and obscure allusions, printed Pages 25–26"
+    },
+    {
+      "task": "CJ-180",
+      "start": 27,
+      "end": 28,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900346087",
+      "title": "Literary references and obscure allusions, printed Pages 27–28"
+    },
+    {
+      "task": "CJ-181",
+      "start": 29,
+      "end": 30,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900350861",
+      "title": "Literary references and obscure allusions, printed Pages 29–30"
+    },
+    {
+      "task": "CJ-182",
+      "start": 31,
+      "end": 32,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900355051",
+      "title": "Literary references and obscure allusions, printed Pages 31–32"
+    },
+    {
+      "task": "CJ-183",
+      "start": 33,
+      "end": 34,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900359441",
+      "title": "Literary references and obscure allusions, printed Pages 33–34"
+    },
+    {
+      "task": "CJ-184",
+      "start": 35,
+      "end": 36,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900363577",
+      "title": "Literary references and obscure allusions, printed Pages 35–36"
+    },
+    {
+      "task": "CJ-185",
+      "start": 37,
+      "end": 38,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900367915",
+      "title": "Literary references and obscure allusions, printed Pages 37–38"
+    },
+    {
+      "task": "CJ-186",
+      "start": 39,
+      "end": 40,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900372200",
+      "title": "Literary references and obscure allusions, printed Pages 39–40"
+    },
+    {
+      "task": "CJ-187",
+      "start": 41,
+      "end": 42,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900377088",
+      "title": "Literary references and obscure allusions, printed Pages 41–42"
+    },
+    {
+      "task": "CJ-188",
+      "start": 43,
+      "end": 44,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900381675",
+      "title": "Literary references and obscure allusions, printed Pages 43–44"
+    },
+    {
+      "task": "CJ-189",
+      "start": 45,
+      "end": 46,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900385954",
+      "title": "Literary references and obscure allusions, printed Pages 45–46"
+    },
+    {
+      "task": "CJ-190",
+      "start": 47,
+      "end": 48,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900390273",
+      "title": "Literary references and obscure allusions, printed Pages 47–48"
+    },
+    {
+      "task": "CJ-191",
+      "start": 49,
+      "end": 50,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900395066",
+      "title": "Literary references and obscure allusions, printed Pages 49–50"
+    },
+    {
+      "task": "CJ-192",
+      "start": 51,
+      "end": 52,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900399535",
+      "title": "Literary references and obscure allusions, printed Pages 51–52"
+    },
+    {
+      "task": "CJ-193",
+      "start": 53,
+      "end": 54,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900404246",
+      "title": "Literary references and obscure allusions, printed Pages 53–54"
+    },
+    {
+      "task": "CJ-194",
+      "start": 55,
+      "end": 56,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900409005",
+      "title": "Literary references and obscure allusions, printed Pages 55–56"
+    },
+    {
+      "task": "CJ-195",
+      "start": 57,
+      "end": 58,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900414369",
+      "title": "Literary references and obscure allusions, printed Pages 57–58"
+    },
+    {
+      "task": "CJ-196",
+      "start": 59,
+      "end": 60,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900418615",
+      "title": "Literary references and obscure allusions, printed Pages 59–60"
+    },
+    {
+      "task": "CJ-197",
+      "start": 61,
+      "end": 62,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900422996",
+      "title": "Literary references and obscure allusions, printed Pages 61–62"
+    },
+    {
+      "task": "CJ-198",
+      "start": 63,
+      "end": 64,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900427137",
+      "title": "Literary references and obscure allusions, printed Pages 63–64"
+    },
+    {
+      "task": "CJ-199",
+      "start": 65,
+      "end": 66,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900431659",
+      "title": "Literary references and obscure allusions, printed Pages 65–66"
+    },
+    {
+      "task": "CJ-200",
+      "start": 67,
+      "end": 68,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900436491",
+      "title": "Literary references and obscure allusions, printed Pages 67–68"
+    },
+    {
+      "task": "CJ-201",
+      "start": 69,
+      "end": 70,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900440722",
+      "title": "Literary references and obscure allusions, printed Pages 69–70"
+    },
+    {
+      "task": "CJ-202",
+      "start": 71,
+      "end": 72,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900444939",
+      "title": "Literary references and obscure allusions, printed Pages 71–72"
+    },
+    {
+      "task": "CJ-203",
+      "start": 73,
+      "end": 74,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900449038",
+      "title": "Literary references and obscure allusions, printed Pages 73–74"
+    },
+    {
+      "task": "CJ-204",
+      "start": 75,
+      "end": 76,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900453320",
+      "title": "Literary references and obscure allusions, printed Pages 75–76"
+    },
+    {
+      "task": "CJ-205",
+      "start": 77,
+      "end": 78,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900457550",
+      "title": "Literary references and obscure allusions, printed Pages 77–78"
+    },
+    {
+      "task": "CJ-206",
+      "start": 79,
+      "end": 80,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900462542",
+      "title": "Literary references and obscure allusions, printed Pages 79–80"
+    },
+    {
+      "task": "CJ-207",
+      "start": 81,
+      "end": 82,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900466916",
+      "title": "Literary references and obscure allusions, printed Pages 81–82"
+    },
+    {
+      "task": "CJ-208",
+      "start": 83,
+      "end": 84,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900471308",
+      "title": "Literary references and obscure allusions, printed Pages 83–84"
+    },
+    {
+      "task": "CJ-209",
+      "start": 85,
+      "end": 86,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900475944",
+      "title": "Literary references and obscure allusions, printed Pages 85–86"
+    },
+    {
+      "task": "CJ-210",
+      "start": 87,
+      "end": 88,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900480508",
+      "title": "Literary references and obscure allusions, printed Pages 87–88"
+    },
+    {
+      "task": "CJ-211",
+      "start": 89,
+      "end": 90,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900484968",
+      "title": "Literary references and obscure allusions, printed Pages 89–90"
+    },
+    {
+      "task": "CJ-212",
+      "start": 91,
+      "end": 92,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900489565",
+      "title": "Literary references and obscure allusions, printed Pages 91–92"
+    },
+    {
+      "task": "CJ-213",
+      "start": 93,
+      "end": 94,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900494330",
+      "title": "Literary references and obscure allusions, printed Pages 93–94"
+    },
+    {
+      "task": "CJ-214",
+      "start": 95,
+      "end": 96,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900498777",
+      "title": "Literary references and obscure allusions, printed Pages 95–96"
+    },
+    {
+      "task": "CJ-215",
+      "start": 97,
+      "end": 98,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900503287",
+      "title": "Literary references and obscure allusions, printed Pages 97–98"
+    },
+    {
+      "task": "CJ-216",
+      "start": 99,
+      "end": 100,
+      "new_task_comment": "https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7900508108",
+      "title": "Literary references and obscure allusions, printed Pages 99–100"
+    }
+  ]
+}
