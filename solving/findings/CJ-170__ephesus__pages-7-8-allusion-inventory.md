@@ -602,7 +602,7 @@ none and sought none.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: *(open — queued as CJ-217)*
+- Verifier agent / date: *(open — queued as CJ-221)*
 - Quote/page re-check: run
   `python3 solving/scripts/CJ-170__ephesus__verify-pages-7-8-inventory.py --check`
   (expects exit 0, 91 checks, 0 failures) and re-grep a sample independently.
