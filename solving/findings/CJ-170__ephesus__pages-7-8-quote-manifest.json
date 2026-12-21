@@ -1,0 +1,322 @@
+{
+  "task": "CJ-170",
+  "agent": "ephesus",
+  "source_file": "Cains_Jawbone_full_text.md",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages_covered": [
+    7,
+    8
+  ],
+  "page_lengths_chars": {
+    "7": 892,
+    "8": 972
+  },
+  "page_word_counts_whitespace": {
+    "7": 167,
+    "8": 181
+  },
+  "quote_entries": [
+    {
+      "id": "P7-01",
+      "page": 7,
+      "label": "title: Typhoon",
+      "quote": "after rereading Typhoon",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-02",
+      "page": 7,
+      "label": "comment on the named work",
+      "quote": "It had always struck me as a remarkable work",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-03",
+      "page": 7,
+      "label": "composite proper name",
+      "quote": "Now was the hour when Charles Victor Hugo Renard-Beinsky had risen untimely",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-04",
+      "page": 7,
+      "label": "legal office",
+      "quote": "for the sake of the investigating judge",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-05",
+      "page": 7,
+      "label": "place name in simile",
+      "quote": "the slap of the Firth of Forth above the heart",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-06",
+      "page": 7,
+      "label": "coal-waste shore detail",
+      "quote": "wading out over the coal dust in the morning",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-07",
+      "page": 7,
+      "label": "street name in detective frame",
+      "quote": "who would believe an investigator who had not stirred from Baker Street?",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-08",
+      "page": 7,
+      "label": "judicial head-covering",
+      "quote": "I was a judge, but with no sombre little cap",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-09",
+      "page": 7,
+      "label": "excluded: no referent",
+      "quote": "no machinery to make my judgements effective",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-10",
+      "page": 7,
+      "label": "obscure phrase: Jew's lime",
+      "quote": "Would I be comforted by a Jew’s lime and the concomitant odour?",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-11",
+      "page": 7,
+      "label": "sequel clause to the Jew's lime question",
+      "quote": "I tried, and felt relieved.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-12",
+      "page": 7,
+      "label": "author plus two title-shaped phrases",
+      "quote": "to read Conrad in search of his Youth, or in Search of a Father, was it?",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P7-13",
+      "page": 7,
+      "label": "author plus Poles wordplay",
+      "quote": "But I had always found Conrad unreadable, as far from English as the Poles",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-01",
+      "page": 8,
+      "label": "green-eyed idiom",
+      "quote": "Could I be developing a green-eyed streak?",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-02",
+      "page": 8,
+      "label": "glass = lens, period sense",
+      "quote": "I investigated the body before me with the aid of a powerful glass.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-03",
+      "page": 8,
+      "label": "have the body",
+      "quote": "I knew I ought to have the body as long as possible.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-04",
+      "page": 8,
+      "label": "excluded: measurement",
+      "quote": "I measured the distance carefully with my eye : a good forty inches",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-05",
+      "page": 8,
+      "label": "Guido / looked his last / sausage place",
+      "quote": "I gathered from his talk that Guido looked his last to-day on the sausage place",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-06",
+      "page": 8,
+      "label": "disjointed parenthesis",
+      "quote": "---furtively I knew how excellent---",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-07",
+      "page": 8,
+      "label": "two names plus beheading idiom",
+      "quote": "that Kilmarnock and Belmerino completely lost their heads",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-08",
+      "page": 8,
+      "label": "bow homograph",
+      "quote": "Later she was wearing the same bow---I loathed bows myself---",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-09",
+      "page": 8,
+      "label": "obscure action",
+      "quote": "he found them and trimmed the left end",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-10",
+      "page": 8,
+      "label": "a bit: possible tool pun",
+      "quote": "Then he turned what he was holding a bit ; so that it pushed its way right through.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-11",
+      "page": 8,
+      "label": "knobby thing plus Mr. Hall",
+      "quote": "Then he twiddled the black knobby thing, and Mr. Hall burst in upon us.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P8-12",
+      "page": 8,
+      "label": "knobby thing restated",
+      "quote": "The knobby thing was black and red.",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    }
+  ],
+  "name_census": [
+    {
+      "literal": "Typhoon",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Charles Victor Hugo Renard-Beinsky",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Firth of Forth",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Baker Street",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Conrad",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "Youth",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Search of a Father",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Poles",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Jew’s lime",
+      "pages": [
+        7
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Guido",
+      "pages": [
+        8
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Kilmarnock",
+      "pages": [
+        8
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Belmerino",
+      "pages": [
+        8
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Mr. Hall",
+      "pages": [
+        8,
+        19
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "knobby",
+      "pages": [
+        8
+      ],
+      "total_occurrences": 2
+    }
+  ],
+  "scope_note": "Mechanical census only: quote/page membership, whole-book occurrence counts and declared-literal page sets. No identification, exhaustiveness, ordering, chronology, identity, murder or motive claim is made or verified here."
+}
