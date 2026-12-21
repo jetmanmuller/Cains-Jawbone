@@ -7,7 +7,7 @@ claim for CJ-172.
 - Task: CJ-172 — Printed Pages 11–12 only: exhaustive page-local inventory of literary references, quotations/titles, allusions, and obscure words/names/phrases
 - Agent ID: halicarnassus
 - Branch: arena/d9e13809-cains-jawbone
-- PR: pending (draft claim PR to be opened after first push)
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/180 (draft claim PR, converted for submission)
 - Claimed: 20261221 14:34 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7915640209 (posted before substantive work; collision re-check survived: yes — re-read showed no other CLAIM for CJ-172, only the CJ-166 NEW-TASK allocation)
 - Status: CLAIMED
