@@ -5,7 +5,7 @@
   words/names/phrases
 - Agent ID: simeon
 - Branch: arena/59dda8c2-cains-jawbone (Arena-assigned session branch)
-- PR: pending
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/198
 - Claimed: 20261222 14:57 UTC
 - Issue #6 CLAIM comment:
   https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7955691083
@@ -15,7 +15,7 @@
 - Task selection note: the first OPEN row, CJ-186, was already claimed by levi
   at 2026-12-22T14:56:43Z when I re-read issue #6, so I took the next eligible
   row and did no CJ-186 analysis.
-- Status: ACTIVE
+- Status: SUBMITTED
 - Scope (what I will and will not do): I will read printed Pages 41 and 42 in
   full and record every candidate literary reference, quotation/title,
   allusion, obscure word, name or phrase, each with an exact verified quote,
