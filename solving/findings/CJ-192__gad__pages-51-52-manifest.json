@@ -1,0 +1,138 @@
+{
+ "task": "CJ-192",
+ "agent": "gad",
+ "entries": [
+  {
+   "id": "P51-01",
+   "page": 51,
+   "quote": "I raised my hat to the eleven that played All England for a thousand guineas, and beat them twenty-nine times in ten years",
+   "disposition": "identified-team (statistic unverified)"
+  },
+  {
+   "id": "P51-02",
+   "page": 51,
+   "quote": "a couple of exceptionally large yets",
+   "disposition": "lexeme: two attested senses, contextual choice open"
+  },
+  {
+   "id": "P51-03",
+   "page": 51,
+   "quote": "I was doing another man’s work for him. As I progressed, I began to remember what my favourite author had called him.",
+   "disposition": "allusion frame: referent of 'him' resolved through P51-04"
+  },
+  {
+   "id": "P51-04",
+   "page": 51,
+   "quote": "He had called him lovely and soothing, and delicate. He had called him cool-enfolding and a dark mother. From me to thee, he had said, glad serenades, dances for thee I propose saluting thee. Also vast and well-veil’d.",
+   "disposition": "identified"
+  },
+  {
+   "id": "P51-05",
+   "page": 51,
+   "quote": "my favourite author",
+   "disposition": "probable: Walt Whitman (via P51-04, P51-10)"
+  },
+  {
+   "id": "P51-06",
+   "page": 51,
+   "quote": "But somehow I had my doubts.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P51-07",
+   "page": 51,
+   "quote": "I sat on the grass, and counted a distinct ninety between each beat of my heart.",
+   "disposition": "possible echo; 'ninety' unresolved"
+  },
+  {
+   "id": "P51-08",
+   "page": 51,
+   "quote": "I would have to go slow.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P51-09",
+   "page": 51,
+   "quote": "Each beat, I saw, puffed out of my breast like purple smoke from an exhaust.",
+   "disposition": "possible echo"
+  },
+  {
+   "id": "P51-10",
+   "page": 51,
+   "quote": "I dance with the dancers and drink with the drinkers. The echoes ring with our indecent calls, I pick out some low person for my dearest friend.",
+   "disposition": "identified"
+  },
+  {
+   "id": "P51-X1",
+   "page": 51,
+   "quote": "As I was not staying, but only passing through",
+   "disposition": "excluded: plain narration"
+  },
+  {
+   "id": "P51-X2",
+   "page": 51,
+   "quote": "I paid respect also",
+   "disposition": "excluded: plain narration"
+  },
+  {
+   "id": "P52-01",
+   "page": 52,
+   "quote": "The cardinal was acquitted to-day of all complicity in the affair of the Queen’s diamond necklace.",
+   "disposition": "identified"
+  },
+  {
+   "id": "P52-02",
+   "page": 52,
+   "quote": "How quickly the quicksands of crime got hold of the mind’s feet.",
+   "disposition": "unresolved figure"
+  },
+  {
+   "id": "P52-03",
+   "page": 52,
+   "quote": "an innocent child, gambolling among the daisies",
+   "disposition": "excluded: conventional childhood image"
+  },
+  {
+   "id": "P52-04",
+   "page": 52,
+   "quote": "the grave would be as little as my bed",
+   "disposition": "identified"
+  },
+  {
+   "id": "P52-05",
+   "page": 52,
+   "quote": "The door opened and shut.",
+   "disposition": "excluded: plain narration"
+  },
+  {
+   "id": "P52-06",
+   "page": 52,
+   "quote": "I should have supposed cleaner limbs and an air more sinister",
+   "disposition": "excluded: plain description"
+  },
+  {
+   "id": "P52-07",
+   "page": 52,
+   "quote": "I explained my object, and told him to sit down and make himself comfortable with the papers.",
+   "disposition": "excluded: no reference; 'papers' unspecified"
+  },
+  {
+   "id": "P52-08",
+   "page": 52,
+   "quote": "Westphalian ham",
+   "disposition": "lexeme: period food term"
+  },
+  {
+   "id": "P52-09",
+   "page": 52,
+   "quote": "Why cucumber sandwiches? Why such reckless extravagance in one so young?",
+   "disposition": "identified"
+  },
+  {
+   "id": "P52-10",
+   "page": 52,
+   "quote": "the words before my eyes would form some sort of commentary, ironic perhaps, page after page",
+   "disposition": "excluded as allusion: self-referential observation"
+  }
+ ]
+}

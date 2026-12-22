@@ -1,0 +1,422 @@
+{
+  "task": "CJ-190",
+  "agent": "reuben",
+  "source_file": "Cains_Jawbone_full_text.md",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages_covered": [
+    47,
+    48
+  ],
+  "page_lengths_chars": {
+    "47": 926,
+    "48": 922
+  },
+  "page_word_counts_whitespace": {
+    "47": 178,
+    "48": 188
+  },
+  "quote_entries": [
+    {
+      "id": "P47-01",
+      "page": 47,
+      "label": "name: Babs (first occurrence)",
+      "quote": "Babs now moves across the vision",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-02",
+      "page": 47,
+      "label": "hair imagery: copper downfalls",
+      "quote": "two straight downfalls, as it were, of copper upon her head",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-03",
+      "page": 47,
+      "label": "simile: twin cataracts",
+      "quote": "had split in terror into twin cataracts",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-04",
+      "page": 47,
+      "label": "excluded: weather/relative time",
+      "quote": "the first, much needed rain of the week",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-05",
+      "page": 47,
+      "label": "rain imagery: silver frogs",
+      "quote": "a birth of little silver frogs all along the road",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-06",
+      "page": 47,
+      "label": "loanword: verandah",
+      "quote": "We were sitting in the verandah",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-07",
+      "page": 47,
+      "label": "place name: England",
+      "quote": "I always think of that, even in England",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-08",
+      "page": 47,
+      "label": "idiom: got me (repeated)",
+      "quote": "it is actually she and not Babs that has got me",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-09",
+      "page": 47,
+      "label": "metalanguage: conjunction of two little words",
+      "quote": "Got me, that is a terrible conjunction of two little words",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-10",
+      "page": 47,
+      "label": "name: Henry",
+      "quote": "Henry does not like it at all",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P47-11",
+      "page": 47,
+      "label": "tea grade: Orange Pekoe / Special Orange Supreme",
+      "quote": "thoughts of Orange Pekoe to a Special Orange Supreme",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-01",
+      "page": 48,
+      "label": "name/brand: Tate / sugar",
+      "quote": "I had always thought that Tate essentially meant sugar",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-02",
+      "page": 48,
+      "label": "object/action: gas fire",
+      "quote": "under the gas fire and pulled out when there was nobody else",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-03",
+      "page": 48,
+      "label": "parlour game echo: Consequences",
+      "quote": "But he said to her, as in the game a lot of them played there once",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-04",
+      "page": 48,
+      "label": "named text: Book of Common Prayer (with Tate)",
+      "quote": "had wormed his way into the Book of Common Prayer",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-05",
+      "page": 48,
+      "label": "spelling anomaly: tast",
+      "quote": "But I didn’t think he would tast so good ; I preferred the sugar one",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-06",
+      "page": 48,
+      "label": "excluded: ordinary narration",
+      "quote": "I thought they were together too much",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-07",
+      "page": 48,
+      "label": "period idiom: sad dog",
+      "quote": "I became convinced that I must be a sad dog",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-08",
+      "page": 48,
+      "label": "excluded: ordinary narration",
+      "quote": "I tried to remember all the times when one of the other sex had preoccupied me",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-09",
+      "page": 48,
+      "label": "excluded: ordinary narration",
+      "quote": "I tried to forgive",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-10",
+      "page": 48,
+      "label": "binomial: Crataegus Oxyacantha",
+      "quote": "He called her Crataegus Oxyacantha over the cocktails",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-11",
+      "page": 48,
+      "label": "excluded: ordinary narration",
+      "quote": "I knew it by the way he laughed, and I too rolled about",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-12",
+      "page": 48,
+      "label": "cue to common name of Crataegus Oxyacantha",
+      "quote": "But I liked the real way to call her best",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-13",
+      "page": 48,
+      "label": "name: Ecky; idiom: all in",
+      "quote": "I met Ecky that evening, he was very happy ; but just about all in",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    },
+    {
+      "id": "P48-14",
+      "page": 48,
+      "label": "phrase echo: fell on my nose",
+      "quote": "When I greeted him he nearly fell on my nose",
+      "occurrences_on_page": 1,
+      "occurrences_in_book": 1
+    }
+  ],
+  "name_census": [
+    {
+      "literal": "Babs",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "Henry",
+      "pages": [
+        2,
+        4,
+        5,
+        11,
+        13,
+        14,
+        16,
+        21,
+        26,
+        31,
+        32,
+        35,
+        36,
+        41,
+        42,
+        44,
+        45,
+        47,
+        49,
+        58,
+        60,
+        63,
+        68,
+        71,
+        76,
+        77,
+        78,
+        80,
+        82,
+        83,
+        85,
+        86,
+        87,
+        91,
+        92,
+        94,
+        97,
+        100
+      ],
+      "total_occurrences": 56
+    },
+    {
+      "literal": "England",
+      "pages": [
+        15,
+        20,
+        41,
+        46,
+        47,
+        51,
+        83
+      ],
+      "total_occurrences": 7
+    },
+    {
+      "literal": "Orange",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "Pekoe",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "verandah",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "cataracts",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "silver frogs",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Got me",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "got me",
+      "pages": [
+        47
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Tate",
+      "pages": [
+        48,
+        88
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "sugar",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 2
+    },
+    {
+      "literal": "Book of Common Prayer",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "tast",
+      "pages": [
+        29,
+        48,
+        64,
+        80,
+        89
+      ],
+      "total_occurrences": 5
+    },
+    {
+      "literal": "sad dog",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Crataegus",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Oxyacantha",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "cocktails",
+      "pages": [
+        48
+      ],
+      "total_occurrences": 1
+    },
+    {
+      "literal": "Ecky",
+      "pages": [
+        43,
+        48
+      ],
+      "total_occurrences": 5
+    },
+    {
+      "literal": "all in",
+      "pages": [
+        13,
+        48,
+        87
+      ],
+      "total_occurrences": 3
+    },
+    {
+      "literal": "my nose",
+      "pages": [
+        5,
+        48
+      ],
+      "total_occurrences": 2
+    }
+  ],
+  "scope_note": "Mechanical census only: quote/page membership, whole-book occurrence counts and declared-literal page sets. No identification, exhaustiveness, ordering, chronology, identity, murder or motive claim is made or verified here."
+}
