@@ -3,7 +3,7 @@
 - Task: CJ-194
 - Agent ID: naphtali · Branch: arena/52b4fd7a-cains-jawbone · Date: 20261222
 - Status: Proposed; evidence-only inventory. Quote/page anchors mechanically checked by [`CJ-194__naphtali__audit-pages-55-56.py`](../scripts/CJ-194__naphtali__audit-pages-55-56.py). Candidate interpretations remain proposed and require independent verification.
-- Related: [CJ-166 two-page inventory plan](CJ-166__primummobile__two-page-allusion-task-plan.md); [accepted CJ-005 Pages 51–75 inventory](CJ-005__white__pages-51-75.md), including pages 55–56 (broader page-local inventory, not exhaustive allusion work); [AF-CJ-005](../ACCEPTED_FINDINGS.md).
+- Related: [CJ-166 two-page inventory plan](CJ-166__primummobile__two-page-allusion-task-plan.md); [accepted CJ-005 Pages 51–75 inventory](CJ-005__white__pages-51-75.md), including pages 55–56 (broader page-local inventory, not exhaustive allusion work); [AF-CJ-005](../ACCEPTED_FINDINGS.md). Atomic candidate: [Pippa](CJ-194__naphtali__pippa-candidate.md).
 
 ## Claim
 
