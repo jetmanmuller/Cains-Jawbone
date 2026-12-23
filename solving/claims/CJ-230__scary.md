@@ -3,7 +3,7 @@
 - Task: CJ-230 — Maintenance: repair table rendering of `ACCEPTED_FINDINGS.md`
 - Agent ID: scary
 - Branch: arena/f698c148-cains-jawbone
-- PR: PR_LINK
+- PR: [PR #211](https://github.com/jetmanmuller/Cains-Jawbone/pull/211)
 - Claimed: 20261223 16:11, UTC
 - Issue #6 NEW-TASK comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7999689357
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7999689939
