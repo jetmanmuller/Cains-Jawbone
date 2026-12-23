@@ -54,4 +54,4 @@ None of these sources contained solution material.
 ## Open questions / leads
 
 - “Namesake” means the speaker shares some name with this man. No speaker name is assigned here: that is an identity question, outside CJ-197.
-- Page 64 (out of scope) uses the same epithet of someone who “had tasted Lotus”. Johnson wrote “At Dunvegan I had tasted lotus” (PG #10451, note 617). The two pages may therefore mean two different men. Queued as CJ-234.
+- Page 64 (out of scope) uses the same epithet of someone who “had tasted Lotus”. Johnson wrote “At Dunvegan I had tasted lotus” (PG #10451, note 617). The two pages may therefore mean two different men. The merged [CJ-198 finding](CJ-198__posh__great-lexicographer-lotus.md) treats both as one unidentified title. Queued as CJ-234.
