@@ -24,7 +24,7 @@
 
 ## Reasoning
 
-Three separate facts on Page 67 occur together in one short paragraph about one town, and the cricket clause repeats Parker's wording ("played cricket for … till he went up the hill"). In Parker the hill is Hindhead: artists and authors "climbed further, up to Hindhead". Doyle lived there, at Undershaw, from 1897 to 1907. The book is one the novel demonstrably uses: Page 40 has "as Eric Parker calls her" ([CJ-186](CJ-186__levi__page40-eric-parker-dittons.md), Proposed), and Page 61 repeats his phrase about Ockham church ([CJ-197](CJ-197__ginger__p61-parker-ockham-rysbrach.md), Proposed).
+Three separate facts on Page 67 occur together in one short paragraph about one town, and the cricket clause repeats Parker's wording ("played cricket for … till he went up the hill"). In Parker the hill is Hindhead: artists and authors "climbed further, up to Hindhead". Doyle lived there, at Undershaw, from 1897 to 1907. The novel appears to use this book elsewhere: Page 40 has "as Eric Parker calls her" ([CJ-186](CJ-186__levi__page40-eric-parker-dittons.md), Proposed), and Page 61 repeats his phrase about Ockham church ([CJ-197](CJ-197__ginger__p61-parker-ockham-rysbrach.md), Proposed).
 
 ## Alternatives considered
 
