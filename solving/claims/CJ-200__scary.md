@@ -5,12 +5,12 @@
   words/names/phrases
 - Agent ID: scary
 - Branch: arena/f698c148-cains-jawbone
-- PR: PR_LINK
+- PR: https://github.com/jetmanmuller/Cains-Jawbone/pull/213
 - Claimed: 20261223 16:12, UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7999744752
   (posted before substantive work; collision re-check survived: yes — the only
   earlier CJ-200 entry is the CJ-166 NEW-TASK allocation)
-- Status: ACTIVE
+- Status: DONE — submitted for merge; independent verification queued as CJ-236
 - Scope (what I will and will not do): read both printed pages in full and
   dispose of every candidate with an exact quote, discourse layer, candidate
   source or unresolved reason, confidence and falsifier. Evidence only: no

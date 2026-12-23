@@ -1,0 +1,204 @@
+{
+ "task": "CJ-200",
+ "agent": "scary",
+ "entries": [
+  {
+   "id": "P67-01",
+   "page": 67,
+   "quote": "the darker works of Beardsley and Felicien Rops",
+   "disposition": "identified: Aubrey Beardsley; Félicien Rops"
+  },
+  {
+   "id": "P67-02",
+   "page": 67,
+   "quote": "ringing with the gloat curses of the Head, as we called him",
+   "disposition": "possible echo: Kipling, Stalky & Co.; lexeme 'gloat'"
+  },
+  {
+   "id": "P67-03",
+   "page": 67,
+   "quote": "lubriciously gasping in the grip of ether",
+   "disposition": "lexeme; no source"
+  },
+  {
+   "id": "P67-04",
+   "page": 67,
+   "quote": "I took the first blink of the light",
+   "disposition": "lexeme 'blink'; no source adopted"
+  },
+  {
+   "id": "P67-05",
+   "page": 67,
+   "quote": "at the place of the Whympers. Mrs. Allingham painted the fishshop, I remembered, and the author of the Land of Mist played cricket for it till he went up the hill.",
+   "disposition": "identified: Haslemere, from Eric Parker, Highways and Byways in Surrey, ch. XII"
+  },
+  {
+   "id": "P67-06",
+   "page": 67,
+   "quote": "the author of the Land of Mist",
+   "disposition": "identified: Arthur Conan Doyle, The Land of Mist (1926)"
+  },
+  {
+   "id": "P67-07",
+   "page": 67,
+   "quote": "I too had been struck from the float for ever held in solution, I too had received identity by my body, that I knew was of my body, and what I should be I knew I should be of my body.",
+   "disposition": "identified: Whitman, Crossing Brooklyn Ferry s.5"
+  },
+  {
+   "id": "P67-08",
+   "page": 67,
+   "quote": "That was a pretty important day, for old Chris left Palos on it",
+   "disposition": "identified: Columbus sails from Palos, 3 August 1492"
+  },
+  {
+   "id": "P67-09",
+   "page": 67,
+   "quote": "you all know by this time the result of that",
+   "disposition": "excluded as separate allusion: completes P67-08"
+  },
+  {
+   "id": "P67-10",
+   "page": 67,
+   "quote": "But upon my soul I wasn’t sure how to celebrate, though celebration was one of my specialties.",
+   "disposition": "excluded; speculative Whitman echo noted"
+  },
+  {
+   "id": "P67-11",
+   "page": 67,
+   "quote": "another ration of my herb of grace",
+   "disposition": "identified phrase: rue; Shakespeare source possible"
+  },
+  {
+   "id": "P67-12",
+   "page": 67,
+   "quote": "and sheerly rejoice, or should I merely weep?",
+   "disposition": "excluded; possible support for Richard II"
+  },
+  {
+   "id": "P67-13",
+   "page": 67,
+   "quote": "Helen and crooning?",
+   "disposition": "'Helen' unresolved; 'crooning' period term"
+  },
+  {
+   "id": "P67-14",
+   "page": 67,
+   "quote": "Poe and Prohibition?",
+   "disposition": "identified: Edgar Allan Poe; US Prohibition"
+  },
+  {
+   "id": "P67-15",
+   "page": 67,
+   "quote": "Canvas-backed clams",
+   "disposition": "identified: blend of canvasback duck and clams"
+  },
+  {
+   "id": "P67-16",
+   "page": 67,
+   "quote": "the prejudicial Menkin",
+   "disposition": "probable: H. L. Mencken, Prejudices"
+  },
+  {
+   "id": "P67-17",
+   "page": 67,
+   "quote": "The balance was too hard to strike.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P67-18",
+   "page": 67,
+   "quote": "In the end I carried on as usual.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P68-01",
+   "page": 68,
+   "quote": "Out cascaded the darling young.",
+   "disposition": "possible echo: Francis Thompson, To Monica Thought Dying"
+  },
+  {
+   "id": "P68-02",
+   "page": 68,
+   "quote": "It was no tragedy ; that was, no tragedy comparable with the fire here in the Latham Chapel in 1906.",
+   "disposition": "identified: Selby Abbey fire, 19-20 October 1906"
+  },
+  {
+   "id": "P68-03",
+   "page": 68,
+   "quote": "to wantonly look back like that",
+   "disposition": "excluded; speculative Lot's-wife echo noted"
+  },
+  {
+   "id": "P68-04",
+   "page": 68,
+   "quote": "buttered no parsnips",
+   "disposition": "identified: proverb 'fine words butter no parsnips'"
+  },
+  {
+   "id": "P68-05",
+   "page": 68,
+   "quote": "Just like reverting to old tunes",
+   "disposition": "excluded: ordinary phrase"
+  },
+  {
+   "id": "P68-06",
+   "page": 68,
+   "quote": "after they were damned and dead",
+   "disposition": "possible echo: Henley or Swinburne; no single source"
+  },
+  {
+   "id": "P68-07",
+   "page": 68,
+   "quote": "whistling Alexander’s Ragtime Wedding Feast",
+   "disposition": "identified blend: Berlin, Alexander's Ragtime Band; probable Hiawatha's Wedding Feast; possible Dryden"
+  },
+  {
+   "id": "P68-08",
+   "page": 68,
+   "quote": "in my frugal bath",
+   "disposition": "excluded: transferred epithet"
+  },
+  {
+   "id": "P68-09",
+   "page": 68,
+   "quote": "I felt that Henry was about all I could hope to cope with, or with whom, if you like, I could hope to cope.",
+   "disposition": "'Henry' unresolved; rest excluded"
+  },
+  {
+   "id": "P68-10",
+   "page": 68,
+   "quote": "I was the more fed up, therefore, with the incursion of an untidy fellow, a myopic-looking creature, who clumsily stepped on my foot",
+   "disposition": "excluded: plain narration"
+  },
+  {
+   "id": "P68-11",
+   "page": 68,
+   "quote": "touched a chord of memory",
+   "disposition": "excluded: stock metaphor"
+  },
+  {
+   "id": "P68-12",
+   "page": 68,
+   "quote": "Surely this has eavesdropped at my last crucial meeting with the old man.",
+   "disposition": "text anomaly flagged; 'the old man' unresolved"
+  },
+  {
+   "id": "P68-13",
+   "page": 68,
+   "quote": "It mattered little enough, of course.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P68-14",
+   "page": 68,
+   "quote": "like a mosquito about the ears, making Kreisler on his little fiddle",
+   "disposition": "identified: Fritz Kreisler, violinist"
+  },
+  {
+   "id": "P68-15",
+   "page": 68,
+   "quote": "It distracted.",
+   "disposition": "excluded: plain narration"
+  }
+ ]
+}
