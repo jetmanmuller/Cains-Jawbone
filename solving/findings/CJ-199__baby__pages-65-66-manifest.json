@@ -1,0 +1,181 @@
+{
+ "task": "CJ-199",
+ "agent": "baby",
+ "source": "Cains_Jawbone_full_text.md",
+ "entries": [
+  {
+   "id": "P65-01",
+   "page": 65,
+   "quote": "I started to read Hardy’s exquisite production, and every muscle of my brain was enthralled until I came to the end.",
+   "disposition": "unresolved name: 'Hardy' and the 'production' are not identified"
+  },
+  {
+   "id": "P65-02",
+   "page": 65,
+   "quote": "Just such another must have been the Monk Arnulphus when he uncorked his ink.",
+   "disposition": "identified: Thornbury, The Court Historian, st. 1"
+  },
+  {
+   "id": "P65-03",
+   "page": 65,
+   "quote": "His palette gleamed with a burnished green as bright as a dragon-fly’s skin : his gold-leaf shone like the robe of a queen.",
+   "disposition": "identified: Thornbury, The Court Historian, st. 2"
+  },
+  {
+   "id": "P65-04",
+   "page": 65,
+   "quote": "There could be no slightest doubt.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P65-05",
+   "page": 65,
+   "quote": "I would now be able to reap the harvest. And Ruth would have little gleaning.",
+   "disposition": "probable: Book of Ruth 2; possible: Hood, Ruth"
+  },
+  {
+   "id": "P65-06",
+   "page": 65,
+   "quote": "I thought of her mother and laughed aloud.",
+   "disposition": "excluded as an allusion: narrative bridge to the Wilde quotation"
+  },
+  {
+   "id": "P65-07",
+   "page": 65,
+   "quote": "All women become like their mothers. That is their tragedy. No man does. That’s his.",
+   "disposition": "identified: Wilde, The Importance of Being Earnest, Act I"
+  },
+  {
+   "id": "P65-08",
+   "page": 65,
+   "quote": "I could not help echoing Jack’s question : is that clever?",
+   "disposition": "identified: Wilde, The Importance of Being Earnest, Act I"
+  },
+  {
+   "id": "P65-09",
+   "page": 65,
+   "quote": "The Monk Arnulphus, with a dash of Jim the Penman.",
+   "disposition": "identified byname of a forger; individual referent probable (Saward/Young's play), Ninger a live rival"
+  },
+  {
+   "id": "P65-10",
+   "page": 65,
+   "quote": "How, I wondered, did I strike him? I knew I should like to.",
+   "disposition": "excluded as an allusion; possible local wordplay on 'strike'"
+  },
+  {
+   "id": "P65-11",
+   "page": 65,
+   "quote": "His was obviously a slow methodical brain, used to pigeon-holing by type.",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P65-12",
+   "page": 65,
+   "quote": "learned in a macabre way, even distinguished",
+   "disposition": "lexeme 'macabre'; no source identified"
+  },
+  {
+   "id": "P66-01",
+   "page": 66,
+   "quote": "It was neither the sheerest hell nor uttermost heaven",
+   "disposition": "probable: Rupert Brooke, It's Not Going to Happen Again"
+  },
+  {
+   "id": "P66-02",
+   "page": 66,
+   "quote": "thus to affront the dead",
+   "disposition": "lexeme 'affront' (two senses); no source identified; referent of 'the dead' unresolved"
+  },
+  {
+   "id": "P66-03",
+   "page": 66,
+   "quote": "joy’s crown of sorrow, or sorrow’s crown of joy",
+   "disposition": "probable: inversion of Tennyson, Locksley Hall"
+  },
+  {
+   "id": "P66-04",
+   "page": 66,
+   "quote": "Could it be thought morbid of me, I wondered, to sentimentalise a little",
+   "disposition": "excluded: plain narration"
+  },
+  {
+   "id": "P66-05",
+   "page": 66,
+   "quote": "I sat and faced the old school colours frozen there before me",
+   "disposition": "probable: a frozen dessert in the school's colours; possible: the green/white/pink Neapolitan ice"
+  },
+  {
+   "id": "P66-06",
+   "page": 66,
+   "quote": "Green and white and rose, grit, wisdom and reliability",
+   "disposition": "shared initials G-W-R (mechanical); Great Western Railway reading speculative; school unresolved"
+  },
+  {
+   "id": "P66-07",
+   "page": 66,
+   "quote": "the find old Head, as we called him, had quipped it",
+   "disposition": "transcription anomaly 'find' flagged, not altered; 'the Head' = headmaster, generic"
+  },
+  {
+   "id": "P66-08",
+   "page": 66,
+   "quote": "And now it was such an ephemeral combination.",
+   "disposition": "joined to P66-05"
+  },
+  {
+   "id": "P66-09",
+   "page": 66,
+   "quote": "“I don’t call that very terrible,” she was saying",
+   "disposition": "reported direct speech; no source identified"
+  },
+  {
+   "id": "P66-10",
+   "page": 66,
+   "quote": "I wished I could see whether she were smiling or not as she said it",
+   "disposition": "plain narration; see P66-13 for the speculative La Gioconda reading"
+  },
+  {
+   "id": "P66-11",
+   "page": 66,
+   "quote": "Such remarks were irritant as well as stimulant.",
+   "disposition": "lexeme pair, medical register; excluded as an allusion"
+  },
+  {
+   "id": "P66-12",
+   "page": 66,
+   "quote": "What didn’t she call terrible?",
+   "disposition": "excluded: narrator's rhetorical echo of P66-09"
+  },
+  {
+   "id": "P66-13",
+   "page": 66,
+   "quote": "What indeed, with her Renaissance pose, did she, would she, call terrible?",
+   "disposition": "general period reference; specific artwork unresolved (La Gioconda speculative)"
+  },
+  {
+   "id": "P66-14",
+   "page": 66,
+   "quote": "But I might lose all if I speculated.",
+   "disposition": "excluded as an allusion; possible local wordplay on 'speculate'"
+  },
+  {
+   "id": "P66-15",
+   "page": 66,
+   "quote": "I attacked the viridescence in front of me, and fed my brain on cleaner things.",
+   "disposition": "lexeme 'viridescence' = greenness; joined to P66-05"
+  },
+  {
+   "id": "P66-16",
+   "page": 66,
+   "quote": "the place of my initiation into so much that was glowing and splendid",
+   "disposition": "excluded: general description; no source identified"
+  },
+  {
+   "id": "P66-17",
+   "page": 66,
+   "quote": "I remembered the clanging fives courts, and the solemn old Hall, hung round with",
+   "disposition": "lexeme 'fives' (handball game); school unresolved; page ends mid-sentence"
+  }
+ ]
+}
