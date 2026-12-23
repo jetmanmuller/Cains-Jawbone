@@ -1,0 +1,161 @@
+{
+ "task": "CJ-197",
+ "entries": [
+  {
+   "id": "P61-01",
+   "page": 61,
+   "quote": "I had always been proud of my namesake, the Great Lexicographer, as we, not unnaturally, called him in the family.",
+   "confidence": "Probable"
+  },
+  {
+   "id": "P61-02",
+   "page": 61,
+   "quote": "part of my life would not rather horribly reverse his",
+   "confidence": "Excluded as allusion"
+  },
+  {
+   "id": "P61-03",
+   "page": 61,
+   "quote": "he had been born at Colney Hatch",
+   "confidence": "Established (place); Probable (Walker)"
+  },
+  {
+   "id": "P61-04",
+   "page": 61,
+   "quote": "Broadmoor ; I rather hated that : portmanteau of Dartmoor and Broad arrows, with a little insanity thrown in",
+   "confidence": "Established; Possible (deliberate Carroll allusion)"
+  },
+  {
+   "id": "P61-05",
+   "page": 61,
+   "quote": "the goal of my pilgrimage",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P61-X1",
+   "page": 61,
+   "quote": "No, locked in, locked in!",
+   "confidence": "Speculative"
+  },
+  {
+   "id": "P61-06",
+   "page": 61,
+   "quote": "William the Schoolman---how like an old war song!---was of that place",
+   "confidence": "Established"
+  },
+  {
+   "id": "P61-07",
+   "page": 61,
+   "quote": "how like an old war song",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P61-08",
+   "page": 61,
+   "quote": "in spite of Rysbrach’s statues of the first Lord King, it was charming",
+   "confidence": "Established (monument); Probable (Parker)"
+  },
+  {
+   "id": "P61-09",
+   "page": 61,
+   "quote": "Le couchant dardait ses rayons suprêmes et le vent berçait les nénuphars blêmes ; les grands nénuphars entre les roseaux tristement luisaient sur les calmes eaux.",
+   "confidence": "Established"
+  },
+  {
+   "id": "P61-10",
+   "page": 61,
+   "quote": "Doctor Invincibilis, dear old Bill, he was no mean psychologist ; he had a razor.",
+   "confidence": "Established"
+  },
+  {
+   "id": "P61-11",
+   "page": 61,
+   "quote": "There I saw a hen and two sheep.",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P61-12",
+   "page": 61,
+   "quote": "Dickens’ insane jealousy of chickens",
+   "confidence": "Unresolved (nonsense reading Possible)"
+  },
+  {
+   "id": "P61-13",
+   "page": 61,
+   "quote": "his morbid mistrust of sheep",
+   "confidence": "Speculative"
+  },
+  {
+   "id": "P62-01",
+   "page": 62,
+   "quote": "What should such a man need with such a companion, I asked myself.",
+   "confidence": "Speculative"
+  },
+  {
+   "id": "P62-02",
+   "page": 62,
+   "quote": "Jim’s uncle, Darius Brockley",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P62-03",
+   "page": 62,
+   "quote": "the flimsy excuse the Vicar’s niece had given when she returned",
+   "confidence": "Excluded"
+  },
+  {
+   "id": "P62-04",
+   "page": 62,
+   "quote": "Yes, I began to understand.",
+   "confidence": "Excluded"
+  },
+  {
+   "id": "P62-05",
+   "page": 62,
+   "quote": "I was not sorry to dissociate the last of the gold from the silver, and wait upon events",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P62-06",
+   "page": 62,
+   "quote": "touched a dime shape on the chair beside me",
+   "confidence": "Probable (slip)"
+  },
+  {
+   "id": "P62-07",
+   "page": 62,
+   "quote": "a sleek cat that horribly exulted at the touch of my fingers",
+   "confidence": "Unresolved"
+  },
+  {
+   "id": "P62-08",
+   "page": 62,
+   "quote": "the human heart was deceitful and desperately wicked",
+   "confidence": "Established"
+  },
+  {
+   "id": "P62-09",
+   "page": 62,
+   "quote": "the tale of the Major-General in Trafalgar Square on Guy Fawkes night",
+   "confidence": "Possible (statue); tale Unresolved"
+  },
+  {
+   "id": "P62-10",
+   "page": 62,
+   "quote": "how the dead man had told it me, just an hour before...they came to take him away",
+   "confidence": "Excluded"
+  },
+  {
+   "id": "P62-11",
+   "page": 62,
+   "quote": "And then how about myself?",
+   "confidence": "Excluded"
+  },
+  {
+   "id": "P62-12",
+   "page": 62,
+   "quote": "I was a warrior, but even I, surely, could be a warrior without being a bounder",
+   "confidence": "Established (sense); phrase Unresolved"
+  }
+ ]
+}
