@@ -1,0 +1,174 @@
+{
+ "task": "CJ-206",
+ "agent": "rudolph",
+ "entries": [
+  {
+   "id": "P79-01",
+   "page": 79,
+   "quote": "my friend Sandy told me he was sure he wouldn’t sleep all night",
+   "disposition": "'Sandy' bare name unresolved; rest excluded as ordinary narration"
+  },
+  {
+   "id": "P79-02",
+   "page": 79,
+   "quote": "There was, of course, a difference between us. I couldn’t get all worked up like that.",
+   "disposition": "excluded: ordinary idiom 'worked up'"
+  },
+  {
+   "id": "P79-03",
+   "page": 79,
+   "quote": "fetch back Lagopus Scoticus, whom I knew well",
+   "disposition": "identified: Lagopus scoticus, the red grouse (Evans, Birds, 1900)"
+  },
+  {
+   "id": "P79-04",
+   "page": 79,
+   "quote": "he hadn’t been allowed to do that for such a long time",
+   "disposition": "excluded: completes sentence 4; ordinary temporal wording"
+  },
+  {
+   "id": "P79-05",
+   "page": 79,
+   "quote": "I was fond of Sandy and rejoiced with him",
+   "disposition": "excluded: ordinary narration; 'Sandy' repeated, no new cue"
+  },
+  {
+   "id": "P79-06",
+   "page": 79,
+   "quote": "something wrong, something disjoined about my very front",
+   "disposition": "lexemes 'disjoined' and 'front' glossed; phrase unresolved, no source found"
+  },
+  {
+   "id": "P79-07",
+   "page": 79,
+   "quote": "I made love to Flora again in the back parts",
+   "disposition": "'made love to' = woo/court (lexeme); 'Flora' and 'back parts' unresolved"
+  },
+  {
+   "id": "P79-08",
+   "page": 79,
+   "quote": "I took Bob Martin in completely. After all he liked me to, and he was always right.",
+   "disposition": "probable: Bob Martin proprietary dog conditioning powder; rival: a man named Bob Martin"
+  },
+  {
+   "id": "P79-09",
+   "page": 79,
+   "quote": "she kept colouring up",
+   "disposition": "lexeme: reddening/blushing; no specific allusion adopted"
+  },
+  {
+   "id": "P79-10",
+   "page": 79,
+   "quote": "something being as flush as May",
+   "disposition": "probable echo: Hamlet III.iii, 'broad blown, as flush as May'"
+  },
+  {
+   "id": "P79-11",
+   "page": 79,
+   "quote": "she wore her hair in a cluster of little sly curls",
+   "disposition": "lexeme 'sly' glossed; phrase unresolved, no source found"
+  },
+  {
+   "id": "P79-12",
+   "page": 79,
+   "quote": "in our family emphatically was not done",
+   "disposition": "excluded: ordinary idiom"
+  },
+  {
+   "id": "P80-01",
+   "page": 80,
+   "quote": "Hospitality, when I came to consider it, was indeed a funny thing.",
+   "disposition": "excluded: ordinary reflection"
+  },
+  {
+   "id": "P80-02",
+   "page": 80,
+   "quote": "I wanted to do my best for this hopeful newcomer.",
+   "disposition": "excluded: plain narration; newcomer unnamed and not identified here"
+  },
+  {
+   "id": "P80-03",
+   "page": 80,
+   "quote": "my curious collection of bottled worms ; all should be at his disposition",
+   "disposition": "'bottled worms' phrase unresolved; no allusion source found"
+  },
+  {
+   "id": "P80-04",
+   "page": 80,
+   "quote": "He was pathetically eager.",
+   "disposition": "excluded: ordinary description"
+  },
+  {
+   "id": "P80-05",
+   "page": 80,
+   "quote": "I wanted to do my best for May",
+   "disposition": "'May' bare name unresolved page-locally; no month/blossom cue on this page"
+  },
+  {
+   "id": "P80-06",
+   "page": 80,
+   "quote": "I shoed him nearly everything, and he commended all he saw.",
+   "disposition": "possible text anomaly: 'shoed' where context expects 'showed'; flagged, not emended"
+  },
+  {
+   "id": "P80-07",
+   "page": 80,
+   "quote": "“You do infinite honour to my little home, Sir Paul,” I said.",
+   "disposition": "quoted speech; 'Sir Paul' bare name unresolved page-locally; 'infinite honour' no source found"
+  },
+  {
+   "id": "P80-08",
+   "page": 80,
+   "quote": "An old fellow who would be young again!",
+   "disposition": "unresolved: no exact source found in screens; ordinary wish-exclamation"
+  },
+  {
+   "id": "P80-09",
+   "page": 80,
+   "quote": "there was not time like the present",
+   "disposition": "identified proverb: (there's) no time like the present"
+  },
+  {
+   "id": "P80-10",
+   "page": 80,
+   "quote": "If it be not now, I somewhat foolishly said to Henry, who gave a slack ear to me, yet it will be.",
+   "disposition": "probable adapted quotation: Hamlet V.ii, 'if it be not now, yet it will come'"
+  },
+  {
+   "id": "P80-11",
+   "page": 80,
+   "quote": "who gave a slack ear to me",
+   "disposition": "lexeme 'slack' = remiss; phrase unresolved, no source found"
+  },
+  {
+   "id": "P80-12",
+   "page": 80,
+   "quote": "I am not incautious.",
+   "disposition": "lexeme glossed; no allusion"
+  },
+  {
+   "id": "P80-13",
+   "page": 80,
+   "quote": "Determining first to exhibit aconitum, I asked him to take a preliminary glass of sherry.",
+   "disposition": "identified lexemes: aconitum = aconite/monkshood, poisonous herb or extract; sherry = Spanish wine"
+  },
+  {
+   "id": "P80-14",
+   "page": 80,
+   "quote": "Fleming’s tincture might, and indeed has been, mistaken for this.",
+   "disposition": "identified: Fleming's Tincture of Aconite (strong aconite tincture)"
+  },
+  {
+   "id": "P80-15",
+   "page": 80,
+   "quote": "He drank my health.",
+   "disposition": "idiom: drank a toast to my health; no specific source"
+  },
+  {
+   "id": "P80-16",
+   "page": 80,
+   "quote": "He tasted love with half his mind, nor ever drank the inviolate spring where nighest heaven.",
+   "disposition": "identified: Tennyson, In Memoriam, stanza beginning 'He tasted love with half his mind'"
+  }
+ ]
+}
