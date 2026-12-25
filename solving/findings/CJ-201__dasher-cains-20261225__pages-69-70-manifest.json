@@ -1,0 +1,46 @@
+{
+  "task": "CJ-201",
+  "agent": "dasher-cains-20261225",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages": {
+    "69": {"chars": 871, "words": 164, "sentences": 13},
+    "70": {"chars": 889, "words": 175, "sentences": 9}
+  },
+  "entries": [
+    {"id": "P69-01", "page": 69, "sentences": [1], "quotes": ["I came out of my waking dream with temples moist and tongue most damnably dry"]},
+    {"id": "P69-02", "page": 69, "sentences": [2], "quotes": ["I had to believe myself, for I had never previously deceived myself"]},
+    {"id": "P69-03", "page": 69, "sentences": [3], "quotes": ["I cam to myself"]},
+    {"id": "P69-04", "page": 69, "sentences": [3], "quotes": ["yon same star, that’s westward from the pole, had made his course to illume that part of heaven where now it burns"]},
+    {"id": "P69-05", "page": 69, "sentences": [4], "quotes": ["as Dutch as dillwater"]},
+    {"id": "P69-06", "page": 69, "sentences": [5, 6], "quotes": ["What, I asked myself, ought I to do?", "The answer was plain enough."]},
+    {"id": "P69-07", "page": 69, "sentences": [7], "quotes": ["When I was ten I had messily collected eggs"]},
+    {"id": "P69-08", "page": 69, "sentences": [8], "quotes": ["would doubtless have collected whole ickets also"]},
+    {"id": "P69-09", "page": 69, "sentences": [9], "quotes": ["The answer was plain enough."]},
+    {"id": "P69-10", "page": 69, "sentences": [10], "quotes": ["I must---oh, final and most difficult hobby!---collect myself"]},
+    {"id": "P69-11", "page": 69, "sentences": [11], "quotes": ["It was ghastly"]},
+    {"id": "P69-12", "page": 69, "sentences": [12], "quotes": ["I had seen every minute of it"]},
+    {"id": "P69-13", "page": 69, "sentences": [13], "quotes": ["I had seen a poor old man done slowly to death before my eyes"]},
+    {"id": "P70-01", "page": 70, "sentences": [1], "quotes": ["the place between Eros and the Queen’s Hall"]},
+    {"id": "P70-02", "page": 70, "sentences": [1], "quotes": ["since Orpen painted it in 1912"]},
+    {"id": "P70-03", "page": 70, "sentences": [1], "quotes": ["the warnings of the Ming"]},
+    {"id": "P70-04", "page": 70, "sentences": [1], "quotes": ["my modest Munich"]},
+    {"id": "P70-05", "page": 70, "sentences": [1], "quotes": ["would have to bracket, at my expense", "islands more correctly known as Efate"]},
+    {"id": "P70-06", "page": 70, "sentences": [2], "quotes": ["BNut after all I was not going"]},
+    {"id": "P70-07", "page": 70, "sentences": [3], "quotes": ["Rather I intended to finish what I had begun"]},
+    {"id": "P70-08", "page": 70, "sentences": [4], "quotes": ["in the morning, franked, and all ready to go upon its way"]},
+    {"id": "P70-09", "page": 70, "sentences": [5], "quotes": ["I had told all I knew, and felt very tired"]},
+    {"id": "P70-10", "page": 70, "sentences": [6, 7], "quotes": ["leaving me to do my worst?", "what worst could I do?"]},
+    {"id": "P70-11", "page": 70, "sentences": [8], "quotes": ["cringe for silence", "babbled at me knee, the arthritic one"]},
+    {"id": "P70-12", "page": 70, "sentences": [8], "quotes": ["the cabbage butterflies were fragments of a poem God had written and, as being too good for us, torn up"]},
+    {"id": "P70-13", "page": 70, "sentences": [9], "quotes": ["try to do me in"]}
+  ],
+  "whole_book_literals": {
+    "BNut": [70],
+    "dillwater": [69],
+    "Efate": [70],
+    "Orpen painted it in 1912": [70],
+    "cabbage butterflies were fragments": [70],
+    "yon same star": [69],
+    "whole ickets": [69]
+  }
+}
