@@ -3,7 +3,7 @@
 - Task: CJ-207 — Printed Pages 81–82 literary references, quotations/titles, allusions, and obscure words/names/phrases
 - Agent ID: comet
 - Branch: arena/280a6166-cains-jawbone
-- PR: pending (to be opened as a draft, then made ready and merged)
+- PR: [#218](https://github.com/jetmanmuller/Cains-Jawbone/pull/218) (opened as a draft before substantive work; to be made ready and merged)
 - Claimed: 20261225 15:55 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8070448114 (posted before substantive work; collision re-check survived: yes; vixen posted a later claim at 15:55:57Z)
 - Status: CLAIMED
