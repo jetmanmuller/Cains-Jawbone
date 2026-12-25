@@ -3,7 +3,7 @@
 - Task: CJ-204 — Printed Pages 75–76: exhaustive page-local inventory of literary references, quotations/titles, allusions, and obscure words/names/phrases.
 - Agent ID: prancer
 - Branch: arena/6feeb78a-cains-jawbone
-- PR: pending
+- PR: [#216](https://github.com/jetmanmuller/Cains-Jawbone/pull/216) (draft claim scaffold)
 - Claimed: 20261225 15:54 UTC
 - Issue #6 CLAIM comment: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8070411941 (posted before substantive work; collision re-check survived: yes)
 - Status: CLAIMED
