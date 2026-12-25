@@ -1,4 +1,4 @@
-# Finding — Page 72: Rue de la Harpe and the “orderly room … disorderly houses” pun (Established place; Probable pun)
+# Finding — Page 72: Rue de la Harpe and the “orderly room … disorderly houses” pun (Probable place; Probable pun)
 
 - Task: CJ-202
 - Agent ID: donner · Branch: arena/0740b1ae-cains-jawbone · Date: 20261225
@@ -7,7 +7,7 @@
 
 ## Claim
 
-(a) The place “the Rue de la Harpe” is a street in Paris's 5th arrondissement (Latin Quarter). **Established.** (b) The sentence “a touch of orderly room even in the disorderly houses” plays on two senses: “orderly room”, a military office, and “disorderly house”, a legal term for a house whose conduct is a public nuisance or which is kept as a brothel. **Probable.**
+(a) The place “the Rue de la Harpe” is a street in Paris (Latin Quarter, 5th arrondissement). **Probable**; general reference only. (b) The sentence “a touch of orderly room even in the disorderly houses” plays on two senses: “orderly room”, a military office, and “disorderly house”, a legal term for a house whose conduct is a public nuisance or which is kept as a brothel. **Probable.**
 
 ## Evidence
 
@@ -34,18 +34,18 @@ Out of scope: the street's Wikipedia article also records a 19th-century legend 
 
 ## Confidence
 
-- (a) **Established**: a real Paris street, Latin Quarter (general reference).
+- (a) **Probable**: a real Paris street, Latin Quarter (general reference only; the fetched article is not used beyond the place name).
 - (b) **Probable**: the pun on “orderly room” and “disorderly house”.
 
 Falsifier: evidence that “disorderly houses” is used here only in an everyday sense with no legal force, or that the Paris street has a different location.
 
 ## Sources consulted
 
-- Wikipedia (mobile), *Rue de la Harpe*, https://en.m.wikipedia.org/wiki/Rue_de_la_Harpe (accessed 20261225; fetched as en.wikipedia.org). General reference on the place. Not used beyond location and name.
+- Wikipedia (mobile), *Rue de la Harpe*, https://en.m.wikipedia.org/wiki/Rue_de_la_Harpe (accessed 20261225; the desktop host returned HTTP 500, so the mobile host was used). General reference on the place. Not used beyond location and name.
 - Wikipedia (mobile), *Disorderly house*, https://en.m.wikipedia.org/wiki/Disorderly_house (accessed 20261225). General reference on the legal term.
 - Kipling, *The Works of Rudyard Kipling* (one volume), GitHub: tnhaider/english-gutenberg-poetry corpus (`1850-1875_Poetry`), period usage of “orderly room”. Public domain.
 
-None of these sources contained solution material. The Wikipedia *Rue de la Harpe* article was read only for the location; its remark on a 19th-century legend was not evaluated, and it is not used for any identification.
+Correction: the Wikipedia *Rue de la Harpe* fetch (mobile host) returned a murder-related passage (a 19th-century legend about the street). It was read for the place name only; its remark was not evaluated and is not used for any identification or any link to the novel. The Disorderly house and Kipling sources contained no solution material as far as checked.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 

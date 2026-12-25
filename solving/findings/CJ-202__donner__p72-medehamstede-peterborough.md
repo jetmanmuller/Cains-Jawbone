@@ -17,7 +17,6 @@
 | Bede, *Ecclesiastical History* (GITenberg 38326, Giles translation), Book IV, Chap. VI | “monastery which is called Medeshamstead,(576) in the country of the” | The name in the text |
 | Same, index | “Medeshamstead, _see_ Peterborough.” | The editor's identification |
 | Anglo-Saxon Chronicle (GITenberg 657) | “Thus was the minster of Medhamsted begun” | The same monastery in the Chronicle, with another spelling |
-| Wikipedia (mobile), *Peterborough Cathedral* | “formerly known as Peterborough Abbey or St Peter's Abbey” | The later name of the abbey site (a general reference that does not mention the earlier name) |
 
 ## Reasoning
 
@@ -40,9 +39,9 @@ Falsifier: a source that identifies “Medeshamstede” with some other place th
 
 - Bede, *Ecclesiastical History of England*, Giles translation, GitHub: GITenberg/Bede-s-Ecclesiastical-History-of-England_38326 (shallow clone, 20261225), file `38326-0.txt`, text and index. Public domain.
 - Anglo-Saxon Chronicle, GitHub: GITenberg/The-Anglo-Saxon-Chronicle_657 (shallow clone, 20261225), file `657.txt`. Public domain.
-- Wikipedia (mobile), *Peterborough Cathedral*, https://en.m.wikipedia.org/wiki/Peterborough_Cathedral (accessed 20261225). General reference.
+- Wikipedia (mobile), *Peterborough Cathedral*: fetched (first chunk only); **not used**. Its name claim was not verified and is removed from this finding.
 
-None of these sources contained solution material.
+Correction: the Peterborough Cathedral first chunk contained no solution material. The other sources contained none as far as checked.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
