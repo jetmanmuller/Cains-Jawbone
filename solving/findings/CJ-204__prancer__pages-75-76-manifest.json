@@ -1,0 +1,804 @@
+{
+  "task": "CJ-204",
+  "agent": "prancer",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages": [
+    75,
+    76
+  ],
+  "entries": [
+    {
+      "id": "P75-01",
+      "page": 75,
+      "quote": "among the marigolds",
+      "sentences": [
+        "P75-S01"
+      ],
+      "layer": "narration; botanical name",
+      "disposition": "Botanical name handle 'marigolds'; reference/allusion and source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence for a specific source; no current source claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-02",
+      "page": 75,
+      "quote": "those two other flowers",
+      "sentences": [
+        "P75-S02"
+      ],
+      "layer": "narration; floral reference",
+      "disposition": "Floral reference handle 'those two other flowers'; flowers and source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence identifying the flowers or a source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-03",
+      "page": 75,
+      "quote": "Dear old Gerard, he said it was called Calendula as it is to be seene to flower in the calends of almost everie month.",
+      "sentences": [
+        "P75-S03"
+      ],
+      "layer": "reported speech within narration; names/lexical forms",
+      "disposition": "Name/reference handles 'Gerard', 'Calendula', 'calends', and 'everie month'; source/passage unresolved; no identification retained. Pre-exposure research notes are not carried into this finding.",
+      "confidence": "Established — exact occurrence only; no source/referent claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived primary-source evidence; no current source claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-04",
+      "page": 75,
+      "quote": "the strong searchlights of my eyes",
+      "sentences": [
+        "P75-S04"
+      ],
+      "layer": "narration; figurative wording",
+      "disposition": "Figurative phrase handle 'the strong searchlights of my eyes'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier source independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-05",
+      "page": 75,
+      "quote": "orange tinted documents",
+      "sentences": [
+        "P75-S04"
+      ],
+      "layer": "narration; descriptive wording",
+      "disposition": "Descriptive phrase handle 'orange tinted documents'; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source/referent unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence for a specific source or referent.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-06",
+      "page": 75,
+      "quote": "But I could not read them.",
+      "sentences": [
+        "P75-S05"
+      ],
+      "layer": "narration",
+      "disposition": "Excluded as a separate allusion: plain narrative sentence; no source claimed.",
+      "confidence": "Established — exact occurrence; page-local exclusion only.",
+      "falsifier": "A verbatim earlier source actually reproduced by this page would require reopening the exclusion.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-07",
+      "page": 75,
+      "quote": "My eyes, or something, were not good enough.",
+      "sentences": [
+        "P75-S06"
+      ],
+      "layer": "narration",
+      "disposition": "Excluded as a separate allusion: plain narrative sentence; no source claimed.",
+      "confidence": "Established — exact occurrence; page-local exclusion only.",
+      "falsifier": "A verbatim earlier source actually reproduced by this page would require reopening the exclusion.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-08",
+      "page": 75,
+      "quote": "ek parergou",
+      "sentences": [
+        "P75-S07"
+      ],
+      "layer": "narration; transliterated phrase",
+      "disposition": "Transliterated phrase handle 'ek parergou'; source/passage unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source/passage unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived primary/dictionary evidence for a specific source or passage.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-09",
+      "page": 75,
+      "quote": "ephphatha",
+      "sentences": [
+        "P75-S07"
+      ],
+      "layer": "narration; transliterated word",
+      "disposition": "Transliterated word handle 'ephphatha'; source/passage unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source/passage unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived primary/dictionary evidence for a specific source or passage.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-10",
+      "page": 75,
+      "quote": "epea pteroenta",
+      "sentences": [
+        "P75-S07"
+      ],
+      "layer": "narration; transliterated formula",
+      "disposition": "Transliterated formula handle 'epea pteroenta'; source/passage unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source/passage unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived primary/dictionary evidence for a specific source or passage.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-11",
+      "page": 75,
+      "quote": "oriental preference",
+      "sentences": [
+        "P75-S08"
+      ],
+      "layer": "narration; descriptive label",
+      "disposition": "Cultural-label handle 'oriental preference'; referent and source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; referent/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence for a specific referent or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-12",
+      "page": 75,
+      "quote": "Indian tobacco",
+      "sentences": [
+        "P75-S08"
+      ],
+      "layer": "narration; substance label",
+      "disposition": "Substance/name handle 'Indian tobacco'; exact product/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; product/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence for a specific product or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-13",
+      "page": 75,
+      "quote": "four-and-twenty hours",
+      "sentences": [
+        "P75-S08"
+      ],
+      "layer": "narration; temporal expression",
+      "disposition": "Temporal expression 'four-and-twenty hours'; excluded from the separate-allusion inventory, with no source claimed.",
+      "confidence": "Established — exact occurrence; page-local exclusion only.",
+      "falsifier": "A verbatim earlier source actually reproduced by this page would require reopening the exclusion.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-14",
+      "page": 75,
+      "quote": "the blight on the May",
+      "sentences": [
+        "P75-S09"
+      ],
+      "layer": "narration; distinctive phrase",
+      "disposition": "Wordplay/reference handle 'the blight on the May'; referent/source unresolved; no single sense assigned.",
+      "confidence": "Established — exact occurrence only; referent/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence fixing a referent or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-15",
+      "page": 75,
+      "quote": "as wide-eyed as a marigold",
+      "sentences": [
+        "P75-S09"
+      ],
+      "layer": "narration; simile/botanical wording",
+      "disposition": "Simile/botanical handle 'as wide-eyed as a marigold'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier simile independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-01",
+      "page": 76,
+      "quote": "the sly sideways smile",
+      "sentences": [
+        "P76-S01"
+      ],
+      "layer": "narration; descriptive wording",
+      "disposition": "Descriptive phrase handle 'the sly sideways smile'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier source independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-02",
+      "page": 76,
+      "quote": "old Lord Pentarry and his minion",
+      "sentences": [
+        "P76-S01"
+      ],
+      "layer": "narration; name/label mention",
+      "disposition": "Name/label handles 'old Lord Pentarry' and 'minion'; identities/source unresolved; no identity retained.",
+      "confidence": "Established — exact occurrence only; identities/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence identifying a label or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-03",
+      "page": 76,
+      "quote": "Tools must be tooled in the de Quincey sense",
+      "sentences": [
+        "P76-S02"
+      ],
+      "layer": "reported quotation within narration; name mention",
+      "disposition": "Reported quotation/name handle 'Tools must be tooled in the de Quincey sense'; exact source/passage/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source/passage/referent unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived primary-text evidence for a specific source or passage.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-04",
+      "page": 76,
+      "quote": "wiping the billhook on his smalls",
+      "sentences": [
+        "P76-S02"
+      ],
+      "layer": "narration; lexical/figurative phrase",
+      "disposition": "Lexical/figurative phrase handle 'wiping the billhook on his smalls'; gloss/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; gloss/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived dictionary/primary-source evidence for a gloss or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-05",
+      "page": 76,
+      "quote": "I felt I could not do less.",
+      "sentences": [
+        "P76-S03"
+      ],
+      "layer": "narration",
+      "disposition": "Excluded as a separate allusion: plain narrative sentence; no source claimed.",
+      "confidence": "Established — exact occurrence; page-local exclusion only.",
+      "falsifier": "A verbatim earlier source actually reproduced by this page would require reopening the exclusion.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-06",
+      "page": 76,
+      "quote": "Maturity can always be depended on.",
+      "sentences": [
+        "P76-S04"
+      ],
+      "layer": "narration; aphoristic wording",
+      "disposition": "Aphoristic wording handle 'Maturity can always be depended on.'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier source independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-07",
+      "page": 76,
+      "quote": "Ripeness can be trusted.",
+      "sentences": [
+        "P76-S05"
+      ],
+      "layer": "narration; aphoristic wording",
+      "disposition": "Aphoristic wording handle 'Ripeness can be trusted.'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier source independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-08",
+      "page": 76,
+      "quote": "Young women are green : I spoke horticulturally.",
+      "sentences": [
+        "P76-S06"
+      ],
+      "layer": "narration; distinctive lexical phrase",
+      "disposition": "Wordplay handle 'Young women are green : I spoke horticulturally.'; referent/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; referent/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence fixing a referent or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-09",
+      "page": 76,
+      "quote": "My metaphor was drawn from fruits.",
+      "sentences": [
+        "P76-S07"
+      ],
+      "layer": "narration; explicit metaphor statement",
+      "disposition": "Metaphor handle 'My metaphor was drawn from fruits.'; no independent source retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence for a specific source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-10",
+      "page": 76,
+      "quote": "The scottish nobleman",
+      "sentences": [
+        "P76-S08"
+      ],
+      "layer": "narration; person-like label",
+      "disposition": "Person-like label handle 'The scottish nobleman'; identity/source unresolved; no identity retained.",
+      "confidence": "Established — exact occurrence only; identity/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence identifying the label or a source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-11",
+      "page": 76,
+      "quote": "a green stick fracture",
+      "sentences": [
+        "P76-S08"
+      ],
+      "layer": "narration; lexical phrase",
+      "disposition": "Lexical phrase handle 'a green stick fracture'; gloss/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; gloss/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived dictionary/primary-source evidence for a gloss or source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-12",
+      "page": 76,
+      "quote": "Green was the name of the victim.",
+      "sentences": [
+        "P76-S09"
+      ],
+      "layer": "narration; textual assertion",
+      "disposition": "Textual assertion only: 'Green was the name of the victim.' No victim, perpetrator, motive, or other narrative identification is made.",
+      "confidence": "Established — exact occurrence only; no narrative claim retained.",
+      "falsifier": "A different printed-page wording; no narrative inference is made from this entry.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-13",
+      "page": 76,
+      "quote": "those logical thoughts",
+      "sentences": [
+        "P76-S10"
+      ],
+      "layer": "narration; descriptive wording",
+      "disposition": "Descriptive phrase handle 'those logical thoughts'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier source independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-14",
+      "page": 76,
+      "quote": "like stars upon some gloomy grove",
+      "sentences": [
+        "P76-S10"
+      ],
+      "layer": "narration; simile/quotation handle",
+      "disposition": "Simile/quotation handle 'like stars upon some gloomy grove'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier passage independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-15",
+      "page": 76,
+      "quote": "as Henry said",
+      "sentences": [
+        "P76-S10"
+      ],
+      "layer": "narration; name mention",
+      "disposition": "Name mention 'as Henry said'; identity/source unresolved; no identity retained.",
+      "confidence": "Established — exact occurrence only; identity/source unresolved.",
+      "falsifier": "A literal page mismatch, or independently re-derived evidence identifying Henry or a source.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-16",
+      "page": 76,
+      "quote": "robbing a whirlwind to reap a scorpion",
+      "sentences": [
+        "P76-S11"
+      ],
+      "layer": "narration; distinctive phrase",
+      "disposition": "Distinctive phrase/allusion handle 'robbing a whirlwind to reap a scorpion'; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; source unresolved.",
+      "falsifier": "A literal page mismatch, or a verbatim earlier proverb/passage independently established from permitted evidence.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-17",
+      "page": 76,
+      "quote": "I would have to think it over.",
+      "sentences": [
+        "P76-S12"
+      ],
+      "layer": "narration",
+      "disposition": "Excluded as a separate allusion: plain narrative sentence; no source claimed.",
+      "confidence": "Established — exact occurrence; page-local exclusion only.",
+      "falsifier": "A verbatim earlier source actually reproduced by this page would require reopening the exclusion.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-16",
+      "page": 75,
+      "quote": "for a moment alone among the marigolds",
+      "sentences": [
+        "P75-S01"
+      ],
+      "layer": "narration; botanical/time phrase",
+      "disposition": "Full botanical/time phrase handle; no source or referent identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-17",
+      "page": 75,
+      "quote": "almost certain now",
+      "sentences": [
+        "P75-S02"
+      ],
+      "layer": "narration; temporal/certainty wording",
+      "disposition": "Temporal/certainty phrase handle; no chronology or source identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-18",
+      "page": 75,
+      "quote": "seene to flower in the calends of almost everie month",
+      "sentences": [
+        "P75-S03"
+      ],
+      "layer": "reported speech within narration; lexical forms",
+      "disposition": "Spelling/lexical-form handles “seene”, “calends”, and “everie month”; no etymology or source identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-19",
+      "page": 75,
+      "quote": "after a scant four-and-twenty hours",
+      "sentences": [
+        "P75-S08"
+      ],
+      "layer": "narration; temporal expression",
+      "disposition": "Temporal expression handle; no chronology or source identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-20",
+      "page": 75,
+      "quote": "the blight would be destroyed",
+      "sentences": [
+        "P75-S09"
+      ],
+      "layer": "narration; reference/wordplay handle",
+      "disposition": "Reference/wordplay handle; referent/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P75-21",
+      "page": 75,
+      "quote": "the girl I felt I could love",
+      "sentences": [
+        "P75-S02"
+      ],
+      "layer": "narration; person-like referent",
+      "disposition": "Person-like referent handle; identity/source unresolved; no character identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-18",
+      "page": 76,
+      "quote": "I could not help recalling",
+      "sentences": [
+        "P76-S01"
+      ],
+      "layer": "narration; recall/reference cue",
+      "disposition": "Recall/reference cue handle; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-19",
+      "page": 76,
+      "quote": "the foreground opposite me",
+      "sentences": [
+        "P76-S01"
+      ],
+      "layer": "narration; spatial/descriptive phrase",
+      "disposition": "Spatial/descriptive phrase handle; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-20",
+      "page": 76,
+      "quote": "tooled in the de Quincey sense",
+      "sentences": [
+        "P76-S02"
+      ],
+      "layer": "reported quotation within narration; name mention",
+      "disposition": "Reported wording/name handle; exact source/passage/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-21",
+      "page": 76,
+      "quote": "the welter",
+      "sentences": [
+        "P76-S02"
+      ],
+      "layer": "narration; lexical phrase",
+      "disposition": "Lexical phrase handle; gloss/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-22",
+      "page": 76,
+      "quote": "so incomparable a lieutenant",
+      "sentences": [
+        "P76-S02"
+      ],
+      "layer": "narration; lexical phrase",
+      "disposition": "Lexical/title-like phrase handle; referent/source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-23",
+      "page": 76,
+      "quote": "I spoke horticulturally",
+      "sentences": [
+        "P76-S06"
+      ],
+      "layer": "narration; lexical/wordplay handle",
+      "disposition": "Lexical/wordplay handle; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-24",
+      "page": 76,
+      "quote": "if I did not do the thing myself---and I am not that type---",
+      "sentences": [
+        "P76-S11"
+      ],
+      "layer": "narration; narrative/reference handle",
+      "disposition": "Narrative/reference handle; no narrator/character identity or chronology retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-25",
+      "page": 76,
+      "quote": "Those little golden escapes",
+      "sentences": [
+        "P76-S10"
+      ],
+      "layer": "narration; descriptive phrase",
+      "disposition": "Descriptive phrase handle; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-26",
+      "page": 76,
+      "quote": "a whirlwind",
+      "sentences": [
+        "P76-S11"
+      ],
+      "layer": "narration; lexical/allusion handle",
+      "disposition": "Lexical/allusion handle; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-27",
+      "page": 76,
+      "quote": "a scorpion",
+      "sentences": [
+        "P76-S11"
+      ],
+      "layer": "narration; lexical/allusion handle",
+      "disposition": "Lexical/allusion handle; source unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    },
+    {
+      "id": "P76-28",
+      "page": 76,
+      "quote": "the blinding realisation",
+      "sentences": [
+        "P76-S11"
+      ],
+      "layer": "narration; descriptive phrase",
+      "disposition": "Descriptive phrase handle; source/referent unresolved; no identification retained.",
+      "confidence": "Established — exact occurrence only; no source/referent/identity claim retained.",
+      "falsifier": "A literal page mismatch, or independently re-derived clean evidence for a specific source, referent, or identity; no current interpretive claim is asserted.",
+      "source": "Cains_Jawbone_full_text.md (repository primary text); no external source adopted",
+      "source_accessed": "20261225"
+    }
+  ],
+  "sentences": [
+    {
+      "id": "P75-S01",
+      "page": 75,
+      "text": "I saw to it that I should be for a moment alone among the marigolds."
+    },
+    {
+      "id": "P75-S02",
+      "page": 75,
+      "text": "Thinking kindly of those two other flowers, which I felt almost certain now would win me the girl I felt I could love, I exulted."
+    },
+    {
+      "id": "P75-S03",
+      "page": 75,
+      "text": "Dear old Gerard, he said it was called Calendula as it is to be seene to flower in the calends of almost everie month."
+    },
+    {
+      "id": "P75-S04",
+      "page": 75,
+      "text": "I turned the strong searchlights of my eyes upon the orange tinted documents."
+    },
+    {
+      "id": "P75-S05",
+      "page": 75,
+      "text": "But I could not read them."
+    },
+    {
+      "id": "P75-S06",
+      "page": 75,
+      "text": "My eyes, or something, were not good enough."
+    },
+    {
+      "id": "P75-S07",
+      "page": 75,
+      "text": "And yet I was not among those who attempt, ek parergou, to confound ephphatha with epea pteroenta."
+    },
+    {
+      "id": "P75-S08",
+      "page": 75,
+      "text": "You would have noticed my oriental preference when I smoke, and would not have been surprised that my Indian tobacco, after a scant four-and-twenty hours, was doing excellent work."
+    },
+    {
+      "id": "P75-S09",
+      "page": 75,
+      "text": "It seemed almost certain that the blight would be destroyed : the blight on the May, or on the delight that is as wide-eyed as a marigold."
+    },
+    {
+      "id": "P76-S01",
+      "page": 76,
+      "text": "Looking over at the sly sideways smile which seemed to fill all the foreground opposite me, I could not help recalling old Lord Pentarry and his minion."
+    },
+    {
+      "id": "P76-S02",
+      "page": 76,
+      "text": "“Tools must be tooled in the de Quincey sense,” he had said, as he stood wiping the billhook on his smalls, over the welter that had once been so incomparable a lieutenant."
+    },
+    {
+      "id": "P76-S03",
+      "page": 76,
+      "text": "I felt I could not do less."
+    },
+    {
+      "id": "P76-S04",
+      "page": 76,
+      "text": "Maturity can always be depended on."
+    },
+    {
+      "id": "P76-S05",
+      "page": 76,
+      "text": "Ripeness can be trusted."
+    },
+    {
+      "id": "P76-S06",
+      "page": 76,
+      "text": "Young women are green : I spoke horticulturally."
+    },
+    {
+      "id": "P76-S07",
+      "page": 76,
+      "text": "My metaphor was drawn from fruits."
+    },
+    {
+      "id": "P76-S08",
+      "page": 76,
+      "text": "The scottish nobleman had also spoken of a green stick fracture."
+    },
+    {
+      "id": "P76-S09",
+      "page": 76,
+      "text": "Green was the name of the victim."
+    },
+    {
+      "id": "P76-S10",
+      "page": 76,
+      "text": "Those little golden escapes, those logical thoughts, came on me like stars upon some gloomy grove, as Henry said."
+    },
+    {
+      "id": "P76-S11",
+      "page": 76,
+      "text": "And then arrived the blinding realisation that if I did not do the thing myself---and I am not that type---I would be merely robbing a whirlwind to reap a scorpion."
+    },
+    {
+      "id": "P76-S12",
+      "page": 76,
+      "text": "I would have to think it over."
+    }
+  ]
+}
