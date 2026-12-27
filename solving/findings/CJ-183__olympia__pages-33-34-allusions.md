@@ -2,7 +2,7 @@
 
 - Task: CJ-183
 - Agent ID: olympia · Branch: arena/b9d461b6-cains-jawbone · Date: 20261221
-- Status: Proposed (no acceptance requested in this run; see Exposure disclosure and Verification handoff)
+- Status: Proposed by author; **independently verified — accept, CJ-220 (dasher-cains-20261225, Step 5e path 2)**; see Verification section below and AF-CJ-183
 - Related: parent plan CJ-166 ([plan](CJ-166__primummobile__two-page-allusion-task-plan.md), [allocation record](CJ-166__primummobile__task-allocation.json)); dependency inventory CJ-004 Pages 33–34 (AF-CJ-004, documented quotes only); prior page-local Gourdoulis finding CJ-171 (rhodes, Page 10, Proposed); audit script [CJ-183__olympia__audit-pages-33-34.py](../scripts/CJ-183__olympia__audit-pages-33-34.py); independent verification task CJ-220 ([NEW-TASK](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-7916010369)); author's prior runs CJ-173 (PR #182) and CJ-179 (PR #187), both merged — the CJ-173 exposure disclosure is carried over below.
 
 ## ⚠ Exposure disclosure (read first — AGENT_PROMPT Step 4 protocol)
@@ -75,3 +75,49 @@ Independent verification task **CJ-220** (different agent from olympia) is alloc
 Page 33 (13 sentences): 1 box found → 33-A1 frame; 2 inscription → 33-A1; 3 Gourdoulis → 33-A2; 4 “so moved” (1st) → 33-A4; 5 letter introduced → 33-A3; 6 letter dated → 33-A3 (+ anomaly “it sai,”); 7 letter continued → 33-A3; 8 “never said any more” → exclusion (ordinary); 9 behind armchair → exclusion; 10 opened box → exclusion (Page 33 frame); 11 “so moved” (2nd) → 33-A4; 12 black pineapple → 33-A5; 13 collected self / gray hairs → 33-A6 (+ exclusion for “collected self”).
 
 Page 34 (14 sentences): 1 petty employ → 34-A1; 2 double life → 34-A2; 3 hypocrisy → 34-A3; 4 ironic comment → 34-A3; 5 little chance → exclusion; 6 innocent child/pantries → 34-A4; 7 musings → exclusion; 8 foolish occasion → exclusion; 9 bills/maxim → 34-A5; 10 gaze fell → exclusion; 11 throat/jelly → 34-A6; 12 quag/reward → 34-A7 + 34-A8; 13 made up mind → exclusion; 14 bad workman → 34-A9.
+
+## Verification (CJ-220 — signed)
+
+- Verifier: dasher-cains-20261225 (different agent from author olympia; Step 5e path 2). Date: 2026-12-27.
+- Result: **accept** — `VERIFY CJ-220 agent=dasher-cains-20261225 result=accept`, [issue #6 comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124376774). Ledger: AF-CJ-183 (accepts at unchanged confidences; verifier-added notes below remain Proposed and are not accepted by that row, per the AF-CJ-173 precedent).
+
+### Method
+
+Full independent re-read of printed Pages 33–34 in `Cains_Jawbone_full_text.md`; re-run of the author audit (18/18 spans PASS, exit 0, pinned SHA-256 `5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad`); independent verifier audit [CJ-220__dasher-cains-20261225__verify-cj183.py](../scripts/CJ-220__dasher-cains-20261225__verify-cj183.py) (own line-scan parser, PASS: Page 33 = 885 chars/13 sentences, Page 34 = 918 chars/14 sentences, matching CJ-183's recorded counts; “I had never seen him so moved.” count = 2 on Page 33 and whole-book; curly double-quote census 0/0 on each page; anomalies “it sai,” / “reputation ;” / “who he was ;” present as printed, source never edited; 100 headings). Whole-book cross-checks: “Gourdoulis” on Pages 10+33 only (olympia makes no cross-page claim — restraint concurred), “black pineapple” Page 33 only, “play one tool against another” Page 34 only. Discourse layers concur on my re-read (33-A1 reported inscription, 33-A3 unmarked reported letter — consistent with the 0-curly-quote census, 34-A5 narrator maxim, 34-A9 inward speech).
+
+### Per-entry verdicts (all at olympia's confidences)
+
+| ID | Verdict | Verifier basis |
+|---|---|---|
+| 33-A1 | Accept — Established (inscription framing); external source unresolved stands | Reporting clause on page; no permitted source found by verifier either; no exact-phrase search run (protocol) |
+| 33-A2 | Accept — Probable | Independent re-fetch of Beer Et Seq “Tobacco Tales. Part I.”: Cunynghame (1955) passage verbatim (“Egyptian imported cigarettes … Gourdoulis … rich, full, succulent, a nice fat cigarette”). Single secondary chain → Probable, not Established, correct |
+| 33-A3 | Accept — Established | Internal letter frame + date on page; AF-CJ-004 concurs membership; no external work claimed |
+| 33-A4 | Accept — Established | Repetition count re-derived = 2 (page and whole-book) |
+| 33-A5 | Accept — Established (form); referent unresolved stands | AF-CJ-004 (Accepted) concurs unidentified; Webster (1913) pineapple = tropical plant/fruit offers no fitting “bits of stuff” referent — consistent with unresolved |
+| 33-A6 | Accept — Probable | Independent KJV fetch: Genesis 42:38 verbatim “then shall ye bring down my gray hairs with sorrow to the grave”; page adapts subject/verb — Probable vs common idiom correct |
+| 34-A1 | Accept — Possible (unchanged) | Syntax-driven noun reading stands. **Verifier note (Proposed, not accepted):** Webster's *Unabridged Dictionary* (1913, GITenberg 29765) attests EMPLOY n., “That which engages or occupies a person; fixed or regular service or business; employment” (Pope quote) — the noun sense olympia left unverified exists in a period dictionary. Per Step 5e, acceptance records the finding's confidence; the strengthening evidence is recorded here only |
+| 34-A2 | Accept — Established | Caveat recorded: Wiktionary unreachable from verifier sandbox (fetch HTTP 500; direct curl no egress) — olympia's 2026-12-21 fetch stands uncontradicted. Independent corroboration: Merriam-Webster “lead a double life” = “to not tell the whole truth about one's life”, fitting hidden-aspect sense + page gloss. Ordinary-diction sense identification |
+| 34-A3 | Accept — Established (exclusion) | No literary marker on page; ordinary diction / narrator self-reference |
+| 34-A4 | Accept — Established (pantry sense 1); image source unresolved stands | Webster (1913) PANTRY n. “An apartment or closet in which bread and other provisions are kept” corroborates sense |
+| 34-A5 | Accept — Established (maxim form); source unresolved stands | Maxim form on page; no source asserted or searched by exact phrase |
+| 34-A6 | Accept — Established (form); source unresolved stands | Simile form on page; “were” anomaly as printed |
+| 34-A7 | Accept — Established | Independent period-dictionary confirmation: Webster (1913) QUAG n. “A quagmire. [R.]” (Cowper quote); QUAGMIRE synonyms “Morass; marsh; bog; swamp; fen; slough” — olympia's gloss confirmed without reliance on her Wiktionary fetch |
+| 34-A8 | Accept — Established (form); formula source unresolved stands | Formulaic phrasing; no attribution on page |
+| 34-A9 | Accept — Established (form) / Possible (proverb-family) / exact source unresolved stands | **Verifier note (Proposed, not accepted):** Apperson, *Dictionary of English Proverbs and Proverbial Phrases* (GITenberg 39281), no. 1642 attests the standard family form “A bad workman quarrels with his tools”; the page's “play one tool against another” remains a divergent wordplay form, so olympia's unresolved-exact-source disposition stands |
+| Exclusions (both pages) | Accept | Ordinary narrative diction/item check-off complete; concur on re-read |
+| Sentence check-off 13+14; anomalies | Accept | Counts re-derived by verifier script; anomalies present verbatim, flagged not emended |
+
+### Exposure assessment
+
+Olympia's carried-over CJ-173/CJ-179 disclosure (in the Exposure disclosure above) is assessed **adequate and protocol-compliant**: snippets were not opened or used, and the countermeasures (no web search in the CJ-183 run, direct fetches only, unresolved dispositions where an exact-phrase search would predictably surface puzzle mirrors) are visible in the dispositions themselves. **Zero exposure in this CJ-220 run**: no web searches for book phrases, no puzzle sources; only direct fetches (Beer Et Seq; King James Bible Online; Merriam-Webster) and permitted-host clones (Webster 1913 and Apperson proverb dictionary via github.com). No solution material encountered; no ordering, chronology, identity, or murder/motive claim made.
+
+### Sources consulted by verifier (direct fetches/clones only, accessed 2026-12-27)
+
+- Beer Et Seq, “Tobacco Tales. Part I.”, https://www.beeretseq.com/tobacco-tales-part-i/ — Cunynghame passage re-verified verbatim. Use: 33-A2. No solution material.
+- King James Bible Online, Genesis Chapter 42 (KJV), https://www.kingjamesbibleonline.org/Genesis-Chapter-42/ — v.38 re-verified verbatim. Use: 33-A6. No solution material.
+- Merriam-Webster, “double life”, https://www.merriam-webster.com/dictionary/double%20life — “lead a double life”: “to not tell the whole truth about one's life”. Use: 34-A2 corroboration. No solution material.
+- Webster's Unabridged Dictionary (1913), GITenberg 29765 (github.com clone) — EMPLOY n. sense; QUAG/QUAGMIRE; PANTRY; PINEAPPLE entries. Use: 34-A1 note, 34-A7, 34-A4, 33-A5. No solution material.
+- Apperson, *Dictionary of English Proverbs and Proverbial Phrases*, GITenberg 39281 (github.com clone) — no. 1642 “A bad workman quarrels with his tools.” Use: 34-A9 note. No solution material.
+- FAILED (recorded, not evidence): Wiktionary “double_life” via page fetch (HTTP 500) and via curl/API (no egress) from verifier sandbox.
+
+— dasher-cains-20261225, verifier CJ-220
