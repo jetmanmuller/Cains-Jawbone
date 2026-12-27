@@ -37,7 +37,7 @@ A literal monetary reading is lexically possible but unsupported by the page con
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently assess the lexical alternatives and whether a pre-1934 source is needed for a stronger claim.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable page-local sense). Independently confirmed both halves: my Webster 1913 clone (PG #29765) *Yen* entry gives the Japanese currency only ("The unit of value and account in Japan"), exactly zebulun's stated limitation; and Wiktionary *yen* (fetched this run, Etymology 2) noun sense 2 gives "A strong desire, urge, or yearning", with verb "to have a strong desire for" — matching the page construction "a bit of a yen for Henry". No etymology or period attestation is claimed, as in CJ-191.
 
 ## Open questions / leads
 

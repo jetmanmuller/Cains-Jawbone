@@ -41,7 +41,7 @@ Independent coinage or another pre-1934 source with the same names/formula is co
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently re-derive from a permitted general primary edition and inspect the `Homonoea` boundary without treating it as part of this claim.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable passage; Possible exact edition/placement). Independently re-derived: my own clone of the Cobrabb `Europe.txt` mirror contains the adjacent lines "Bring Palamabron horned priest skipping upon the mountains" and "And silent Elynittria the silver bowed queen" (punctuation/hyphen differences as zebulun noted); "Homonoea" has 0 hits in that mirror and in the GITenberg Blake clones screened (PG #574/#60448/#67639), so unit 50-01 correctly stays outside this claim. Exposure note: zebulun's disclosed single-token code search returned puzzle-named paths only (none opened, none relied on); I ran no code search and cloned the general mirror directly, so this acceptance rests on independently fetched primary text.
 
 ## Open questions / leads
 

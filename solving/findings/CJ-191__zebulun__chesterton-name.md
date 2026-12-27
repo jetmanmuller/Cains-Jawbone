@@ -37,7 +37,7 @@ Another person surnamed Chesterton is conceivable; a title-specific reference is
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently review the surname context and whether a work-specific claim would be unsupported.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable author-name referent; no work claimed). Independently confirmed in my PG #59239 clone: title-page credit "GILBERT K. CHESTERTON" for *The Flying Inn*. The Page 50 writing comparison ("He could undoubtedly have written ... like a Chesterton or a Camoens") supports the well-known-author reading without identifying a work, exactly as zebulun bounded it.
 
 ## Open questions / leads
 
