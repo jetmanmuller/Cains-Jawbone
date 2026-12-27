@@ -90,3 +90,9 @@ opened and no memorised published solution was used.
 The most checkable line is a biographical-dictionary search for the full
 surname "Renard-Beinsky" and for Continental *causes célèbres* involving an
 examining magistrate. Neither was reachable in this run.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT Partly identified / Unresolved composite at Possible/Speculative. Component "Victor Hugo" is the writer name; the composite has no referent on the page or in the source log.

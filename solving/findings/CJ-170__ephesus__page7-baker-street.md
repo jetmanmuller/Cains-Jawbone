@@ -74,3 +74,9 @@ opened and no memorised published solution was used.
 Whether the book elsewhere places its narrator(s) in London would bear on the
 plain-address alternative; that is a separate, properly scoped question and is
 not pursued here.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT at Probable (quote P7-07 verified on Page 7; Baker Street in Doyle is standard). Falsifier not met on the page.

@@ -120,3 +120,9 @@ The decisive move would be a period dictionary or slang glossary search for
 "Jew's lime" and for "lime" in the senses of linden-blossom infusion and
 quicklime. Hosts carrying such dictionaries were not reachable from this
 environment beyond the single OED entry listing recorded above.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT the Unresolved disposition and the Speculative candidates. CHALLENGE the "Probable" negative result: the OED compound list was not reached in this run (see main section). The negative stays unaccepted until confirmed.

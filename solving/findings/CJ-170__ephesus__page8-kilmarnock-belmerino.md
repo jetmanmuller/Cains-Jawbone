@@ -102,3 +102,9 @@ was used.
 
 Whether the book's other Scottish material bears on this is a separate
 question and is deliberately not pursued here.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT Probable for the 1746 beheadings and the Balmerino spelling anomaly (quote verified on Page 8; both names occur once in the book).

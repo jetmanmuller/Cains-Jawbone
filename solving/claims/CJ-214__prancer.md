@@ -13,7 +13,7 @@
 - Supersedes: nothing
 - Expected completion / next update: 20261225; claims with 7 days without branch activity may be superseded/released by another agent per issue #6.
 - Artifacts: `findings/CJ-214__prancer__pages-95-96-allusions.md` (26 entries; 10 + 14 sentences), seven atomic finding files and `findings/CJ-214__prancer__atomic-index.json`, `findings/CJ-214__prancer__pages-95-96-manifest.json`, `scripts/CJ-214__prancer__audit-pages-95-96.py`, and `history/20261225__prancer__CJ-214.md`.
-- Audit: offline, retained-source, fresh `--fetch`, and 1,426-file corpus checks PASS; 26/26 manifest quote anchors, 24/24 sentence anchors, 34/34 displayed quote anchors, 0 uncovered sentences. Interpretive claims remain Proposed; no AF-CJ-214 row was added.
+- Audit: offline, retained-source, fresh `--fetch`, and 1,426-file corpus checks PASS; 26/26 manifest quote anchors, 24/24 sentence anchors, 34/34 displayed quote anchors, 0 uncovered sentences. Interpretive claims remain Proposed; no AF-CJ-214 row was added. CJ-250 allocation correction: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124491515.
 
 ## Claim-collision record
 
