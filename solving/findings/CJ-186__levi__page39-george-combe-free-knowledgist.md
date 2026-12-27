@@ -47,3 +47,8 @@ A documented pre-1934 public figure named George Combe more closely associated w
 5. Wikipedia, "List of authors by name: C" and "1812 in poetry" (William Combe / *Doctor Syntax*) — accessed `2026-12-22`; used solely to check and set aside William Combe. Contains no solution material.
 
 No ordering, chronology, narrator/character identity, victim/perpetrator, or motive claim is made.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: HOLD — quote/page PASS; George Combe / Free Knowledgist identification not re-derived in this run.
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.

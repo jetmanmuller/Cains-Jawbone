@@ -109,3 +109,9 @@ solution was used.
 A whole-book census of single given names that occur exactly once would show
 how common such unanchored names are in this text, and therefore how much
 weight a single "Guido" can carry. That is a separate, properly scoped task.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT Unresolved for Guido and "the sausage place" (Speculative); Possible for "looked his last" as a formula. The Eyes, look your last! source is external and is not a book quote.

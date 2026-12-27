@@ -39,4 +39,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: La Belle Alliance confirmed as the inn south of Brussels where Blücher and Wellington met on the evening of 18 June 1815 after the Battle of Waterloo (Wikipedia, mobile, accessed 20261227); "meet one's Waterloo" confirmed as the idiom for a decisive defeat, transferred from Napoleon's 1815 defeat by the mid-1800s (Dictionary.com idiom entry, accessed 20261227). The page pairs the two names itself. The atomic's Possible-only reading of "It was not appropriate" is not certified.
+- Result: ACCEPT at unchanged confidence (Established allusion).

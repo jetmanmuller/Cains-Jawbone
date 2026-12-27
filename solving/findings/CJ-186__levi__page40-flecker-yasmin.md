@@ -55,3 +55,8 @@ A pre-1934 text other than Flecker's `"Yasmin"` containing `"And some to ... tur
 6. Wikipedia, "Journey's End", https://en.wikipedia.org/wiki/Journey's_End (via search snippet) — accessed `2026-12-22`; R. C. Sherriff play premiered 9 Dec 1928, published 1929. Contains no solution material.
 
 Note: `The Oxford Book of English Verse 1250-1918` (2nd ed., 1939) post-dates 1934, so it is cited only as a corroborating transcription; Flecker's 1913/1916/1922 editions establish pre-1934 availability. No ordering, chronology, narrator/character identity, victim/perpetrator, or motive claim is made.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: NOT CLEARED — exposure-adjacent. This verifier cannot clear the Flecker/Yasmin link (see main caveat).
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.
