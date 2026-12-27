@@ -37,7 +37,7 @@ Another person surnamed Camoens is conceivable, and the exact diacritic conventi
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently review the surname context and spelling variant without promoting a work-specific claim.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable author-name referent; no work claimed). Independently confirmed in my PG #32528 clone: "TRANSLATED FROM THE PORTUGUESE OF LUIS DE CAMOËNS" on *The Lusiad* title page and "bard of Portugal" in the preface. Page spelling `Camoens` retained without emendation; *The Lusiad* is corroboration of name/role only, not an alluded-to work on Page 50, as zebulun bounded it.
 
 ## Open questions / leads
 
