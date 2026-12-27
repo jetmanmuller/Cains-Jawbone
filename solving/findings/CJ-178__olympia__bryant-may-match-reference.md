@@ -41,10 +41,10 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: rudolph, 20261227 (CJ-219)
+- Quote/page re-check: PASS (both Page 23 spans exact).
+- Reasoning, alternatives, falsifier, source log checked: yes. Company existence independently confirmed (Wikipedia, *Bryant & May*: British match manufacturer formed 1843 by William Bryant and Francis May). That confirms the referent exists; the page still does not confirm the company reading over two in-scene names, so Possible stands unchanged. Company fact is a verifier enrichment, not part of the accepted row beyond olympia's text.
+- Result: ACCEPT at unchanged confidence (Possible).
 
 ## Open questions / leads
 

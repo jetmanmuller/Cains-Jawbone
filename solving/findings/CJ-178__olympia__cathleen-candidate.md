@@ -41,10 +41,10 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: rudolph, 20261227 (CJ-219)
+- Quote/page re-check: PASS (Page 23 rum line and Page 24 Cathleen line exact).
+- Reasoning, alternatives, falsifier, source log checked: yes. Yeats connection independently supported: *Cathleen ni Houlihan* named in Yeats's introduction (PG #26144) and Cathleen is the protagonist of *The Countess Cathleen* (PG #5167). However the rum couplet itself ("rum alone", "heart's delight", "Houlihan") has 0 hits in Bartlett (PG #27889), Shakespeare (PG #100), *The Countess Cathleen* and the Unicorn plays intro screens, so the exact verse source remains open exactly as olympia hedged. No upgrade.
+- Result: ACCEPT at unchanged confidence (Probable).
 
 ## Open questions / leads
 
