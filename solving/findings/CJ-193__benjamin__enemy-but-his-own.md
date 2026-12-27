@@ -39,4 +39,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: both attestations found independently of the author's citations — Fielding, *Tom Jones* IV.v: "Tom, though an idle, thoughtless, rattling rascal, was nobody's enemy but his own" (LiteraturePage text, accessed 20261227); Dickens, *Great Expectations* ch. 11: "Nobody's enemy but his own!" (Lit2Go/USF text, accessed 20261227). Two pre-1934 prose attestations confirm a stock phrase; nothing on Page 53 selects Fielding or Dickens individually, as the atomic states.
+- Result: ACCEPT at unchanged confidence (Established stock phrase; no single source assigned).
