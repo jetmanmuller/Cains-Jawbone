@@ -38,7 +38,7 @@ A separate pre-1934 quotation or paraphrase of Wilde remains possible; an editio
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently compare a permitted primary edition and review whether the unmarked layer is best called quotation or adaptation.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable quotation/adaptation). Independently confirmed verbatim in my PG #844 clone: "To be born, or at any rate bred, in a hand-bag, whether it had handles or not, seems to me to display a contempt for the ordinary decencies of family life that reminds one of the worst excesses of the French Revolution." Page 50 matches save `handbag` for `hand-bag`; unmarked embedding in narrator prose is correctly described as adaptation-level, not straight quotation.
 
 ## Open questions / leads
 
