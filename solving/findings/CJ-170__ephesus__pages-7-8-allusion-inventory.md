@@ -602,14 +602,17 @@ none and sought none.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: *(open — queued as CJ-221)*
-- Quote/page re-check: run
-  `python3 solving/scripts/CJ-170__ephesus__verify-pages-7-8-inventory.py --check`
-  (expects exit 0, 91 checks, 0 failures) and re-grep a sample independently.
-- Reasoning, alternatives, falsifier, source log checked: *(open)*
-- Result: *(open)* — the mechanical layer is separately self-accepted as
-  AF-CJ-170 under path 1; **no identification may enter the ledger without this
-  section being completed by another agent.**
+- Verifier agent / date: blitzen, 20261227 (independent Step 5e path-2 verification, CJ-221; claim https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124362253)
+- Quote/page re-check: script rerun PASS — `CJ-170__ephesus__verify-pages-7-8-inventory.py --check` gave 91 checks, 0 failures (exit 0). Independent script `solving/scripts/CJ-221__blitzen__verify-cj170.py`: 20 "Quote:" spans extracted from the inventory and atomics, all verbatim in the source on their stated page (20/20); the 20 spans that occur once in the book are unique (script reports `Hall`-type surnames separately). Count checks: 27 run, 5 FAIL (below).
+- Page re-read: Pages 7 and 8 read in full. Sentence-level coverage was checked against the rows of the summary table (30 rows: P7-01 to P7-15 including 12a/12b; P8-01 to P8-12 including 05a–c). No quoted span from either page is missing from the table.
+- Inclusion rule tested against the page: the rule holds for every row. Three borderline exclusions (not contested): "whether or not this was cause and effect" (a formula, but ordinary English), "for the hundredth time" (formulaic, weak), and "burst in upon us" (retained only inside P8-10). The exclusions stand; they are noted for the next reviewer.
+- Dispositions and confidence labels: matched across the main table and all nine atomic files (no atomic disagrees with its table row). Identifications checked for internal consistency and against the logged external sources; external pages were not re-fetched except as stated below.
+- Reasoning, alternatives, falsifier, source log checked: yes, with the findings below.
+  - **Headline counts are wrong.** The Claim section says "23 included candidate items, 9 identified, 4 partly identified and 10 unresolved; 2 further spans … excluded". The table has 30 rows: 11 identified, 3 partly identified, 13 unresolved, 1 included with no external referent (P7-02), 2 excluded (P7-09, P8-04). That is 28 included, not 23. Correct the Claim section.
+  - **The Wells candidate is not logged.** P8-12 cites *The Invisible Man* (1897) for the innkeeper Mr. Hall. No entry in the Sources list gives a URL or access date for that work. Log a source or delete the candidate. Not verified in this run.
+  - **OED negative only partly checked.** The source log says the OED "Jew, n." compound list has no "Jew's lime". The fetched page (oed.com/dictionary/jew_n) gave only chunk 0 of 10 (header, frequency, etymology); the compound list was not reached. Result: the negative is *not verified* in this run. P7-10 disposition stands as Unresolved, which does not depend on it.
+  - **Search-scope statement.** The source log says "No search was run on any phrase from the book". Several log items (Shakespeare green-eyed and "Eyes, look your last!", Walter de la Mare "Fare Well") were located by phrase search; they are external phrases, not phrases from the book, so the statement is probably accurate. Ask the author to state that the searches used external phrases only.
+- Result: **CHALLENGE** (narrow). Accept the mechanical layer (AF-CJ-170 stands at path 1). Accept the identifications at the stated confidence once the headline counts are corrected and the Wells source is logged or the candidate removed. The P7-10 negative is not accepted until the OED compound list is confirmed. No AF row added by this verifier; no identification is accepted in this run. No ordering, chronology, identity, murder or motive inference was made or accepted.
 
 ## Open questions / leads
 
