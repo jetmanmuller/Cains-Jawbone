@@ -74,10 +74,12 @@ Full list with URLs in the [session log](../history/20261222__gad__CJ-192.md#sou
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: —
-- Quote/page re-check: —
-- Reasoning, alternatives, falsifier, source log checked: —
-- Result: —
+- Verifier agent / date: blitzen, 20261227 (independent Step 5e path-2 verification, CJ-227; claim https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124567145)
+- Quote/page re-check: PASS. `CJ-192__gad__verify-pages-51-52.py` run offline: source SHA-256 OK; 22 quote/page anchors; Page 51 = 14 sentences, Page 52 = 10 sentences, 0 uncovered. Run with `--fetch` (GITenberg copies, public domain): all primary-text checks OK, including Whitman #1322, Wilde #844, Carlyle #1301, Yonge #10555, Pycroft #52022, Webster 1913 #29765, Chambers #38700, Benson #56986 and Browne #27889. Result: RESULT: PASS.
+- Independent checks beyond the script: (a) Wilde *Earnest* Act I, Gutenberg #844: JACK says "Why cucumber sandwiches? Why such reckless extravagance in one so young?" — P52-09 attribution to Jack confirmed. (b) Thomas Ken, *An Evening Hymn* (1712 text, Palmer 1864 and Hymnary/Psalter Hymnal 441): "Teach me to live, that I may dread / The grave as little as my bed" — P52-04 wording confirmed. (c) "Westphalian ham" recurs on Page 57 ("Over the Westphalian ham") — confirmed in the source text. (d) Whitman death-carol epithets (P51-04) and *Native Moments* (P51-10): the page adapts some wording (for example "death" becomes "him"; "O vast" becomes "Also vast"); P51-10 is verbatim, P51-04 is a close, adapted quotation. The Established label is for the wording correspondence, not for every word.
+- Page re-read: Pages 51 and 52 read in full. The sentence check-off is complete. No candidate was added. "Quicksands of crime … mind's feet" (P52-02) stays Unresolved; "yets" (P51-02) stays a two-sense lexeme.
+- Reasoning, alternatives, falsifier, source log checked: yes. Not re-derived in this run: the Hambledon stake and the "29 in ten years" statistic (P51-01; the finding already says these are unverified). The Hambledon team identification (Probable) is accepted only as a team identification.
+- Result: **ACCEPT** at unchanged confidences for the five Established identifications: P51-04 (Whitman death carol), P51-10 (Whitman *Native Moments*), P52-01 (Diamond Necklace acquittal, 1786), P52-04 (Ken, *An Evening Hymn*), P52-09 (Wilde, *Earnest* Act I). **ACCEPT** the Probable Hambledon team identification (P51-01), with the stake and statistic left unverified. The Possible echoes (P51-07, P51-09), the two-sense lexeme (P51-02), and the Unresolved entries (P52-02) and exclusions are accepted as recorded. Ledger row `AF-CJ-192` added (Established items only). No ordering, chronology, narrator or character identity, victim, perpetrator or motive inference was made or accepted.
 
 ## Open questions / leads
 
