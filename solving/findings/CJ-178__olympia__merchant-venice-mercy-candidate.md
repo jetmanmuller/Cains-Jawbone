@@ -40,10 +40,10 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: rudolph, 20261227 (CJ-219)
+- Quote/page re-check: PASS (Page 24 span exact).
+- Reasoning, alternatives, falsifier, source log checked: yes. Independently confirmed verbatim in Shakespeare, *Complete Works* (PG #100): Portia, *The Merchant of Venice* IV.i, "The quality of mercy is not strain'd; It droppeth as the gentle rain from heaven" (also Bartlett PG #27889). Page syntax is modified ("was little exerted, much less strained"), so an echo rather than a straight quotation; confidence stays Probable (verification does not upgrade).
+- Result: ACCEPT at unchanged confidence (Probable).
 
 ## Open questions / leads
 
