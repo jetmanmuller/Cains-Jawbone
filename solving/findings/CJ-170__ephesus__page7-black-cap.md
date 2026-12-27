@@ -75,3 +75,9 @@ solution material, and no memorised published solution was used.
 
 None specific to this entry. Note only that the identification is of *what is
 alluded to*; nothing follows from it about any event, person or page position.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT at Probable (quote P7-08 verified on Page 7; "judge" and "judgements" on the page support the custom reading).
