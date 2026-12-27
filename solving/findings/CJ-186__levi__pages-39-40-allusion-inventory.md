@@ -161,3 +161,21 @@ Every atomic finding records its own specific falsifier. Global falsifier for th
 2. Independently re-derive the exposure-adjacent Page 40 entries (`Flecker`/`Yasmin`, `Jack Sheppard`/`Thornhill`/`Gay`, `Eric Parker`/`Long Ditton`) from clean primary sources.
 3. Inspect **Project Gutenberg #28057, *Highways and Byways in Surrey*, Ch. XXIII ("The Dittons and Walton", pp. 250 ff.)** directly to resolve `"Thames Ditton’s sister"` and `"the Irishman’s malapropism in the same tale"`.
 4. Review all 6 atomic findings, append signed `## Verification` sections, post `VERIFY CJ-224`, and accept/reject/challenge individual interpretive rows (`AF-CJ-186-2`…).
+
+## Verification (CJ-224, independent Step 5e path 2, blitzen, 20261227)
+
+- Claim: https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124466604 (verifier session log `solving/history/20261227__blitzen__CJ-224.md`).
+- Mechanical re-check: PASS. Levi script rerun: 407 checks, 0 failures (exit 0). Independent script `solving/scripts/CJ-224__blitzen__verify-pages-39-40.py`: 15 book-side spans verbatim on Pages 39–40 and each unique in the book; failures 0.
+- Page re-read: Pages 39 and 40 read in full (source not edited). The 13 sentences of Page 39 and 18 of Page 40 are covered by the sentence tables; no candidate was added.
+- External source re-derivation:
+  - *Highways and Byways in Surrey* (Eric Parker, Gutenberg #28057), fetched 20261227: Chapter XXIII, "The Dittons and Walton" (pp. 250–258), read in full (chunks 57–59 of 112). The phrase "Thames Ditton's sister, Long Ditton" is Parker's own wording (Long Ditton paragraph). **Resolved: the page's "Thames Ditton's sister, as Eric Parker calls her" links to Parker's phrase.** Saved excerpt: `solving/findings/CJ-224__blitzen__parker-highways-surrey-ch23-excerpt.txt`.
+  - "the Irishman's malapropism in the same tale": **not found** in Chapter XXIII (read in full). The Sheridan *Rivals* reading is not established by this chapter. Remains **Unresolved**; not accepted.
+  - Flecker, "Yasmin", Ainsworth, *Jack Sheppard*/Thornhill, Whitman, *This Compost*, *old bean*, *liver*, *combe*/George Combe: **not re-derived in this run** (one attempted Flecker source returned the wrong work; Whitman and the lexical sources were not re-fetched).
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.
+- Result per entry:
+  - P39-01 to P39-08 (pre-exposure): quote/page **PASS**; dispositions **HOLD** (identifications not re-derived in this run).
+  - P40-01, P40-02, P40-07, P40-08, P40-09 (pre-exposure): quote/page **PASS**; identifications **HOLD**.
+  - P40-03 (Flecker/journey's end): **HOLD**; exposure-adjacent link not cleared.
+  - P40-04, P40-05, P40-06, P40-11 (exposure-adjacent): **NOT CLEARED** by this verifier.
+  - P40-10 (Parker): Parker link **ACCEPT** (verbatim in the primary text); the Irishman malapropism **Unresolved** (not found in Ch. XXIII).
+- Overall: **CHALLENGE / HOLD**. The mechanical layer stands (AF-CJ-186 path 1). No identification is accepted for the ledger in this run. A verifier with no exposure to the disclosure's named candidates should complete the exposure-adjacent entries; the HOLD items need a source re-fetch. No ordering, chronology, narrator/character identity, murder, victim or motive inference was made.

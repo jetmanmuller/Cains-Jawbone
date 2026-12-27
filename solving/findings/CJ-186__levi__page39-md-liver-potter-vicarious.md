@@ -45,3 +45,8 @@ A source-text passage on another page defining `M.D.` unambiguously as a non-med
 4. Wiktionary, "vicarious", https://en.wiktionary.org/wiki/vicarious (via search snippet) — accessed `2026-12-22`; etymology from Latin *vicārius* + *-ous*, explicit doublet of *vicar*. Contains no solution material.
 
 No ordering, chronology, narrator/character identity, victim/perpetrator, or motive claim is made.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: HOLD — quote/page PASS; lexical senses (M.D., liver, combe, potter, vicarious/vicar) not re-fetched in this run.
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.

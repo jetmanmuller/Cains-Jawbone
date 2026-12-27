@@ -53,3 +53,8 @@ Discovery of an earlier published poem/text pre-dating 1856 containing all four 
 3. Wiktionary, "old bean", https://en.wiktionary.org/wiki/old_bean (via search snippet) — accessed `2026-12-22`; UK slang definition and pre-1934 attestations (1876, 1905). Contains no solution material.
 
 No ordering, chronology, narrator/character identity, victim/perpetrator, or motive claim is made.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: HOLD — quote/page PASS on the book side; Whitman text not re-fetched in this run.
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.
