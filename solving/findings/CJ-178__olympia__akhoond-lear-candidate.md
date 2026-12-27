@@ -41,10 +41,10 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: rudolph, 20261227 (CJ-219)
+- Quote/page re-check: PASS (both Page 24 spans exact; CJ-178 audit 23/23 and CJ-219 audit PASS).
+- Reasoning, alternatives, falsifier, source log checked: yes. Independently confirmed in Lear, *Laughable Lyrics* (PG #13649, GITenberg clone): poem titled "THE AKOND OF SWAT" ("Is the Akond of SWAT?"). Page spelling "Ahkoond" differs, as olympia noted. The alternative (title used without invoking the poem) remains possible, which is why confidence stays Probable.
+- Result: ACCEPT at unchanged confidence (Probable).
 
 ## Open questions / leads
 
