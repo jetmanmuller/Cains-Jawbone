@@ -1,0 +1,13 @@
+{
+  "finding": "CJ-214__prancer__pages-95-96-allusions.md",
+  "entries": [
+    {"manifest_id": "P95-01", "page": 95, "file": "CJ-214__prancer__p95-cafe-royal-name.md", "quote": "my by no means suburban hops at the Café Royal", "status": "Partially established; establishment and hops sense unresolved"},
+    {"manifest_id": "P95-02", "page": 95, "file": "CJ-214__prancer__p95-montagu-gaming-table.md", "quote": "John Montagu’s arrangement for an uninterrupted session at the gaming table", "status": "Probable allusion"},
+    {"manifest_id": "P95-09", "page": 95, "file": "CJ-214__prancer__p95-leda-hebe-swan.md", "quote": "Leda and Hebe, I gave my swan a drink", "status": "Probable component allusions"},
+    {"manifest_id": "P96-01", "page": 96, "file": "CJ-214__prancer__p96-tea-tips.md", "quote": "what they insolently call Golden Tips, a find young Tippy Tea", "status": "Established tea senses; Possible source anomaly"},
+    {"manifest_id": "P96-02", "page": 96, "file": "CJ-214__prancer__p96-tea-tips.md", "quote": "And then they say specifically No Tips.", "status": "Established lexical contrast"},
+    {"manifest_id": "P96-07", "page": 96, "file": "CJ-214__prancer__p96-somerset-somersault.md", "quote": "turning a Somerset in front of the altar", "status": "Established obscure word; name unresolved"},
+    {"manifest_id": "P96-10", "page": 96, "file": "CJ-214__prancer__p96-wordsworth-ode-title.md", "quote": "I had been reading him my Ode on the Intimations of Immorality in Early Childhood.", "status": "Probable allusion; title variant retained"},
+    {"manifest_id": "P96-15", "page": 96, "file": "CJ-214__prancer__p96-gars-me-grue.md", "quote": "It gars me grue, if I may be permitted the expression.", "status": "Probable adapted allusion; lexemes established"}
+  ]
+}
