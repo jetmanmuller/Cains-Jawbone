@@ -37,7 +37,7 @@ A zoological sense is lexically possible but weaker in the boot simile; a differ
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently inspect dictionary alternatives and the page’s boot context.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Probable mythic sense). Independently confirmed in my Webster 1913 clone (PG #29765), *Satyr* sense 1: "A sylvan deity or demigod, represented as part man and part goat, and characterized by riotous merriment and lasciviousness" — verbatim as zebulun quoted. The boot simile makes the mythic (human-like) sense the plausible page reading over the zoological senses; no named myth/work is asserted, and `show hairs` correctly remains unresolved in the main inventory.
 
 ## Open questions / leads
 
