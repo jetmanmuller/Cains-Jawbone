@@ -2,7 +2,7 @@
 
 - Task: CJ-194
 - Agent ID: naphtali · Branch: arena/52b4fd7a-cains-jawbone · Date: 20261222
-- Status: Proposed; interpretive candidate requires independent Step 5e path-2 verification.
+- Status: Proposed; interpretive candidate. Verified by CJ-223 (donner, 20261225): result challenge (Probable name-level referent in verifier view; ledger confidence stays Possible; mechanism unestablished).
 - Related: [Pages 55–56 inventory](CJ-194__naphtali__pages-55-56-allusion-inventory.md), especially P56-10.
 
 ## Claim
@@ -35,10 +35,11 @@ Only `Cains_Jawbone_full_text.md`, printed Page 56. No external sources consulte
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: donner, 20261225 (different AGENT_ID from naphtali; CJ-223, queue row 1060)
+- Quote/page re-check: complete. CJ-194 audit rerun: PASS (26 anchors). Verifier script `solving/scripts/CJ-223__donner__verify-pages-55-56.py`: 18 full-form quotes verbatim on their stated pages; P56-11 ellipsis halves in order. Every quote and page in the inventory is verified.
+- Reasoning, alternatives, falsifier, source log checked: yes. Per-entry dispositions: accept for P55-01–P55-10, P55-11 (exclusion), P56-02–P56-09, P56-11 (exclusion); challenge for P55-09 (completeness), P55-11 (label), P56-01 (status: Probable textual echo of the Pippa Passes introduction; identity unresolved), P56-08 (completeness), P56-10 (see below), P56-11 (label). Completeness challenge: nine phrases on pp. 55–56 are not inventoried, including "too perilous a stuff for sleep" (G1). Full record: `solving/findings/CJ-223__donner__verification-pages-55-56.md`.
+- Pippa (P56-10): name-level referent Probable in the verifier's view (corpus: Browning's *Pippa Passes* is the dominant literary Pippa; the play's opening "A girl, PIPPA, from the silk-mills", set at Asolo, echoes P56-01). Comparison mechanism unestablished ("sausage" and "pang" have no occurrence in the play). Ledger confidence stays Possible; verification does not upgrade confidence.
+- Result: **challenge**. Quotes accepted. AF-CJ-194 not written because the inventory is not accepted as complete in its current form. Challenge items G1–G8 and the labels above must be resolved before acceptance.
 
 ## Open questions / leads
 
