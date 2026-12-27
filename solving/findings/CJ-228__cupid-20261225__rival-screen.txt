@@ -1,0 +1,54 @@
+D. Page 52 quicksands sentence is sentence 2 of 10; chars from sentence start to page end: 813 of 912
+   sentence: How quickly the quicksands of crime got hold of the mind’s feet.
+
+A. Forward rivals for Page 52 — top 15 openings by overlap with Page 52 ending window:
+  overlap=13.00 Page  73                                    All the artist in me flared up. After all, my given name was world-famous as the inherited one of a bold, subt
+  overlap=12.00 Page  95                                    I knew, of course, that if I got there in five minutes I would have double the time for my by no means suburba
+  overlap=10.00 Page  82                                    I forgot why I was sitting and staring at the table. I felt battered. What could the batter be? Ah, I remember
+  overlap=10.00 Page  70                                    It flashed through my mind that the place between Eros and the Queen’s Hall had horribly changed since Orpen p
+  overlap=10.00 Page  55                                    The picture of the Old Mill at Bramley, with its medlar tree overhanging the water, its octagonal brick doveco
+  overlap=10.00 Page  36                                    Strange that old Calabar, as I called him, should fail me ; yet on the morning after I had introduced him to t
+  overlap=10.00 Page  34                                    It was a petty employ for one of my reputation ; you would not hear, I felt, much more of it. I hope you have 
+  overlap=10.00 Page   6                                    I considered that venerable whose winter Achilles thought to take from the lips of Cressida. Why not? I set fi
+  overlap= 9.00 Page  98                                    He stood and looked down at me ; but I was not to be hurried. The money changed hands slowly ; for I wished to
+  overlap= 9.00 Page  97                                    To have slept and to wake right up surrounded by an atmosphere in which Bunny and Perry went at it hammer and 
+  overlap= 9.00 Page  86                                    Next day I let Caroline Jasmine---what a name!---do her very damnedest for my guest. But I was doubtful of her
+  overlap= 9.00 Page  74                                    photographs of young and laughing athletes, lads who had profited and gone on, and ringing with those words of
+  overlap= 9.00 Page  61                                    I had always been proud of my namesake, the Great Lexicographer, as we, not unnaturally, called him in the fam
+  overlap= 9.00 Page  59                                    What was it I held in my fingers? Looked at in one way it could just be a kea. I would give the bird a phoenix
+  overlap= 9.00 Page  56                                    It was just when the girl from the Asolo silk mills contended that morning was. There was something, I reflect
+  any-order flag carriers (mind-move / feet-mind / the-expression / so-far-open):
+  overlap= 9.00 Page  53 MIND-MOVE THE-EXPRESSION SO-FAR-OPEN So far the mind had been ambling, if I may dare the expression ; moving forward ungainly, as if by one hemisph
+
+B. Reverse rivals for Page 53 — top 15 endings by overlap with Page 53 opening window:
+  Page  34 overlap= 23                                    ... had not made up my mind. It was, I said to myself, a bad workman who could not play one tool against another.
+  Page  96 overlap= 21 THE-EXPRESSION                     ... whole circumstances of this meeting are so mysterious. It gars me grue, if I may be permitted the expression.
+  Page  57 overlap= 21                                    ...had known the old Armadale Castle well enough, doubtless ; but that wasn’t the boat that went to South Africa.
+  Page  31 overlap= 20                                    ...as if my head would burst sometimes but triturative. Was I a bomb, or only slow and godly and exceeding small?
+  Page  78 overlap= 19                                    ...and with them set, must, as Henry said, learn the hateful art, how to forget. Yes, I would have to learn that.
+  Page  67 overlap= 19                                    ...backed clams and the prejudicial Menkin? The balance was too hard to strike. In the end I carried on as usual.
+  Page  46 overlap= 19                                    ...nthusiastic and provided a chop for me, and said it was good he had visited England to-day for the first time.
+  Page  21 overlap= 19                                    ...ading him to the fountain Ponce de Leon sought, where he who drinks is deathless. And he was not so far wrong.
+  Page  91 overlap= 18                                    ...ny green. It looked, though, as if Henry had been playing about with this exhibit. I would have to take steps.
+  Page  82 overlap= 18                                    ...job. I felt as if great asses of mice were pressing down on my head, with all the cold weight of my certainty.
+  Page  62 overlap= 18                                    ... how about myself? Admittedly I was a warrior, but even I, surely, could be a warrior without being a bounder.
+  Page  58 overlap= 18                                    ...arraclough, or only some stolid-witted local?) But little the latter cared. He went on talking about Browning.
+  Page  48 overlap= 18                                    ...et Ecky that evening, he was very happy ; but just about all in. When I greeted him he nearly fell on my nose.
+  Page  37 overlap= 18                                    ...at---be intrinsicated and concealed, chamber within chamber ; if I durst open the bores, who would believe me?
+  Page  29 overlap= 18 THE-EXPRESSION                     ... to see how the combination would suit him. I felt I ought to be drawing towards a close ; but one never knew.
+  any-order flag carriers:
+  Page  96 overlap= 21 THE-EXPRESSION                     ... whole circumstances of this meeting are so mysterious. It gars me grue, if I may be permitted the expression.
+  Page  29 overlap= 18 THE-EXPRESSION                     ... to see how the combination would suit him. I felt I ought to be drawing towards a close ; but one never knew.
+  Page 52 ending overlap with Page 53 opening: 12 tokens; flags:  (window 600 chars)
+
+C. Book-wide censuses (genericity test):
+  the expression: pages [29, 53, 96]
+  ambl*: pages [53]
+  quicksand*: pages [52]
+  hemisphere*: pages [53]
+  ungainly: pages [53]
+  mind + feet (same sentence): pages [52]
+  mind-movement patterns: pages [53]
+  moving forward: pages [53]
+
+Exact-quote checks: 8/8 literal
