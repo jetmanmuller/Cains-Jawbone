@@ -1,0 +1,46 @@
+{
+  "task": "CJ-212",
+  "agent": "dasher-cains-20261225",
+  "source_sha256": "5e9ffc32260da79fb450df55d839e16ebd682c1ddf3841f46a6199b83810d9ad",
+  "pages": {
+    "91": {"chars": 918, "words": 172, "sentences": 11},
+    "92": {"chars": 1007, "words": 178, "sentences": 13}
+  },
+  "entries": [
+    {"id": "P91-01", "page": 91, "sentences": [1], "quotes": ["same name as Newbolt’s admiral"]},
+    {"id": "P91-02", "page": 91, "sentences": [1], "quotes": ["Shakespeare’s sergeant"]},
+    {"id": "P91-03", "page": 91, "sentences": [1], "quotes": ["known as the Smiler with the Knife"]},
+    {"id": "P91-04", "page": 91, "sentences": [2], "quotes": ["capitalise my third letter"]},
+    {"id": "P91-05", "page": 91, "sentences": [3], "quotes": ["The Blue Rocket was still going down", "I knew too much to let it go up"]},
+    {"id": "P91-06", "page": 91, "sentences": [4], "quotes": ["It even seemed to be succeeding"]},
+    {"id": "P91-07", "page": 91, "sentences": [5], "quotes": ["The snowy-banded, dilettante, delicate-handed?"]},
+    {"id": "P91-08", "page": 91, "sentences": [6, 7], "quotes": ["At least I was the last", "at last I was the least"]},
+    {"id": "P91-09", "page": 91, "sentences": [8], "quotes": ["my little Black Museum"]},
+    {"id": "P91-10", "page": 91, "sentences": [8], "quotes": ["elicited a frisson", "the preserved eyeball of the well-known and respected Cadaver Charlie"]},
+    {"id": "P91-11", "page": 91, "sentences": [9], "quotes": ["just before its fellow was shot out by the Chicago sleuth", "could see any green"]},
+    {"id": "P91-12", "page": 91, "sentences": [10], "quotes": ["as if Henry had been playing about with this exhibit"]},
+    {"id": "P91-13", "page": 91, "sentences": [11], "quotes": ["I would have to take steps"]},
+    {"id": "P92-01", "page": 92, "sentences": [1, 2], "quotes": ["My earlier days had been so different", "the comfort, the sense of indulgence, or of adventure, that there was now"]},
+    {"id": "P92-02", "page": 92, "sentences": [3], "quotes": ["I bit into the last of the oysters and someone carried away the shells"]},
+    {"id": "P92-03", "page": 92, "sentences": [4], "quotes": ["It had been, as I say, so different"]},
+    {"id": "P92-04", "page": 92, "sentences": [5], "quotes": ["Cascading down the bombazine of my great aunt’s knee, what futility!"]},
+    {"id": "P92-05", "page": 92, "sentences": [6], "quotes": ["to give me a lap"]},
+    {"id": "P92-06", "page": 92, "sentences": [7], "quotes": ["that secret caddis-hoard of Devona or of minty humbugs"]},
+    {"id": "P92-07", "page": 92, "sentences": [8], "quotes": ["I wondered what Henry would think of next"]},
+    {"id": "P92-08", "page": 92, "sentences": [9], "quotes": ["I had plenty of time, my watch said"]},
+    {"id": "P92-09", "page": 92, "sentences": [10], "quotes": ["at the barren moon of the near-by clock"]},
+    {"id": "P92-10", "page": 92, "sentences": [11], "quotes": ["My watch must be my mentor"]},
+    {"id": "P92-11", "page": 92, "sentences": [12], "quotes": ["ready for some sort of cardiac revelation, or revaluation at least"]},
+    {"id": "P92-12", "page": 92, "sentences": [13], "quotes": ["Yet now my heart leaps, O beloved!", "On they gracious gold hair, and those lilies still"]},
+    {"id": "P92-13", "page": 92, "sentences": [13], "quotes": ["God’s child with his dew", "living and blue"]}
+  ],
+  "whole_book_literals": {
+    "Blue Rocket": [91],
+    "Cadaver Charlie": [91],
+    "Devona": [92],
+    "bombazine": [92],
+    "Smiler with the Knife": [91],
+    "my heart leaps": [92],
+    "snowy-banded": [91]
+  }
+}
