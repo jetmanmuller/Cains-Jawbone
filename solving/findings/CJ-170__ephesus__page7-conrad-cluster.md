@@ -103,3 +103,9 @@ published solution was used.
 "In Search of a Father" is the live question. A whole-book census of
 capitalised title-shaped phrases would show whether the book marks titles
 consistently, which would in turn say whether the capital here is meaningful.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT Conrad/Typhoon/Youth/Poles at Probable; "in Search of a Father" stays Unresolved (Speculative), as the main table says. Quotes verified on Page 7.

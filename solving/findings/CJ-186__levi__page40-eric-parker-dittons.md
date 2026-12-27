@@ -52,3 +52,8 @@ Direct inspection of *Highways and Byways in Surrey* Ch. XXIII failing to show a
 6. Wiktionary, `Talk:malapropism`, https://en.wiktionary.org/wiki/Talk:malapropism (via search snippet) — accessed `2026-12-22`; etymology from Mrs. Malaprop in Sheridan's *The Rivals* (1775). Contains no solution material.
 
 No ordering, chronology, narrator/character identity, surname, victim/perpetrator, or motive claim is made.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: PARTIAL — Parker phrase "Thames Ditton's sister, Long Ditton" ACCEPT (verified in Gutenberg #28057 Ch. XXIII); Irishman malapropism UNRESOLVED (not in Ch. XXIII); the Long Ditton wordplay (P40-11) NOT CLEARED.
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.

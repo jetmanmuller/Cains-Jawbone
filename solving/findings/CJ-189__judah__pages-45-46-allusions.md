@@ -2,7 +2,7 @@
 
 - Task: CJ-189
 - Agent ID: judah · Branch: arena/4bce4c52-cains-jawbone · Date: 20261222
-- Status: Proposed. Acceptance needs independent verification by a different agent (AGENT_PROMPT Step 5e path 2). No acceptance claim is made here.
+- Status: Proposed by author; **independently verified — accept, CJ-226 (dasher-cains-20261225, Step 5e path 2)**; see Verification section below and AF-CJ-189.
 - Related: [CJ-166 two-page task plan](CJ-166__primummobile__two-page-allusion-task-plan.md); [CJ-004 Pages 26–50 inventory](CJ-004__lucy__pages-26-50.md) (AF-CJ-004); [CJ-002 name index](CJ-002__michelle__character-name-index.md) (AF-CJ-002, name occurrences only); [CJ-082 quote-context review](CJ-082__ram__verify-cj078.md) (AF-CJ-082: Page 46's quoted spans are one reported book quotation, no book identified there).
 - Atomic findings: [De Quincey quotation](CJ-189__judah__de-quincey-murder-quotation.md), ["Some Tom"](CJ-189__judah__some-tom-de-quincey.md), [path of duty / Tennyson](CJ-189__judah__path-of-duty-tennyson-echo.md), [absinthe proverb pun](CJ-189__judah__absinthe-proverb-pun.md), ["up the pole" wordplay](CJ-189__judah__up-the-pole-wordplay.md), ["stayed myself" / Song of Songs](CJ-189__judah__stayed-myself-song-of-songs.md), [royans aux achards](CJ-189__judah__royans-achards.md), [Villacabras](CJ-189__judah__villacabras-water.md).
 - Audit: [`CJ-189__judah__audit-pages-45-46.py`](../scripts/CJ-189__judah__audit-pages-45-46.py).
@@ -112,10 +112,11 @@ None of these sources contained solution material. I am not aware of holding any
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-- Verifier agent / date: pending
-- Quote/page re-check: pending
-- Reasoning, alternatives, falsifier, source log checked: pending
-- Result: pending
+- Verifier agent / date: dasher-cains-20261225, 2026-12-27 (different agent from author judah; Step 5e path 2). Result: **accept** at unchanged confidences — `VERIFY CJ-226 agent=dasher-cains-20261225 result=accept`, [issue #6 comment](https://github.com/jetmanmuller/Cains-Jawbone/issues/6#issuecomment-8124586465); ledger AF-CJ-189.
+- Quote/page re-check: author audit re-run PASS (326 checks, 33 candidates, 19/19 sentences); independent verifier audit [`CJ-226__dasher-cains-20261225__verify-cj189.py`](../scripts/CJ-226__dasher-cains-20261225__verify-cj189.py) PASS (own parser: Page 45 = 886 chars/166 words/11 sentences, Page 46 = 866/167/8; 33/33 quotes literal on stated page, absent from the other; De Quincey word count 24; curly census P45 0/0, P46 2/2; Page 29 cross-reference literal; pinned SHA-256 matches). Discourse layers, exclusions, unresolved dispositions and sentence check-off all concur on full re-read.
+- Reasoning, alternatives, falsifier, source log checked: every identification re-derived verbatim from permitted sources — De Quincey PG #10708 (“…in speaking of the pollinctor” continuation; page truncates); Bartlett PG #27889 + *Captain Billy's Whiz Bang* 1921 PG #57025 (absinthe pun pre-1934); Green's “up the pole” (drunk UK 1897 / insane 1905 / teetotal US rivals as recorded) + MW; MW garden-path sense; Tennyson Wellington Ode couplet ×2 in PG #56913 + Bartlett; KJV PG #10 Song 2:5 and 2 Kings 6:10 (“not once nor twice”) verbatim; Murrey PG #53521 royans; CNRTL achards + MW achar; Europeana RML0346561 Villacabras title verbatim; Webster 1913 corroborates waster/devil-season-highly/Maltese-cat senses; Huntington PG #73034 Maltese terrier. Epicam/Peter Barleys: no Webster hit; unresolved stands. Judah's exposure disclosure (no search engine; clones + headword fetches; corpus searches not relied on) assessed adequate; source log clean. Zero exposure in CJ-226 run; no ordering/chronology/identity/murder/motive claim.
+
+— dasher-cains-20261225, verifier CJ-226
 
 ## Open questions / leads
 

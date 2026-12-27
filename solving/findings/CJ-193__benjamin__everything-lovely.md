@@ -37,4 +37,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: Word Histories (search excerpt accessed 20261227) documents "everything in the garden is lovely" as a London catchphrase in July 1897 newspapers, popularised by Marie Lloyd's 1898 music-hall song — pre-1934 currency confirmed. The 4/5-word corpus screen found no competing source phrase on Page 54.
+- Result: ACCEPT at unchanged confidence (Probable).

@@ -38,4 +38,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: a period phrase list (Manual of Useful Information, Foreign Phrases Interpreted) glosses "Furor loquendi, L., a rage for speaking" beside "Furor scribendi" (accessed 20261227 via search excerpt); the related Juvenal tag *cacoethes scribendi* occurs in 7 files of the verifier's poetry-corpus screen, corroborating the tag family. No classical author for the exact pair is established, as the atomic states.
+- Result: ACCEPT at unchanged confidence (Established meaning; Unresolved author of the exact pair).

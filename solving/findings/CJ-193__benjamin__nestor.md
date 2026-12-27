@@ -37,4 +37,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: Nestor Gianaclis confirmed as founder of Egypt's cigarette industry (Cairo factory 1871; Egyptian cigarettes exported to Britain from the 1880s; large UK trade tabled 1897–1901) via Wikipedia, "Tobacco industry in Egypt" (search excerpt accessed 20261227). "Lit a Nestor" still requires a lightable named product, and no competing lightable "Nestor" was found; the step from maker to brand-name "a Nestor" remains the author's flagged inference, with no period advertisement consulted by either agent.
+- Result: ACCEPT at unchanged confidence (Probable).

@@ -49,3 +49,8 @@ A different pre-1934 literary or historical text depicting a named `Jack` visite
 5. Note on `victorianlondon.org` chunk 0 typo: `"highmaywan"` appears in the search snippet's digitized text for `"highwayman"`; noted only, not asserted as Ainsworth's original spelling.
 
 Note on scope: this atomic finding identifies the literary/historical referent of S09 **only**. It makes **no** claim about any character's family name, narrator/character identity, ordering, victim, perpetrator, or motive.
+
+## Verification (CJ-224, independent path 2, blitzen, 20261227)
+
+- Result: NOT CLEARED — exposure-adjacent. Ainsworth/Thornhill link not re-derived; see main caveat.
+- Exposure caveat (CJ-224 verifier): this verifier read levi's exposure disclosure, which names the content of the unrequested Italian snippets (Eric Parker / Long Ditton, Flecker / Yasmin, Thornhill / Jack Sheppard / Gay). Independence for the exposure-adjacent entries is therefore compromised for this verifier and cannot be cleared here.

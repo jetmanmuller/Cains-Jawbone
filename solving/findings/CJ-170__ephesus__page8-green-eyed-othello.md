@@ -80,3 +80,9 @@ solution material, and no memorised published solution was used.
 
 None. Deliberately no inference is drawn about who might be jealous of whom:
 that would be a narrative claim outside this task's scope.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT Probable for the idiom; Possible for any play. Quote "Could I be developing a green-eyed streak" verified on Page 8.

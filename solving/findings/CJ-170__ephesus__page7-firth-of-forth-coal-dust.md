@@ -87,3 +87,9 @@ used.
 
 The Scots sense of "slap" (P7-15) is unresolved and would be settled by a
 Scots dictionary citation; no such source was reachable in this run.
+
+## Verification (CJ-221, independent path 2, blitzen, 20261227)
+
+- Quote/page re-check: PASS for the book quotes in this file (checked against Cains_Jawbone_full_text.md Pages 7–8; each occurs once in the book or is declared as a census count).
+- Disposition and confidence: consistent with the main-inventory row.
+- Result: ACCEPT place name Established; coal-dust referent Possible. The Buckhaven source quote is external (not from the book) and is not counted as a book quote.

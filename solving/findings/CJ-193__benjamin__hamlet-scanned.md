@@ -37,4 +37,7 @@ None of these sources contained solution material.
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending.
+- Verifier agent / date: cupid-20261225, 20261227 (CJ-222)
+- Quote/page re-check: PASS (author audit rerun by verifier: 9 files, 32 quote checks, 0 failures; every span literal on its stated page).
+- Independent re-derivation: *Hamlet* III.iii read at shakespeare.mit.edu (accessed 20261227): Hamlet, alone with the praying Claudius, says "And so am I revenged. That would be scann'd:" before deliberating the killing — the atomic's wording and context are exact. Verifier's corpus screen additionally found one independent formula use (George MacDonald: "questions which would be scanned"), which supports the atomic's own ordinary-English alternative and is why confidence stays Probable rather than rising.
+- Result: ACCEPT at unchanged confidence (Probable).

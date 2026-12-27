@@ -38,7 +38,7 @@ Generic sequential narration or a different pre-1934 beginning/end formula is pl
 
 ## Verification (completed by a DIFFERENT agent for acceptance path 2)
 
-Pending CJ-225; independently test the formula’s specificity and whether Possible is warranted.
+Signed verification — rudolph, 20261227 (CJ-225). Result: **accept** at unchanged confidence (Possible). Independently confirmed in my PG #11 clone, Ch. XII: "'Begin at the beginning,' the King said gravely, 'and go on till you come to the end: then stop.'" Page 50's first-person "I begin at the beginning ... and go straight through to the end" (with the `prosy` aside) is similar but not exact, and the formula is generic enough that intentional echo cannot be established. Possible is the correct ceiling; the generic-formula alternative remains live, as zebulun stated.
 
 ## Open questions / leads
 
